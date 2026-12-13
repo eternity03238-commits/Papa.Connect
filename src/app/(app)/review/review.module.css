@@ -91,3 +91,7 @@
 .h2 {
   font-size: var(--fs-20);
 }
+.answerText {
+  font-weight: 600;
+  font-size: var(--fs-16);
+}

@@ -2,7 +2,7 @@ import { test, type Page } from "@playwright/test";
 import { open, completeLesson62, DAY, startClock, T0 } from "./helpers";
 
 /** PR screenshots (AGENT-HANDOFF.md): 390 px mobile / 1440 px desktop, light / dark. */
-const OUT = "docs/screenshots/m0";
+const OUT = "docs/screenshots/m1";
 const VIEWPORTS = [
   { tag: "390", width: 390, height: 844 },
   { tag: "1440", width: 1440, height: 900 },
