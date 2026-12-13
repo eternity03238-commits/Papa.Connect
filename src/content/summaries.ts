@@ -14,6 +14,8 @@ export interface LessonSummary {
   skillTags: Lesson["skillTags"];
   recall: Lesson["recall"];
   transferScenario: string;
+  /** v2 recall cards are self-contained; v1 needs the transfer scenario as context. */
+  recallStandalone: boolean;
   helpfulAnswer: string;
 }
 
@@ -30,6 +32,7 @@ export function getSummaries(): LessonSummary[] {
     skillTags: l.skillTags,
     recall: l.recall,
     transferScenario: l.transfer.scenario,
+    recallStandalone: l.sourceFormat === 2,
     helpfulAnswer: l.options.find((o) => o.quality === "helpful")?.text ?? "",
   }));
 }

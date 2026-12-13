@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { ContentFileV1, LessonV2 } from "./schema";
+import { ContentFileV1, LessonV2, WorldsFile } from "./schema";
 import { normalizeV1, normalizeV2, type Lesson } from "./normalize";
 
 /**
@@ -9,8 +9,17 @@ import { normalizeV1, normalizeV2, type Lesson } from "./normalize";
  * broken delivery can never reach a build.
  */
 
+export interface World {
+  id: number;
+  title: string;
+  description: string | null;
+  learningPromise: string | null;
+  badge: { name: string; criterion: string } | null;
+  illustrationAlt: string | null;
+}
+
 export interface ContentBundle {
-  worlds: { id: number; title: string }[];
+  worlds: World[];
   lessons: Lesson[];
 }
 
@@ -42,8 +51,27 @@ export function loadContent(root = contentRoot()): ContentBundle {
     }
   }
 
+  const metaPath = path.join(root, "worlds.json");
+  const meta = existsSync(metaPath)
+    ? WorldsFile.parse(JSON.parse(readFileSync(metaPath, "utf8")))
+    : null;
+  meta?.forEach((m, i) => {
+    if (m.title !== v1.worlds[i])
+      throw new Error(`content/worlds.json: title of world ${m.id} differs from lessons.json`);
+  });
+
   const bundle: ContentBundle = {
-    worlds: v1.worlds.map((title, i) => ({ id: i + 1, title })),
+    worlds: v1.worlds.map((title, i) => {
+      const m = meta?.[i];
+      return {
+        id: i + 1,
+        title,
+        description: m?.description ?? null,
+        learningPromise: m?.learning_promise ?? null,
+        badge: m?.badge ?? null,
+        illustrationAlt: m?.illustration_alt ?? null,
+      };
+    }),
     lessons: [...byId.values()].sort((a, b) => a.id - b.id),
   };
   if (root === contentRoot()) cache = bundle;

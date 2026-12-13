@@ -204,3 +204,26 @@ export const LessonV2 = z
     }
   });
 export type LessonV2 = z.infer<typeof LessonV2>;
+
+/* -------------------------------------------------------------- worlds (C06) */
+
+export const WorldMeta = z
+  .object({
+    id: WorldId,
+    title: text,
+    description: text.max(140),
+    learning_promise: text,
+    badge: z.object({ name: text, criterion: text }).strict(),
+    illustration_alt: text,
+  })
+  .strict();
+export const WorldsFile = z
+  .array(WorldMeta)
+  .length(10)
+  .superRefine((ws, ctx) => {
+    ws.forEach((w, i) => {
+      if (w.id !== i + 1)
+        ctx.addIssue({ code: "custom", message: `worlds[${i}] must have id ${i + 1}` });
+    });
+  });
+export type WorldMeta = z.infer<typeof WorldMeta>;

@@ -27,7 +27,7 @@
       "quality": "unhelpful",
       "feedback": "Du verbindest die Note sofort mit einer Erwartung und stellst die Vorbereitung infrage, obwohl du noch nichts darüber weißt. Das kann aus einer freiwilligen Mitteilung eine Rechtfertigung machen. Frage zuerst, wie dein Kind das Ergebnis selbst einschätzt.",
       "intent": "Ich möchte, dass mein Kind seine Möglichkeiten nutzt.",
-      "may_land_as": "Vielleicht kommt an: Ich muss Papa erklären, warum ich nicht besser war."
+      "may_land_as": "Ich muss Papa erklären, warum ich nicht besser war."
     },
     {
       "id": "reassure",
@@ -35,7 +35,7 @@
       "quality": "partial",
       "feedback": "Du signalisierst, dass die Note kein Drama ist, und vermeidest einen Vorwurf. Falls dein Kind enttäuscht ist, kann das schnelle Beruhigen aber an seinem Gefühl vorbeigehen. Lass offen, ob es zufrieden oder enttäuscht ist.",
       "intent": "Ich möchte den Druck herausnehmen.",
-      "may_land_as": "Vielleicht kommt an: Papa meint es gut, aber meine eigene Einschätzung ist gerade nicht gefragt."
+      "may_land_as": "Papa meint es gut, aber meine eigene Einschätzung ist gerade nicht gefragt."
     },
     {
       "id": "ask-perspective",
@@ -43,7 +43,7 @@
       "quality": "helpful",
       "feedback": "Du würdigst, dass dein Kind dir die Note mitteilt, und fragst nach seiner eigenen Sicht, ohne Zufriedenheit oder Enttäuschung vorauszusetzen. So bleibt Raum für ein Gespräch über die tatsächliche Erfahrung. Wenn es nicht darüber sprechen möchte, darfst du das akzeptieren.",
       "intent": "Ich möchte verstehen, wie mein Kind die Arbeit erlebt hat.",
-      "may_land_as": "Vielleicht kommt an: Ich darf erzählen, wie es für mich war, ohne mich verteidigen zu müssen."
+      "may_land_as": "Ich darf erzählen, wie es für mich war, ohne mich verteidigen zu müssen."
     }
   ],
   "free_task": {
