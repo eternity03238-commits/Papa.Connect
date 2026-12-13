@@ -29,10 +29,11 @@ test.describe("Vertical slice: Lektion 62", () => {
     await open(page, "/today");
     await expect(page.getByText("Eine Abrufkarte ist fällig.")).toBeVisible();
     await page.getByRole("link", { name: "Wiederholung starten" }).click();
-    await expect(
-      page.getByRole("heading", { name: "Er freut sich über eine Drei." }),
-    ).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Ein Kind nennt eine Note/ })).toBeVisible();
+    await expect(page.getByText("Er freut sich über eine Drei.")).toHaveCount(0);
     await page.getByRole("button", { name: "Aufdecken" }).click();
+    await expect(page.getByText(/Die eigene Bewertung zurückstellen/)).toBeVisible();
+    await expect(page.getByText(/Die eigene Bewertung zurückstellen/)).toBeVisible();
     await page.getByRole("button", { name: "Ja, sicher" }).click();
     await expect(
       page.getByRole("heading", { level: 1, name: "Wiederholung geschafft" }),
@@ -52,6 +53,57 @@ test.describe("Vertical slice: Lektion 62", () => {
     await page.getByRole("button", { name: "Reflexion abschließen" }).click();
     await expect.poll(() => xpTotal(page)).toBe(75);
     await expect(page.getByRole("button", { name: "Reflektieren" })).toHaveCount(0);
+  });
+
+  test("v2-Inhalte: Kontext, Split-Screen in richtiger Reihenfolge, Rubrik im Transfer", async ({
+    page,
+  }) => {
+    await open(page, "/lesson/62");
+    await expect(page.getByText(/Du hattest mit einer Zwei gerechnet/)).toBeVisible();
+    await page.getByRole("button", { name: "Reaktion wählen" }).click();
+    await page.getByRole("radio", { name: /Ach, eine Drei ist doch völlig okay/ }).check();
+    await page.getByRole("button", { name: "Antwort bestätigen" }).click();
+    const panel = page.getByRole("status").filter({ hasText: "Teilweise hilfreich" });
+    const text = await panel.innerText();
+    const order = [
+      "Mögliche Absicht",
+      "Was ankommen könnte",
+      "keine Vorhersage",
+      "Lass offen, ob",
+    ].map((t) => text.indexOf(t));
+    expect(order.every((i) => i >= 0)).toBe(true);
+    expect([...order].sort((a, b) => a - b)).toEqual(order);
+    // also offered after a helpful choice, never forced
+    await page.getByRole("button", { name: "Andere Reaktion ausprobieren" }).click();
+    await page.getByRole("radio", { name: /Danke, dass du es mir erzählst/ }).check();
+    await page.getByRole("button", { name: "Antwort bestätigen" }).click();
+    await expect(page.getByRole("button", { name: "Andere Reaktion ausprobieren" })).toBeVisible();
+    await page.getByRole("button", { name: "Weiter" }).click();
+    await page.getByRole("textbox").fill("Mist, das klingt nach einer schweren Aufgabe.");
+    await page.getByRole("button", { name: "Mit Musterantwort vergleichen" }).click();
+    await expect(page.getByText(/Magst du erzählen, wie sie war/)).toBeVisible();
+    await page.getByRole("button", { name: "Ohne Einschätzung weiter" }).click();
+    await page.getByRole("textbox").fill("Okay, dann später. Sag Bescheid, wenn du reden magst.");
+    await page.getByRole("button", { name: "Mit Musterantwort vergleichen" }).click();
+    await expect(
+      page.getByRole("heading", { name: "Woran erkennst du eine hilfreiche Reaktion?" }),
+    ).toBeVisible();
+    await expect(page.getByText(/Vermeidet unbelegte Annahmen über Fleiß/)).toBeVisible();
+  });
+
+  test("Freie Antwort ohne Selbsteinschätzung bringt trotzdem +15", async ({ page }) => {
+    await startClock(page);
+    await open(page, "/lesson/62");
+    await page.getByRole("button", { name: "Reaktion wählen" }).click();
+    await page.getByRole("radio", { name: /Danke, dass du es mir erzählst/ }).check();
+    await page.getByRole("button", { name: "Antwort bestätigen" }).click();
+    await page.getByRole("button", { name: "Weiter" }).click();
+    await page.getByRole("textbox").fill("Das klingt frustrierend. Magst du erzählen?");
+    await page.getByRole("button", { name: "Mit Musterantwort vergleichen" }).click();
+    await page.getByRole("button", { name: "Ohne Einschätzung weiter" }).click();
+    await page.getByRole("button", { name: "Überspringen" }).click();
+    await page.getByRole("button", { name: "Lektion abschließen" }).click();
+    await expect(page.getByTestId("lesson-xp")).toHaveText("35 XP");
   });
 
   test("Übersprungene freie Antwort bringt keine Punkte dafür", async ({ page }) => {

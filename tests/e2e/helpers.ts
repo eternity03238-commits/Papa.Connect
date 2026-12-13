@@ -23,14 +23,14 @@ export async function completeLesson62(
   await page.getByRole("button", { name: "Reaktion wählen" }).click();
 
   if (opts.wrongFirst) {
-    await page.getByRole("radio", { name: /Warum hast du nicht mehr gelernt/ }).check();
+    await page.getByRole("radio", { name: /Eine Drei\? Du kannst das doch besser/ }).check();
     await page.getByRole("button", { name: "Antwort bestätigen" }).click();
     await expect(
       page.getByRole("status").getByText("Kann das Gespräch belasten", { exact: true }),
     ).toBeVisible();
-    await page.getByRole("button", { name: "Noch einmal wählen" }).click();
+    await page.getByRole("button", { name: "Andere Reaktion ausprobieren" }).click();
   }
-  await page.getByRole("radio", { name: /Wie zufrieden bist du selbst damit/ }).check();
+  await page.getByRole("radio", { name: /Danke, dass du es mir erzählst/ }).check();
   await page.getByRole("button", { name: "Antwort bestätigen" }).click();
   await expect(page.getByRole("status").getByText("Hilfreich", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Weiter" }).click();
@@ -39,7 +39,7 @@ export async function completeLesson62(
   if (opts.free !== false) {
     await page.getByRole("textbox").fill("Wie geht es dir selbst mit der Note?");
     await page.getByRole("button", { name: "Mit Musterantwort vergleichen" }).click();
-    await page.getByRole("button", { name: "Sitzt" }).click();
+    await page.getByRole("button", { name: "Das traue ich mir zu" }).click();
   } else {
     await page.getByRole("button", { name: "Überspringen" }).click();
   }
@@ -47,7 +47,7 @@ export async function completeLesson62(
   await expect(page.getByRole("heading", { name: "Gleiche Haltung, neue Lage" })).toBeVisible();
   await page.getByRole("textbox").fill("Schön, dass du dich freust. Was hat geholfen?");
   await page.getByRole("button", { name: "Mit Musterantwort vergleichen" }).click();
-  await page.getByRole("button", { name: "Teilweise" }).click();
+  await page.getByRole("button", { name: "Ich möchte weiter üben" }).click();
 
   await expect(page.getByRole("heading", { name: "Mitnehmen in den Alltag" })).toBeVisible();
   if (opts.mission) await page.getByRole("checkbox", { name: /Mission übernehmen/ }).check();

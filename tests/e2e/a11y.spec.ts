@@ -28,7 +28,7 @@ for (const scheme of ["light", "dark"] as const) {
       await page.emulateMedia({ reducedMotion: "reduce" });
       await open(page, "/lesson/62");
       await page.getByRole("button", { name: "Reaktion wählen" }).click();
-      await page.getByRole("radio", { name: /Okay, ich denke/ }).check();
+      await page.getByRole("radio", { name: /Ach, eine Drei ist doch völlig okay/ }).check();
       await page.getByRole("button", { name: "Antwort bestätigen" }).click();
       const results = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag22aa"])

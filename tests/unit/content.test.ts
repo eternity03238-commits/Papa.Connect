@@ -113,6 +113,35 @@ const v2Sample = {
   source_category: "public_health_guidance",
 };
 
+describe("Lieferungen C01 / C06", () => {
+  const { lessons, worlds } = loadContent();
+
+  it("lädt Lektion 62 als v2 ohne redaktionelle Befunde", () => {
+    const l62 = lessons.find((l) => l.id === 62)!;
+    expect(l62.sourceFormat).toBe(2);
+    expect(l62.options.every((o) => o.intent && o.mayLandAs)).toBe(true);
+    expect(l62.options.some((o) => o.mayLandAs?.startsWith("Vielleicht kommt an"))).toBe(false);
+    const findings = auditContent(lessons).filter((f) => f.lessonIds.includes(62));
+    expect(findings).toEqual([]);
+  });
+
+  it("lädt Welt-Metadaten für alle zehn Welten", () => {
+    expect(
+      worlds.every((w) => w.description && w.learningPromise && w.badge && w.illustrationAlt),
+    ).toBe(true);
+    expect(worlds.every((w) => (w.description ?? "").length <= 140)).toBe(true);
+  });
+
+  it("bricht ab, wenn ein Welttitel von lessons.json abweicht", () => {
+    const dir = mkdtempSync(path.join(tmpdir(), "pc-content-"));
+    copyFileSync("content/lessons.json", path.join(dir, "lessons.json"));
+    const worldsRaw = JSON.parse(readFileSync("content/worlds.json", "utf8"));
+    worldsRaw[0].title = "Andere Welt";
+    writeFileSync(path.join(dir, "worlds.json"), JSON.stringify(worldsRaw));
+    expect(() => loadContent(dir)).toThrow(/differs/);
+  });
+});
+
 describe("v2 overlay", () => {
   it("accepts a valid v2 lesson and overrides v1", () => {
     expect(LessonV2.safeParse(v2Sample).success).toBe(true);
