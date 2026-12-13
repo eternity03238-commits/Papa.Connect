@@ -1,0 +1,130 @@
+{
+  "id": 62,
+  "version": 2,
+  "world": 7,
+  "title": "Die berüchtigte Drei",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": true,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support",
+    "emotional_safety",
+    "conversation"
+  ],
+  "objectives": [
+    "Auf eine unerwartete Note zunächst ohne Bewertung oder Unterstellung reagieren und die Sicht des Kindes erfragen.",
+    "Einen möglichen nächsten Lernschritt erst nach Klärung des Unterstützungsbedarfs anbieten."
+  ],
+  "scenario": {
+    "context": "Beim Abendtelefonat erzählt dir dein Kind von der Mathearbeit. Du hattest mit einer Zwei gerechnet. Du weißt noch nicht, wie schwer die Arbeit war oder wie sich dein Kind mit dem Ergebnis fühlt.",
+    "child_line": "Papa, ich hab eine Drei in Mathe."
+  },
+  "options": [
+    {
+      "id": "expectation",
+      "text": "Eine Drei? Du kannst das doch besser. Hast du genug gelernt?",
+      "quality": "unhelpful",
+      "feedback": "Du verbindest die Note sofort mit einer Erwartung und stellst die Vorbereitung infrage, obwohl du noch nichts darüber weißt. Das kann aus einer freiwilligen Mitteilung eine Rechtfertigung machen. Frage zuerst, wie dein Kind das Ergebnis selbst einschätzt.",
+      "intent": "Ich möchte, dass mein Kind seine Möglichkeiten nutzt.",
+      "may_land_as": "Vielleicht kommt an: Ich muss Papa erklären, warum ich nicht besser war."
+    },
+    {
+      "id": "reassure",
+      "text": "Ach, eine Drei ist doch völlig okay. Mach dir keinen Kopf.",
+      "quality": "partial",
+      "feedback": "Du signalisierst, dass die Note kein Drama ist, und vermeidest einen Vorwurf. Falls dein Kind enttäuscht ist, kann das schnelle Beruhigen aber an seinem Gefühl vorbeigehen. Lass offen, ob es zufrieden oder enttäuscht ist.",
+      "intent": "Ich möchte den Druck herausnehmen.",
+      "may_land_as": "Vielleicht kommt an: Papa meint es gut, aber meine eigene Einschätzung ist gerade nicht gefragt."
+    },
+    {
+      "id": "ask-perspective",
+      "text": "Danke, dass du es mir erzählst. Wie zufrieden bist du selbst damit?",
+      "quality": "helpful",
+      "feedback": "Du würdigst, dass dein Kind dir die Note mitteilt, und fragst nach seiner eigenen Sicht, ohne Zufriedenheit oder Enttäuschung vorauszusetzen. So bleibt Raum für ein Gespräch über die tatsächliche Erfahrung. Wenn es nicht darüber sprechen möchte, darfst du das akzeptieren.",
+      "intent": "Ich möchte verstehen, wie mein Kind die Arbeit erlebt hat.",
+      "may_land_as": "Vielleicht kommt an: Ich darf erzählen, wie es für mich war, ohne mich verteidigen zu müssen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Dein Kind ergänzt: „Ich hab echt gelernt und trotzdem war die letzte Aufgabe total schwer.“ Antworte in ein bis zwei Sätzen. Greife die berichtete Vorbereitung oder Schwierigkeit auf und lass offen, ob jetzt Unterstützung gewünscht ist.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Mist, die letzte Aufgabe war wohl echt knifflig. Magst du erzählen, wie sie war?"
+      },
+      {
+        "style": "direkt",
+        "text": "Du hast dich vorbereitet und bist bei der letzten Aufgabe hängen geblieben. Sollen wir irgendwann gemeinsam draufschauen, oder lieber jetzt nicht?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Das klingt frustrierend, wenn man gelernt hat und es trotzdem schwierig wird. Möchtest du gerade erzählen oder lieber an etwas anderes denken?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Nimmt die berichtete Schwierigkeit ernst, ohne sie kleinzureden oder dem Kind ein Gefühl zuzuschreiben.",
+        "levels": {
+          "0": "Macht die Schwierigkeit lächerlich, bestreitet sie oder wertet das Kind ab.",
+          "1": "Reagiert neutral oder beruhigt pauschal, ohne die konkrete Schwierigkeit aufzugreifen.",
+          "2": "Greift die Schwierigkeit konkret auf oder erkundet das Gefühl vorsichtig."
+        }
+      },
+      {
+        "dimension": "learning_support",
+        "criterion": "Vermeidet unbelegte Annahmen über Fleiß oder Fähigkeiten und bietet Hilfe bei Bedarf an.",
+        "levels": {
+          "0": "Unterstellt mangelndes Lernen oder fordert sofort eine Verbesserung.",
+          "1": "Vermeidet Vorwürfe, gibt aber ungefragt einen Lernratschlag.",
+          "2": "Vermeidet Unterstellungen und lässt dem Kind die Wahl, ob oder wann es Hilfe möchte."
+        }
+      },
+      {
+        "dimension": "conversation",
+        "criterion": "Knüpft an die Mitteilung an, ohne einen Rechtfertigungszwang zu erzeugen.",
+        "levels": {
+          "0": "Stellt eine vorwurfsvolle Frage oder wechselt in ein Verhör.",
+          "1": "Antwortet freundlich, aber ohne Bezug zur genannten Aufgabe.",
+          "2": "Greift die Vorbereitung oder Aufgabe auf und stellt höchstens eine nicht vorwurfsvolle Anschlussfrage oder lässt bewusst Raum."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Dein Kind sagt nach einem Englischtest: „Hab eine Vier. Ist mir egal, ich will jetzt zocken.“ Du möchtest die Lernentwicklung nicht aus dem Blick verlieren.",
+    "prompt": "Formuliere eine kurze Reaktion, die den aktuellen Gesprächswunsch respektiert und einen späteren Lernschritt offenhält, ohne eine bessere Note einzufordern.",
+    "model_answer": "Okay, dann lassen wir das für jetzt. Wenn du später über die Arbeit reden möchtest, können wir das gern machen. Falls wir gemeinsam etwas fürs Lernen planen müssen, suchen wir dafür einen ruhigen Zeitpunkt."
+  },
+  "mission": {
+    "text": "Wenn sich ein Notengespräch von selbst ergibt, frage zuerst nach der Sicht deines Kindes. Verzichte in diesem Moment auf Vergleiche, Unterstellungen und sofortige Tipps. Gibt es kein Notengespräch, übe den Satz für dich an einem fiktiven Beispiel; initiiere kein zusätzliches Gespräch für die Mission.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was war mein erster innerer Impuls bei der Note? Welche Information fehlte mir für eine faire Einschätzung? Wie kann ich beim nächsten Mal zunächst Interesse zeigen, auch wenn ich andere Erwartungen habe?"
+  },
+  "recall": [
+    {
+      "prompt": "Ein Kind nennt eine Note, ohne zu sagen, wie es sich damit fühlt. Was ist ein sinnvoller erster Schritt?",
+      "answer": "Die eigene Bewertung zurückstellen und nach seiner Sicht fragen, etwa: Wie zufrieden bist du selbst damit?"
+    },
+    {
+      "prompt": "Warum kann „Du bist doch so schlau, das kannst du besser“ trotz guter Absicht Druck erzeugen?",
+      "answer": "Die Formulierung verbindet Fähigkeit mit einer Leistungserwartung und kann eine Rechtfertigung verlangen, bevor die tatsächliche Situation bekannt ist."
+    },
+    {
+      "prompt": "Dein Kind sagt, es habe wenig gelernt. Wie sprichst du Verantwortung an, ohne es abzuwerten?",
+      "answer": "Erst die Aussage aufnehmen; dann gemeinsam bei Bedarf einen realistischen nächsten Schritt besprechen, etwa: Was möchtest du beim nächsten Mal anders machen? Soll ich dich dabei unterstützen?"
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-13",
+      "note": "Individuelle Perspektiven, konkrete Feedbacks, freie Varianten, beobachtbare Rubrik und drei Transfer-Abrufkarten ergänzt; fachliche Freigabe offen."
+    }
+  ]
+}
