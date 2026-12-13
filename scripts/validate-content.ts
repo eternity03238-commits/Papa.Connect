@@ -1,0 +1,31 @@
+/* Validates all lesson content. Exit 1 on schema errors or editorial blockers. */
+import { loadContent } from "../src/content/load";
+import { auditContent } from "../src/content/quality";
+
+try {
+  const { lessons, worlds } = loadContent();
+  const findings = auditContent(lessons);
+  const blockers = findings.filter((f) => f.severity === "blocker");
+  const v2 = lessons.filter((l) => l.sourceFormat === 2).length;
+
+  console.log(
+    `✔ Schema gültig: ${lessons.length} Lektionen in ${worlds.length} Welten (v2: ${v2}, v1: ${lessons.length - v2})`,
+  );
+  for (const f of findings) {
+    const ids =
+      f.lessonIds.length > 12 ? `${f.lessonIds.length} Lektionen` : f.lessonIds.join(", ");
+    console.log(
+      `${f.severity === "blocker" ? "✖" : "⚠"} [${f.code}] ${f.message}${ids ? ` (${ids})` : ""}`,
+    );
+  }
+  if (blockers.length) {
+    console.error(`\n${blockers.length} Blocker – Content kann nicht ausgeliefert werden.`);
+    process.exit(1);
+  }
+  console.log(
+    `\nKeine Blocker. ${findings.length} redaktionelle Hinweise (Content-Status: Entwurf).`,
+  );
+} catch (err) {
+  console.error("✖ Content ungültig:\n", err instanceof Error ? err.message : err);
+  process.exit(1);
+}

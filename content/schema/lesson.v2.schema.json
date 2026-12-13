@@ -1,0 +1,403 @@
+{
+  "title": "PAPA CONNECT Lesson v2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "world": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "in_review",
+        "approved",
+        "retired"
+      ]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "needs_editorial_review",
+        "needs_expert_review",
+        "approved"
+      ]
+    },
+    "critical": {
+      "default": false,
+      "type": "boolean"
+    },
+    "challenge": {
+      "type": "boolean"
+    },
+    "skill_tags": {
+      "minItems": 1,
+      "maxItems": 3,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "development_autonomy",
+          "listening",
+          "conversation",
+          "contact",
+          "emotional_safety",
+          "strengths",
+          "learning_support",
+          "conflict_patchwork"
+        ]
+      }
+    },
+    "objectives": {
+      "minItems": 1,
+      "maxItems": 2,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "scenario": {
+      "type": "object",
+      "properties": {
+        "context": {
+          "type": "string",
+          "minLength": 1
+        },
+        "child_line": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "context",
+        "child_line"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "minItems": 3,
+      "maxItems": 3,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "quality": {
+            "type": "string",
+            "enum": [
+              "helpful",
+              "partial",
+              "unhelpful"
+            ]
+          },
+          "feedback": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Individuelles Feedback zur konkreten Formulierung, 2–3 Sätze"
+          },
+          "intent": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Split-Screen links: Was ich meine (fiktive Absicht des Erwachsenen)"
+          },
+          "may_land_as": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Split-Screen rechts: Was ankommen könnte (Möglichkeit, keine Vorhersage)"
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "quality",
+          "feedback",
+          "intent",
+          "may_land_as"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "free_task": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_answers": {
+          "minItems": 2,
+          "maxItems": 3,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "style": {
+                "type": "string",
+                "enum": [
+                  "kurz",
+                  "direkt",
+                  "empathisch"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "style",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rubric": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "dimension": {
+                "type": "string",
+                "enum": [
+                  "development_autonomy",
+                  "listening",
+                  "conversation",
+                  "contact",
+                  "emotional_safety",
+                  "strengths",
+                  "learning_support",
+                  "conflict_patchwork"
+                ]
+              },
+              "criterion": {
+                "type": "string",
+                "minLength": 1
+              },
+              "levels": {
+                "type": "object",
+                "properties": {
+                  "0": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "1": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "2": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "0",
+                  "1",
+                  "2"
+                ],
+                "additionalProperties": false,
+                "description": "Observable descriptors: 0 = noch nicht, 1 = teilweise, 2 = gezeigt"
+              }
+            },
+            "required": [
+              "dimension",
+              "criterion",
+              "levels"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "prompt",
+        "model_answers",
+        "rubric"
+      ],
+      "additionalProperties": false
+    },
+    "transfer": {
+      "type": "object",
+      "properties": {
+        "scenario": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_answer": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "scenario",
+        "prompt",
+        "model_answer"
+      ],
+      "additionalProperties": false
+    },
+    "mission": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "optional": {
+          "type": "boolean",
+          "const": true
+        }
+      },
+      "required": [
+        "text",
+        "optional"
+      ],
+      "additionalProperties": false
+    },
+    "reflection": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "prompt"
+      ],
+      "additionalProperties": false
+    },
+    "recall": {
+      "minItems": 1,
+      "maxItems": 5,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "answer": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "prompt",
+          "answer"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source_category": {
+      "type": "string",
+      "enum": [
+        "public_health_guidance",
+        "developmental_psychology",
+        "learning_science",
+        "editorial"
+      ]
+    },
+    "sources": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "title",
+          "url"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "changelog": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "date": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "version",
+          "date",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "world",
+    "title",
+    "status",
+    "review_status",
+    "challenge",
+    "skill_tags",
+    "objectives",
+    "scenario",
+    "options",
+    "free_task",
+    "transfer",
+    "mission",
+    "reflection",
+    "recall",
+    "source_category"
+  ],
+  "additionalProperties": false
+}
