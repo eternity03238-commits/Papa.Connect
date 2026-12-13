@@ -66,6 +66,19 @@ begin
   end;
   assert failed, 'free text in payload was accepted';
 
+  -- self assessment is optional (R01): absent or null is accepted, unknown values are not
+  select * into r from public.sync_learning_events(jsonb_build_array(
+    jsonb_build_object('id', gen_random_uuid(), 'type', 'free_answer', 'lesson_id', 1, 'occurred_at', now(), 'payload', '{}'::jsonb),
+    jsonb_build_object('id', gen_random_uuid(), 'type', 'free_answer', 'lesson_id', 2, 'occurred_at', now(), 'payload', jsonb_build_object('selfAssessment', null))));
+  assert r.accepted = 2 and r.xp_total = 75, format('optional self assessment: %s', row_to_json(r));
+  failed := false;
+  begin
+    perform public.sync_learning_events(jsonb_build_array(
+      jsonb_build_object('id', gen_random_uuid(), 'type', 'free_answer', 'lesson_id', 3, 'occurred_at', now(), 'payload', jsonb_build_object('selfAssessment', 'perfekt'))));
+  exception when others then failed := true;
+  end;
+  assert failed, 'unknown self assessment was accepted';
+
   -- future-dated events are rejected
   failed := false;
   begin
