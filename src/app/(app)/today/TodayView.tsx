@@ -1,0 +1,242 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { START_PATH } from "@/content/normalize";
+import type { LessonSummary } from "@/content/summaries";
+import { SKILL_LABELS } from "@/content/schema";
+import { Button, ButtonLink, Dialog, Notice, useToast } from "@/components/ui";
+import { LightPath } from "@/components/ui/LightPath";
+import { planSession } from "@/lib/engine/planner";
+import { progressFor } from "@/lib/engine/progress";
+import { XP } from "@/lib/engine/xp";
+import { useLearning } from "@/lib/progress/LearningProvider";
+import { formatRelativeDay } from "@/lib/format";
+import s from "./today.module.css";
+
+function greeting(ready: boolean) {
+  if (!ready) return "Hallo.";
+  const h = new Date().getHours();
+  if (h < 5) return "Gute Nacht.";
+  if (h < 11) return "Guten Morgen.";
+  if (h < 18) return "Guten Tag.";
+  return "Guten Abend.";
+}
+
+export function TodayView({
+  lessons,
+  worlds,
+}: {
+  lessons: LessonSummary[];
+  worlds: { id: number; title: string }[];
+}) {
+  const { progress, now, ready, events, record } = useLearning();
+  const toast = useToast();
+  const byId = useMemo(() => new Map(lessons.map((l) => [l.id, l])), [lessons]);
+  const [showAlternatives, setShowAlternatives] = useState(false);
+  const [missionFor, setMissionFor] = useState<number | null>(null);
+
+  const recent = useMemo(
+    () =>
+      events
+        .filter((e) => e.type === "lesson_completed")
+        .map((e) => e.lessonId)
+        .reverse(),
+    [events],
+  );
+  const plan = useMemo(
+    () => planSession({ lessons, progress, now, startPath: START_PATH, recentLessonIds: recent }),
+    [lessons, progress, now, recent],
+  );
+
+  const pathSteps = START_PATH.map((id) => ({
+    id,
+    title: byId.get(id)?.title ?? "",
+    done: ["practiced", "review_due", "consolidated"].includes(progressFor(progress, id).status),
+  }));
+  const doneCount = pathSteps.filter((p) => p.done).length;
+  const currentIndex =
+    plan.reason === "start_path" ? START_PATH.indexOf(plan.next!) : START_PATH.length - 1;
+  const next = plan.next !== null ? byId.get(plan.next) : undefined;
+
+  const upcoming = [...progress.values()]
+    .filter((p) => p.review && p.review.dueAt > now)
+    .sort((a, b) => a.review!.dueAt.localeCompare(b.review!.dueAt))[0];
+  const openMissions = [...progress.values()].filter(
+    (p) => p.missionAccepted && !p.missionReflected,
+  );
+
+  return (
+    <div className={s.page}>
+      <header className={s.intro}>
+        <h1>{greeting(ready)}</h1>
+        <p className="muted">Eine Lektion dauert etwa fünf Minuten. Heute ist kein Muss.</p>
+      </header>
+
+      {next && (
+        <section className={s.hero} aria-labelledby="next-title">
+          <div className={s.heroTop}>
+            <p className={s.heroKicker}>
+              {plan.reason === "start_path"
+                ? `14 Tage für mehr Verbindung, Tag ${currentIndex + 1}`
+                : `Vorschlag aus „${worlds[next.world - 1]?.title}“`}
+            </p>
+            {plan.reason === "start_path" && (
+              <p className={s.heroCount} aria-hidden>
+                {doneCount}/14
+              </p>
+            )}
+          </div>
+          {plan.reason === "start_path" && (
+            <LightPath
+              steps={pathSteps}
+              current={currentIndex}
+              label={`Startpfad: ${doneCount} von 14 Tagen erledigt.`}
+            />
+          )}
+          <h2 id="next-title" className={s.heroTitle}>
+            {next.title}
+          </h2>
+          <p className={s.heroObjective}>{next.objective}</p>
+          <div className={s.heroActions}>
+            <ButtonLink href={`/lesson/${next.id}`} variant="onNight">
+              Lektion starten
+            </ButtonLink>
+            {plan.alternatives.length > 0 && (
+              <button
+                type="button"
+                className={s.heroSwitch}
+                aria-expanded={showAlternatives}
+                aria-controls="alternatives"
+                onClick={() => setShowAlternatives((v) => !v)}
+              >
+                Lieber etwas anderes
+              </button>
+            )}
+          </div>
+          {showAlternatives && (
+            <ul id="alternatives" className={s.alternatives}>
+              {plan.alternatives.map((id) => {
+                const l = byId.get(id)!;
+                return (
+                  <li key={id}>
+                    <Link href={`/lesson/${id}`}>
+                      <span>{l.title}</span>
+                      <span className={s.altMeta}>{SKILL_LABELS[l.skillTags[0]!]}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+              <li>
+                <Link href="/learn">
+                  <span>Alle Lektionen ansehen</span>
+                </Link>
+              </li>
+            </ul>
+          )}
+        </section>
+      )}
+
+      <section className={s.block} aria-labelledby="reviews-title">
+        <h2 id="reviews-title" className={s.blockTitle}>
+          Wiederholen
+        </h2>
+        {plan.reviews.length ? (
+          <div className={s.reviewTeaser}>
+            <p>
+              {plan.reviews.length === 1
+                ? "Eine Abrufkarte ist fällig."
+                : `${plan.reviews.length} Abrufkarten sind fällig.`}{" "}
+              <span className="muted">Kurz erinnern festigt mehr als erneut lesen.</span>
+            </p>
+            <ul className={s.reviewList}>
+              {plan.reviews.map((id) => (
+                <li key={id}>{byId.get(id)?.title}</li>
+              ))}
+            </ul>
+            <ButtonLink href="/review">Wiederholung starten</ButtonLink>
+          </div>
+        ) : (
+          <p className="muted">
+            {upcoming
+              ? `Nichts fällig. Nächste Abrufkarte ${formatRelativeDay(upcoming.review!.dueAt, now)}.`
+              : "Nach deiner ersten Lektion erscheinen hier kurze Abrufkarten, zeitlich verteilt."}
+          </p>
+        )}
+      </section>
+
+      {openMissions.length > 0 && (
+        <section className={s.block} aria-labelledby="missions-title">
+          <h2 id="missions-title" className={s.blockTitle}>
+            Deine Missionen
+          </h2>
+          <ul className={s.missions}>
+            {openMissions.map((m) => (
+              <li key={m.lessonId} className={s.mission}>
+                <div>
+                  <p className={s.missionText}>{byId.get(m.lessonId)?.title}</p>
+                  <p className="muted small">Ausprobiert oder nicht: beides ist in Ordnung.</p>
+                </div>
+                <Button variant="secondary" onClick={() => setMissionFor(m.lessonId)}>
+                  Reflektieren
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <Notice icon="device">
+        Dein Fortschritt bleibt in diesem Browser auf diesem Gerät. Ein persönliches Konto folgt.{" "}
+        <Link href="/settings">Daten verwalten</Link>
+      </Notice>
+
+      <MissionDialog
+        lesson={missionFor !== null ? byId.get(missionFor) : undefined}
+        onClose={() => setMissionFor(null)}
+        onDone={(id) => {
+          record({ type: "mission_reflected", lessonId: id });
+          setMissionFor(null);
+          toast({ text: "Mission reflektiert", xp: XP.mission });
+        }}
+      />
+    </div>
+  );
+}
+
+function MissionDialog({
+  lesson,
+  onClose,
+  onDone,
+}: {
+  lesson?: LessonSummary;
+  onClose: () => void;
+  onDone: (id: number) => void;
+}) {
+  const [text, setText] = useState("");
+  return (
+    <Dialog
+      open={Boolean(lesson)}
+      onClose={onClose}
+      title="Mission reflektieren"
+      actions={
+        <>
+          <Button variant="ghost" onClick={onClose}>
+            Später
+          </Button>
+          <Button onClick={() => lesson && onDone(lesson.id)}>Reflexion abschließen</Button>
+        </>
+      }
+    >
+      <p className="muted">{lesson?.title}</p>
+      <label className={s.field}>
+        <span>Was hast du ausprobiert, und was hast du dabei an dir selbst bemerkt?</span>
+        <textarea rows={4} value={text} onChange={(e) => setText(e.target.value)} />
+      </label>
+      <p className="muted small">
+        Dein Text wird nicht gespeichert. Es zählt nur, dass du reflektiert hast, nicht wie das
+        Gespräch lief.
+      </p>
+    </Dialog>
+  );
+}

@@ -1,0 +1,222 @@
+/* ---------------------------------------------------------------- Button */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-8);
+  min-height: 48px;
+  min-width: 44px;
+  padding: 0 var(--s-24);
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font-weight: 650;
+  font-size: var(--fs-16);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--t-button) var(--ease),
+    border-color var(--t-button) var(--ease),
+    transform var(--t-button) var(--ease),
+    box-shadow var(--t-button) var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+.button:active:not([aria-disabled="true"]) {
+  transform: scale(0.98);
+}
+.primary {
+  background: var(--primary);
+  color: var(--primary-ink);
+}
+.primary:hover:not([aria-disabled="true"]) {
+  background: color-mix(in srgb, var(--primary) 88%, var(--ink));
+}
+.secondary {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--ink);
+}
+.secondary:hover:not([aria-disabled="true"]) {
+  border-color: var(--primary);
+}
+.ghost {
+  background: transparent;
+  color: var(--primary);
+  padding: 0 var(--s-12);
+}
+.ghost:hover:not([aria-disabled="true"]) {
+  background: var(--primary-soft);
+}
+.onNight {
+  background: var(--light);
+  color: #0d2a2c;
+}
+.onNight:hover:not([aria-disabled="true"]) {
+  background: #a6ecd0;
+}
+.button[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.block {
+  width: 100%;
+}
+.spinner {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  animation: spin 700ms linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ------------------------------------------------------------ ProgressRing */
+.ring {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+.ring > svg {
+  transform: rotate(-90deg);
+}
+.ringTrack {
+  stroke: var(--border);
+}
+.ringValue {
+  stroke: var(--primary);
+  stroke-linecap: round;
+  transition: stroke-dashoffset var(--t-ring) var(--ease);
+}
+.ringLabel {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: var(--fs-14);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------ Notice / chips */
+.notice {
+  display: flex;
+  gap: var(--s-12);
+  align-items: flex-start;
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--surface-sunken);
+  color: var(--muted);
+  font-size: var(--fs-14);
+}
+.notice svg {
+  flex: none;
+  margin-top: 2px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: var(--fs-14);
+  font-weight: 600;
+  background: var(--primary-soft);
+  color: var(--ink);
+}
+.chipAccent {
+  background: var(--accent-soft);
+}
+.chipDraft {
+  background: transparent;
+  border: 1px dashed var(--border);
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* ------------------------------------------------------------------ Toast */
+.toastRegion {
+  position: fixed;
+  z-index: 50;
+  left: 50%;
+  bottom: calc(var(--nav-h) + var(--s-16) + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: grid;
+  gap: var(--s-8);
+  width: min(92vw, 420px);
+  pointer-events: none;
+}
+@media (min-width: 960px) {
+  .toastRegion {
+    bottom: var(--s-24);
+  }
+}
+.toast {
+  display: flex;
+  align-items: center;
+  gap: var(--s-12);
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-20);
+  background: var(--night);
+  color: #f1f8f5;
+  box-shadow: var(--shadow-2);
+  font-weight: 600;
+  animation: toastIn var(--t-card) var(--ease);
+}
+.toastXp {
+  color: var(--glow);
+  font-variant-numeric: tabular-nums;
+}
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* ----------------------------------------------------------------- Dialog */
+.dialog {
+  width: min(92vw, 460px);
+  padding: 0;
+  border: none;
+  border-radius: var(--r-28);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-2);
+}
+.dialog::backdrop {
+  background: rgb(11 32 39 / 0.55);
+  backdrop-filter: blur(3px);
+}
+.dialog[open] {
+  animation: toastIn var(--t-card) var(--ease);
+}
+.dialogBody {
+  padding: var(--s-24);
+  display: grid;
+  gap: var(--s-16);
+}
+.dialogActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--s-8);
+}
+
+/* ------------------------------------------------------------- EmptyState */
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: var(--s-12);
+  padding: var(--s-24);
+  border-radius: var(--r-20);
+  border: 1.5px dashed var(--border);
+}
+.empty svg {
+  color: var(--primary);
+}
