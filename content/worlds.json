@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Die Welt meines Kindes",
+    "description": "Entwicklungsbedürfnisse und zunehmende Eigenständigkeit verstehen.",
+    "learning_promise": "Du sprichst altersgerecht und lässt Raum für eigene Entscheidungen.",
+    "badge": {
+      "name": "Kinderversteher",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und im Abschlusstraining Autonomie respektiert."
+    },
+    "illustration_alt": "Ein Lichtpfad führt zu einem offenen Horizont."
+  },
+  {
+    "id": 2,
+    "title": "Die Kunst des Zuhörens",
+    "description": "Aufmerksam bleiben, Gehörtes prüfen und nicht vorschnell beraten.",
+    "learning_promise": "Du greifst Aussagen auf und fragst bei Unsicherheit nach.",
+    "badge": {
+      "name": "Zuhör-Profi",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und aufmerksames Zuhören in der Challenge geübt."
+    },
+    "illustration_alt": "Zwei ruhige Lichtwellen treffen sich in einem Kreis."
+  },
+  {
+    "id": 3,
+    "title": "Fragen, die Türen öffnen",
+    "description": "Gesprächsfäden finden und wechselseitige Gespräche gestalten.",
+    "learning_promise": "Du stellst anschlussfähige Fragen und akzeptierst Gesprächsgrenzen.",
+    "badge": {
+      "name": "Gesprächskünstler",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und einen Gesprächsfaden im Training fortgeführt."
+    },
+    "illustration_alt": "Ein offenes Tor mit mehreren verbundenen Lichtpfaden."
+  },
+  {
+    "id": 4,
+    "title": "Telefonieren über Distanz",
+    "description": "Kontaktformen und kurze gemeinsame Momente ohne Druck gestalten.",
+    "learning_promise": "Du bietest passende Kontaktmöglichkeiten an und respektierst ein Nein.",
+    "badge": {
+      "name": "Brückenbauer",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und eine respektvolle Kontaktaufnahme trainiert."
+    },
+    "illustration_alt": "Eine leuchtende Brücke verbindet zwei Ufer."
+  },
+  {
+    "id": 5,
+    "title": "Emotionale Sicherheit",
+    "description": "Gefühle ernst nehmen und auf Angst, Scham und Wut respektvoll reagieren.",
+    "learning_promise": "Du erkennst Gefühle an, ohne sie zu bewerten oder zu verspotten.",
+    "badge": {
+      "name": "Sicherer Hafen",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und eine schwierige Gefühlsäußerung respektvoll beantwortet."
+    },
+    "illustration_alt": "Ein geschützter Hafen mit warmem Licht."
+  },
+  {
+    "id": 6,
+    "title": "Der Stärkenentdecker",
+    "description": "Konkrete Stärken entdecken und unabhängig von Leistung wertschätzen.",
+    "learning_promise": "Du benennst beobachtbares Verhalten ohne Vergleich oder versteckte Kritik.",
+    "badge": {
+      "name": "Potenzialentdecker",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und konkrete Anerkennung in mehreren Szenarien formuliert."
+    },
+    "illustration_alt": "Ein geschliffener Lichtkristall mit mehreren Facetten."
+  },
+  {
+    "id": 7,
+    "title": "Schule ohne Leistungsdruck",
+    "description": "Noten, Motivation und Lernschritte ohne Rechtfertigungsdruck besprechen.",
+    "learning_promise": "Du erfragst die Sicht des Kindes und bietest passende Lernhilfe an.",
+    "badge": {
+      "name": "Lernbegleiter",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und ein Notengespräch ohne Abwertung trainiert."
+    },
+    "illustration_alt": "Ein gewundener Pfad steigt in sanften Stufen an."
+  },
+  {
+    "id": 8,
+    "title": "Konflikte und Selbstregulation",
+    "description": "Eigene Impulse wahrnehmen, Grenzen respektvoll setzen und Fehler reparieren.",
+    "learning_promise": "Du reagierst auf Widerspruch besonnen und übernimmst Verantwortung.",
+    "badge": {
+      "name": "Vertrauensarchitekt",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und eine Entschuldigung ohne Rechtfertigung formuliert."
+    },
+    "illustration_alt": "Zwei getrennte goldene Bögen werden durch Licht verbunden."
+  },
+  {
+    "id": 9,
+    "title": "Vater in einer Patchwork-Familie",
+    "description": "Verlässlichkeit zwischen Haushalten ohne Loyalitätsdruck gestalten.",
+    "learning_promise": "Du hältst Erwachsenenkonflikte vom Kind fern und respektierst beide Lebenswelten.",
+    "badge": {
+      "name": "Verlässlicher Anker",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und eine kindzentrierte Patchwork-Situation trainiert."
+    },
+    "illustration_alt": "Zwei Inseln mit eigenem Licht sind durch einen Weg verbunden."
+  },
+  {
+    "id": 10,
+    "title": "Eine Beziehung fürs Leben",
+    "description": "Kontaktgewohnheiten anpassen und Veränderungen langfristig reflektieren.",
+    "learning_promise": "Du entwickelst verlässliche Rituale und akzeptierst wachsende Selbstständigkeit.",
+    "badge": {
+      "name": "Beziehungsarchitekt",
+      "criterion": "Du hast die zehn Lektionen bearbeitet und in einer kombinierten Challenge mehrere Kompetenzen angewandt."
+    },
+    "illustration_alt": "Ein goldener Kompass über einem weiten Horizont."
+  }
+]
