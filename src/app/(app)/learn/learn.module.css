@@ -1,0 +1,132 @@
+.page {
+  display: grid;
+  gap: var(--s-24);
+}
+.head {
+  display: grid;
+  gap: var(--s-12);
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: var(--s-8);
+  min-height: 48px;
+  padding: 0 var(--s-16);
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+}
+.search:focus-within {
+  border-color: var(--primary);
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: none;
+  min-height: 44px;
+  outline: none;
+  color: var(--ink);
+}
+.worlds {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-8);
+}
+.world {
+  border-radius: var(--r-20);
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+  overflow: hidden;
+}
+.worldHead {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--s-16);
+  min-height: 72px;
+  padding: var(--s-12) var(--s-16);
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.worldText {
+  display: grid;
+}
+.worldTitle {
+  font-weight: 700;
+}
+.chevron {
+  color: var(--muted);
+  transition: transform var(--t-card) var(--ease);
+}
+.world[data-open] .chevron {
+  transform: rotate(180deg);
+}
+.worldBody {
+  padding: 0 var(--s-16) var(--s-16);
+}
+.lessons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.lessons::before {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 24px;
+  bottom: 24px;
+  width: 2px;
+  background: linear-gradient(var(--border), var(--border));
+  opacity: 0.9;
+}
+.lesson {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  align-items: center;
+  gap: var(--s-8);
+  min-height: 56px;
+  padding: var(--s-4) var(--s-8) var(--s-4) 0;
+  border-radius: var(--r-12);
+  color: var(--ink);
+  text-decoration: none;
+}
+.lesson:hover {
+  background: var(--surface-sunken);
+}
+.node {
+  justify-self: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--muted);
+  position: relative;
+  z-index: 1;
+}
+.lesson[data-status="practiced"] .node,
+.lesson[data-status="consolidated"] .node {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.lesson[data-status="review_due"] .node {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.lesson[data-status="skipped"] .node {
+  border-style: dashed;
+}
+.lessonText {
+  display: grid;
+}
+.lessonTitle {
+  font-weight: 600;
+}

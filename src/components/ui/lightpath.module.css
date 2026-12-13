@@ -1,0 +1,57 @@
+.figure {
+  margin: 0;
+}
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.trail {
+  fill: none;
+  stroke: var(--light);
+  stroke-opacity: 0.22;
+  stroke-width: 2;
+  stroke-dasharray: 2 7;
+  stroke-linecap: round;
+}
+.lit {
+  fill: none;
+  stroke: var(--light);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  animation: walk 1100ms var(--ease) 200ms both;
+}
+@keyframes walk {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+.node {
+  transition: r var(--t-ring) var(--ease);
+}
+.open .node {
+  fill: var(--night);
+  stroke: var(--light);
+  stroke-opacity: 0.5;
+  stroke-width: 1.5;
+}
+.done .node {
+  fill: var(--light);
+}
+.current .node {
+  fill: var(--glow);
+}
+.halo {
+  animation: halo 900ms var(--ease) 1100ms both;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@keyframes halo {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}

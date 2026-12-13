@@ -1,0 +1,11 @@
+/* Writes the v2 lesson JSON Schema – the contract for editorial deliveries. */
+import { writeFileSync } from "node:fs";
+import { z } from "zod";
+import { LessonV2 } from "../src/content/schema";
+
+const schema = z.toJSONSchema(LessonV2, { target: "draft-2020-12", io: "input" });
+writeFileSync(
+  "content/schema/lesson.v2.schema.json",
+  JSON.stringify({ title: "PAPA CONNECT Lesson v2", ...schema }, null, 2) + "\n",
+);
+console.log("content/schema/lesson.v2.schema.json geschrieben");

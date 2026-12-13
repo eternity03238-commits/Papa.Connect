@@ -1,0 +1,483 @@
+.flow {
+  min-height: 100dvh;
+}
+
+/* ------------------------------------------------------------ top bar */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  align-items: center;
+  gap: var(--s-12);
+  padding: var(--s-8) var(--s-16);
+  padding-top: max(var(--s-8), env(safe-area-inset-top));
+  background: color-mix(in srgb, var(--background) 90%, transparent);
+  backdrop-filter: blur(12px);
+}
+.close {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+.close:hover {
+  background: var(--surface-sunken);
+}
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+.steps li {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--border);
+  transition: background-color var(--t-ring) var(--ease);
+}
+.steps .stepDone {
+  background: var(--primary);
+}
+.steps .stepCurrent {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+}
+.stepCount {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  min-width: 2.5em;
+  text-align: right;
+}
+
+/* ------------------------------------------------------------ layout */
+.main {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--s-16) var(--s-16) var(--s-48);
+  display: grid;
+  gap: var(--s-24);
+}
+.lessonHead {
+  display: grid;
+  gap: var(--s-8);
+}
+.world {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-8);
+  color: var(--muted);
+  font-size: var(--fs-14);
+  font-weight: 600;
+}
+.title {
+  font-size: var(--fs-24);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8);
+}
+.stage {
+  display: grid;
+  gap: var(--s-16);
+  animation: stageIn var(--t-card) var(--ease);
+}
+@keyframes stageIn {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+}
+.stepLabel {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--primary);
+}
+.stepTitle {
+  font-size: var(--fs-20);
+  margin-top: calc(-1 * var(--s-12));
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8);
+  align-items: center;
+  margin-top: var(--s-8);
+}
+
+/* ------------------------------------------------------------ scene */
+.scene {
+  margin: 0;
+  position: relative;
+  padding: var(--s-24) var(--s-24) var(--s-16) calc(var(--s-24) + 8px);
+  border-radius: var(--r-28);
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+}
+.scene::before {
+  content: "";
+  position: absolute;
+  left: var(--s-16);
+  top: var(--s-24);
+  bottom: var(--s-24);
+  width: 3px;
+  border-radius: 2px;
+  background: linear-gradient(var(--light), var(--primary) 45%, var(--accent));
+}
+.sceneContext {
+  color: var(--muted);
+  margin-bottom: var(--s-8);
+}
+.sceneLine {
+  margin: 0;
+}
+.sceneLine p {
+  font-size: clamp(1.5rem, 1.15rem + 1.6vw, 2.125rem);
+  line-height: 1.22;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.sceneCaption {
+  margin-top: var(--s-16);
+  font-size: var(--fs-14);
+  color: var(--muted);
+}
+.sceneCompact {
+  padding: var(--s-16) var(--s-16) var(--s-12) calc(var(--s-16) + 12px);
+  border-radius: var(--r-20);
+}
+.sceneCompact::before {
+  left: var(--s-12);
+  top: var(--s-16);
+  bottom: var(--s-16);
+}
+.sceneCompact .sceneLine p {
+  font-size: var(--fs-20);
+  line-height: 1.3;
+}
+.sceneCompact .sceneCaption {
+  margin-top: var(--s-8);
+}
+
+/* ------------------------------------------------------------ choices */
+.choices {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-12);
+}
+.choice {
+  position: relative;
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: var(--s-12);
+  align-items: start;
+  padding: var(--s-16);
+  min-height: 56px;
+  border-radius: var(--r-20);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  transition:
+    border-color var(--t-button) var(--ease),
+    background-color var(--t-button) var(--ease),
+    transform var(--t-button) var(--ease);
+}
+.choice:hover {
+  border-color: color-mix(in srgb, var(--primary) 50%, var(--border));
+}
+.choice:active {
+  transform: scale(0.99);
+}
+.choice input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.choice:has(input:focus-visible) {
+  box-shadow: var(--focus);
+}
+.choice[data-selected] {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.choiceDot {
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  border-radius: 50%;
+  border: 2px solid var(--muted);
+  display: grid;
+  place-items: center;
+  transition: border-color var(--t-button) var(--ease);
+}
+.choice[data-selected] .choiceDot {
+  border-color: var(--primary);
+}
+.choice[data-selected] .choiceDot::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+.choiceText {
+  font-weight: 550;
+}
+
+/* ------------------------------------------------------------ feedback */
+.helpful {
+  --tone: var(--primary);
+  --tone-soft: var(--primary-soft);
+}
+.partial {
+  --tone: var(--accent);
+  --tone-soft: var(--accent-soft);
+}
+.unhelpful {
+  --tone: var(--danger);
+  --tone-soft: var(--danger-soft);
+}
+.mark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-8);
+  color: var(--tone);
+  font-weight: 700;
+}
+.markLabel {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: var(--fs-14);
+}
+.markLabelLarge {
+  font-size: var(--fs-20);
+}
+.feedback {
+  display: grid;
+  gap: var(--s-12);
+  padding: var(--s-24);
+  border-radius: var(--r-28);
+  background: var(--surface);
+  border-top: 4px solid var(--tone);
+  box-shadow: var(--shadow-1);
+  animation: reveal var(--t-reveal) var(--ease);
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.feedbackQuote {
+  font-weight: 600;
+}
+.feedbackText {
+  max-width: 60ch;
+}
+.objective {
+  padding-top: var(--s-12);
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+.objective strong {
+  display: block;
+  color: var(--ink);
+  font-size: var(--fs-14);
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-12);
+}
+.split > div {
+  padding: var(--s-12);
+  border-radius: var(--r-12);
+  background: var(--tone-soft);
+}
+.splitLabel {
+  font-weight: 700;
+  font-size: var(--fs-14);
+}
+.splitNote {
+  grid-column: 1 / -1;
+}
+@media (max-width: 420px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+}
+.compare summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: 650;
+  color: var(--primary);
+  cursor: pointer;
+}
+.compare ul {
+  list-style: none;
+  margin: var(--s-8) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-12);
+}
+.compare li {
+  display: grid;
+  gap: 4px;
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--surface);
+}
+
+/* ------------------------------------------------------------ practice */
+.prompt {
+  font-weight: 650;
+}
+.textarea {
+  width: 100%;
+  padding: var(--s-16);
+  border-radius: var(--r-20);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  font-size: var(--fs-16);
+  resize: vertical;
+  min-height: 112px;
+}
+.textarea:focus-visible {
+  border-color: var(--primary);
+  border-radius: var(--r-20);
+}
+.textarea[readonly] {
+  background: var(--surface-sunken);
+}
+.warning {
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+}
+.reveal {
+  display: grid;
+  gap: var(--s-8);
+  padding: var(--s-24);
+  border-radius: var(--r-28);
+  background: var(--primary-soft);
+  animation: reveal var(--t-reveal) var(--ease);
+}
+.revealTitle {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--muted);
+}
+.revealTitle:not(:first-child) {
+  margin-top: var(--s-8);
+}
+.model {
+  font-size: var(--fs-20);
+  font-weight: 650;
+  line-height: 1.3;
+}
+.rubric {
+  margin: 0;
+  padding-left: 1.2em;
+}
+.assess {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.assess legend {
+  font-weight: 650;
+  margin-bottom: var(--s-12);
+}
+.assessButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8);
+}
+.situation {
+  padding: var(--s-16) var(--s-24);
+  border-radius: var(--r-20);
+  border: 1.5px dashed var(--border);
+}
+.situationLabel {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--primary);
+}
+.situationText {
+  font-size: var(--fs-20);
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------ mission */
+.missionCard {
+  display: grid;
+  gap: var(--s-12);
+  padding: var(--s-24);
+  border-radius: var(--r-28);
+  background: var(--surface);
+  border-left: 4px solid var(--accent);
+  box-shadow: var(--shadow-1);
+}
+.missionLabel {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--muted);
+}
+.missionText {
+  font-size: var(--fs-20);
+  font-weight: 650;
+  line-height: 1.3;
+}
+.missionNote {
+  font-size: var(--fs-14);
+  color: var(--muted);
+}
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-12);
+  min-height: 44px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.toggle input {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--primary);
+  flex: none;
+}
+.reflection {
+  display: grid;
+  gap: var(--s-8);
+}
+
+@media (min-width: 960px) {
+  .top {
+    padding-left: max(var(--s-16), calc((100vw - 760px) / 2));
+    padding-right: max(var(--s-16), calc((100vw - 760px) / 2));
+  }
+  .main {
+    padding-top: var(--s-32);
+  }
+  .title {
+    font-size: var(--fs-32);
+  }
+}
