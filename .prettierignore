@@ -1,0 +1,5 @@
+.next
+node_modules
+content/lessons.json
+playwright-report
+test-results
