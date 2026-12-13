@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { ToastProvider } from "@/components/ui";
+import { AccountProvider } from "@/lib/auth/AccountProvider";
 import { LearningProvider } from "@/lib/progress/LearningProvider";
 import { themeBootScript } from "@/lib/theme/theme";
 import "./globals.css";
@@ -30,7 +31,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body>
         <LearningProvider>
-          <ToastProvider>{children}</ToastProvider>
+          <AccountProvider>
+            <ToastProvider>{children}</ToastProvider>
+          </AccountProvider>
         </LearningProvider>
       </body>
     </html>

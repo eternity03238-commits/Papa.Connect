@@ -24,6 +24,8 @@ interface LearningContextValue {
   now: string;
   record: (events: NewEvent | NewEvent[]) => LearningEvent[];
   reset: () => void;
+  /** persistence boundary, used by the account sync */
+  repository: ProgressRepository;
 }
 
 const LearningContext = createContext<LearningContextValue | null>(null);
@@ -78,6 +80,7 @@ export function LearningProvider({
       now,
       record,
       reset: () => repo.clear(),
+      repository: repo,
     }),
     [ready, events, progress, xp, now, record, repo],
   );

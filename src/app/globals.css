@@ -109,6 +109,13 @@ h3,
 p {
   margin: 0;
 }
+/* long German compounds must never force horizontal scrolling at 320 px */
+h1,
+h2,
+h3 {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
 h1 {
   font-size: var(--fs-32);
   line-height: 1.15;

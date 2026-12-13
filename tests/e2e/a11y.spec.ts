@@ -2,7 +2,16 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { open } from "./helpers";
 
-const ROUTES = ["/", "/today", "/learn", "/review", "/settings", "/lesson/62"];
+const ROUTES = [
+  "/",
+  "/today",
+  "/learn",
+  "/review",
+  "/settings",
+  "/lesson/62",
+  "/login",
+  "/privacy",
+];
 
 for (const scheme of ["light", "dark"] as const) {
   test.describe(`axe (${scheme})`, () => {

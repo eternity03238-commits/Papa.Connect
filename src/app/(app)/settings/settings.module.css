@@ -46,3 +46,8 @@
   background: var(--primary);
   color: var(--primary-ink);
 }
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8);
+}
