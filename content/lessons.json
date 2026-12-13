@@ -1,0 +1,3817 @@
+{
+  "version": 1,
+  "worlds": [
+    "Die Welt meines Kindes",
+    "Die Kunst des Zuhörens",
+    "Fragen, die Türen öffnen",
+    "Telefonieren über Distanz",
+    "Emotionale Sicherheit",
+    "Der Stärkenentdecker",
+    "Schule ohne Leistungsdruck",
+    "Konflikte und Selbstregulation",
+    "Vater in einer Patchwork-Familie",
+    "Eine Beziehung fürs Leben"
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "world": 1,
+      "title": "Kein kleines Kind mehr",
+      "objective": "Autonomie anerkennen statt verniedlichen.",
+      "scenario": "Dein Sohn sagt: Ich kann meine Tasche allein packen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Na, mein kleiner Schatz, das kann Papa besser.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Autonomie anerkennen statt verniedlichen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Autonomie anerkennen statt verniedlichen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Klar. Sag Bescheid, falls du Hilfe brauchst.",
+          "feedback": "Hilfreich: Autonomie anerkennen statt verniedlichen.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Klar. Sag Bescheid, falls du Hilfe brauchst.",
+      "transfer": "Er will allein ein Geschenk aussuchen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Autonomie anerkennen statt verniedlichen.",
+      "mission": "Bitte ihn um seine Einschätzung zu einer gemeinsamen Entscheidung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 2,
+      "world": 1,
+      "title": "Intelligenz ist nicht Reife",
+      "objective": "Organisation und Fachwissen sind unterschiedliche Fähigkeiten.",
+      "scenario": "Ich verstehe Mathe, aber ich vergesse dauernd mein Heft.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Du bist doch schlau, das darf dir nicht passieren.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Organisation und Fachwissen sind unterschiedliche Fähigkeiten.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Organisation und Fachwissen sind unterschiedliche Fähigkeiten.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Das Organisieren ist gerade schwierig. Was könnte dir helfen?",
+          "feedback": "Hilfreich: Organisation und Fachwissen sind unterschiedliche Fähigkeiten.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Das Organisieren ist gerade schwierig. Was könnte dir helfen?",
+      "transfer": "Er kennt die Regeln, vergisst aber seine Sporttasche.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Organisation und Fachwissen sind unterschiedliche Fähigkeiten.",
+      "mission": "Trenne bei einem Fehler Wissen von Organisation.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 3,
+      "world": 1,
+      "title": "Der Wechsel aufs Gymnasium",
+      "objective": "Neue Abläufe können zusätzliche Aufmerksamkeit beanspruchen.",
+      "scenario": "Heute hatten wir schon wieder einen anderen Raum.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Das ist doch nun wirklich nicht schwer.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Neue Abläufe können zusätzliche Aufmerksamkeit beanspruchen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Neue Abläufe können zusätzliche Aufmerksamkeit beanspruchen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Ganz schön viel Neues. Wie findest du dich inzwischen zurecht?",
+          "feedback": "Hilfreich: Neue Abläufe können zusätzliche Aufmerksamkeit beanspruchen.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ganz schön viel Neues. Wie findest du dich inzwischen zurecht?",
+      "transfer": "Er verwechselt zwei Lehrkräfte.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Neue Abläufe können zusätzliche Aufmerksamkeit beanspruchen.",
+      "mission": "Lass dir freiwillig einen neuen Schulablauf erklären.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 4,
+      "world": 1,
+      "title": "Freunde werden wichtiger",
+      "objective": "Freundschaften und Elternbindung müssen nicht konkurrieren.",
+      "scenario": "Am Samstag möchte ich mit einem Freund spielen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Freundschaften und Elternbindung müssen nicht konkurrieren.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du siehst mich so selten, ich sollte wichtiger sein.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Freundschaften und Elternbindung müssen nicht konkurrieren.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Okay, lass uns schauen, wie wir das mit unserer Zeit verbinden.",
+          "feedback": "Hilfreich: Freundschaften und Elternbindung müssen nicht konkurrieren.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay, lass uns schauen, wie wir das mit unserer Zeit verbinden.",
+      "transfer": "Er möchte mit einem Freund telefonieren.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Freundschaften und Elternbindung müssen nicht konkurrieren.",
+      "mission": "Plane einen Freiraum beim Besuch ein.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 5,
+      "world": 1,
+      "title": "Freiheit und Unterstützung",
+      "objective": "Wahlmöglichkeiten innerhalb sinnvoller Grenzen fördern Selbstständigkeit.",
+      "scenario": "Ich will selbst entscheiden, was ich anziehe.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Gerne. Schau nur, dass es warm genug ist.",
+          "feedback": "Hilfreich: Wahlmöglichkeiten innerhalb sinnvoller Grenzen fördern Selbstständigkeit.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Nein, ich weiß besser, was dir steht.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Wahlmöglichkeiten innerhalb sinnvoller Grenzen fördern Selbstständigkeit.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Wahlmöglichkeiten innerhalb sinnvoller Grenzen fördern Selbstständigkeit.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Gerne. Schau nur, dass es warm genug ist.",
+      "transfer": "Er möchte selbst sein Frühstück aussuchen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Wahlmöglichkeiten innerhalb sinnvoller Grenzen fördern Selbstständigkeit.",
+      "mission": "Biete eine echte Wahl mit angemessenem Rahmen an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 6,
+      "world": 1,
+      "title": "Warum er wenig erzählt",
+      "objective": "Knappheit kann Müdigkeit, Gewohnheit oder fehlendes Interesse bedeuten.",
+      "scenario": "War okay. Mehr weiß ich nicht.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Jetzt erzähl endlich mal ausführlich.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Knappheit kann Müdigkeit, Gewohnheit oder fehlendes Interesse bedeuten.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Okay. Ich erzähle dir kurz etwas Lustiges von mir, wenn du magst.",
+          "feedback": "Hilfreich: Knappheit kann Müdigkeit, Gewohnheit oder fehlendes Interesse bedeuten.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Knappheit kann Müdigkeit, Gewohnheit oder fehlendes Interesse bedeuten.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay. Ich erzähle dir kurz etwas Lustiges von mir, wenn du magst.",
+      "transfer": "Er antwortet nur mit einem Emoji.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Knappheit kann Müdigkeit, Gewohnheit oder fehlendes Interesse bedeuten.",
+      "mission": "Akzeptiere eine kurze Antwort ohne Nachbohren.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 7,
+      "world": 1,
+      "title": "Seine Interessen",
+      "objective": "Neugier auf seine Welt ist unabhängig von eigener Begeisterung möglich.",
+      "scenario": "Ich habe in Minecraft eine automatische Farm gebaut.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Neugier auf seine Welt ist unabhängig von eigener Begeisterung möglich.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Wie funktioniert die? Zeigst du mir das irgendwann?",
+          "feedback": "Hilfreich: Neugier auf seine Welt ist unabhängig von eigener Begeisterung möglich.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Das ist Zeitverschwendung. Lern lieber.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Neugier auf seine Welt ist unabhängig von eigener Begeisterung möglich.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wie funktioniert die? Zeigst du mir das irgendwann?",
+      "transfer": "Er begeistert sich für Sammelkarten.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Neugier auf seine Welt ist unabhängig von eigener Begeisterung möglich.",
+      "mission": "Lass dir ein Hobby erklären, ohne zu korrigieren.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 8,
+      "world": 1,
+      "title": "Unsichtbare Unsicherheit",
+      "objective": "Gefühle sind Hypothesen, keine Tatsachen über das Kind.",
+      "scenario": "Ist mir doch egal, ob ich mitspielen darf.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gefühle sind Hypothesen, keine Tatsachen über das Kind.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du bist offensichtlich traurig, gib es zu.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gefühle sind Hypothesen, keine Tatsachen über das Kind.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Okay. Falls es dich doch beschäftigt, kannst du mir davon erzählen.",
+          "feedback": "Hilfreich: Gefühle sind Hypothesen, keine Tatsachen über das Kind.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay. Falls es dich doch beschäftigt, kannst du mir davon erzählen.",
+      "transfer": "Er sagt nach einem Streit: Egal.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gefühle sind Hypothesen, keine Tatsachen über das Kind.",
+      "mission": "Formuliere eine Einladung statt einer Gefühlsdiagnose.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 9,
+      "world": 1,
+      "title": "Absicht und Wirkung",
+      "objective": "Gute Absicht hebt belastende Wirkung nicht auf.",
+      "scenario": "Du fragst schon wieder nach Noten, Papa.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Stimmt, das war heute viel. Worüber möchtest du reden?",
+          "feedback": "Hilfreich: Gute Absicht hebt belastende Wirkung nicht auf.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gute Absicht hebt belastende Wirkung nicht auf.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ich frage nur, weil mir deine Zukunft wichtig ist.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gute Absicht hebt belastende Wirkung nicht auf.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Stimmt, das war heute viel. Worüber möchtest du reden?",
+      "transfer": "Er findet einen Ratschlag nervig.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gute Absicht hebt belastende Wirkung nicht auf.",
+      "mission": "Beobachte einen Moment, in dem deine Absicht anders ankommt.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 10,
+      "world": 1,
+      "title": "Die Welt mit elf – Challenge",
+      "objective": "Müdigkeit, Autonomie und Freundschaften zugleich respektieren.",
+      "scenario": "Schule war anstrengend. Ich will lieber mit meinem Freund spielen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Erst erzählst du mir alles von der Schule.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Müdigkeit, Autonomie und Freundschaften zugleich respektieren.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Verstehe. Wollen wir kurz quatschen oder später?",
+          "feedback": "Hilfreich: Müdigkeit, Autonomie und Freundschaften zugleich respektieren.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Müdigkeit, Autonomie und Freundschaften zugleich respektieren.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Verstehe. Wollen wir kurz quatschen oder später?",
+      "transfer": "Er ist nach einem langen Tag wortkarg.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Müdigkeit, Autonomie und Freundschaften zugleich respektieren.",
+      "mission": "Plane ein Gespräch mit einem offenen Ende.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 11,
+      "world": 2,
+      "title": "Zuhören statt antworten",
+      "objective": "Eine Geschichte erst verstehen, bevor man sie bewertet.",
+      "scenario": "Wir hatten heute Streit wegen der Mannschaft ...",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Erzähl weiter, ich höre zu.",
+          "feedback": "Hilfreich: Eine Geschichte erst verstehen, bevor man sie bewertet.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eine Geschichte erst verstehen, bevor man sie bewertet.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ich weiß schon, was du jetzt machen musst.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eine Geschichte erst verstehen, bevor man sie bewertet.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Erzähl weiter, ich höre zu.",
+      "transfer": "Er schildert einen Streit beim Spielen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eine Geschichte erst verstehen, bevor man sie bewertet.",
+      "mission": "Warte eine vollständige Aussage ab.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 12,
+      "world": 2,
+      "title": "Multitasking-Falle",
+      "objective": "Aufmerksamkeit wird durch Verhalten sichtbar.",
+      "scenario": "Papa, hörst du überhaupt zu? Du tippst schon wieder.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Du hast recht. Ich lege das weg. Erzähl bitte weiter, wenn du magst.",
+          "feedback": "Hilfreich: Aufmerksamkeit wird durch Verhalten sichtbar.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Aufmerksamkeit wird durch Verhalten sichtbar.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ich kann doch gleichzeitig tippen und zuhören.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Aufmerksamkeit wird durch Verhalten sichtbar.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du hast recht. Ich lege das weg. Erzähl bitte weiter, wenn du magst.",
+      "transfer": "Während des Gesprächs kommt eine Mail.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Aufmerksamkeit wird durch Verhalten sichtbar.",
+      "mission": "Lege beim nächsten Anruf alle anderen Tätigkeiten weg.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 13,
+      "world": 2,
+      "title": "Drei Sekunden Stille",
+      "objective": "Pausen erlauben Nachdenken; sie sind kein Fehler.",
+      "scenario": "Ich weiß nicht ...",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Ich warte kurz. Du musst nicht sofort antworten.",
+          "feedback": "Hilfreich: Pausen erlauben Nachdenken; sie sind kein Fehler.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Pausen erlauben Nachdenken; sie sind kein Fehler.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Hallo? Sag doch endlich was!",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Pausen erlauben Nachdenken; sie sind kein Fehler.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich warte kurz. Du musst nicht sofort antworten.",
+      "transfer": "Nach einer Frage bleibt es still.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Pausen erlauben Nachdenken; sie sind kein Fehler.",
+      "mission": "Lass eine kurze natürliche Pause stehen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 14,
+      "world": 2,
+      "title": "Was hat er wirklich gesagt?",
+      "objective": "Fakten und eigene Schlussfolgerungen auseinanderhalten.",
+      "scenario": "Ich war mit Leo in der Mensa, danach hatten wir Sport.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Ach, du hattest mit Leo Sport.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Fakten und eigene Schlussfolgerungen auseinanderhalten.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Fakten und eigene Schlussfolgerungen auseinanderhalten.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Du warst mit Leo essen und danach war Sport, richtig?",
+          "feedback": "Hilfreich: Fakten und eigene Schlussfolgerungen auseinanderhalten.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du warst mit Leo essen und danach war Sport, richtig?",
+      "transfer": "Er nennt zwei unterschiedliche Termine.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Fakten und eigene Schlussfolgerungen auseinanderhalten.",
+      "mission": "Fasse eine Aussage vorsichtig und korrekt zusammen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 15,
+      "world": 2,
+      "title": "Spiegeln statt interpretieren",
+      "objective": "Spiegeln bleibt nah an der Aussage und offen für Korrektur.",
+      "scenario": "Unser Lehrer hat heute die Gruppen neu eingeteilt. Total nervig.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Du hasst wohl deinen Lehrer.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Spiegeln bleibt nah an der Aussage und offen für Korrektur.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Spiegeln bleibt nah an der Aussage und offen für Korrektur.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Die neue Einteilung nervt dich offenbar. Was genau daran?",
+          "feedback": "Hilfreich: Spiegeln bleibt nah an der Aussage und offen für Korrektur.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Die neue Einteilung nervt dich offenbar. Was genau daran?",
+      "transfer": "Er sagt, ein Spiel sei unfair gewesen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Spiegeln bleibt nah an der Aussage und offen für Korrektur.",
+      "mission": "Benutze einmal klingt so, als ob.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 16,
+      "world": 2,
+      "title": "Emotionen wahrnehmen",
+      "objective": "Behutsame Gefühlsfragen lassen Raum für seine Sicht.",
+      "scenario": "Ich hab die ganze Zeit auf die Nachricht gewartet.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "War das enttäuschend für dich oder eher nervig?",
+          "feedback": "Hilfreich: Behutsame Gefühlsfragen lassen Raum für seine Sicht.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Behutsame Gefühlsfragen lassen Raum für seine Sicht.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du bist immer viel zu empfindlich.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Behutsame Gefühlsfragen lassen Raum für seine Sicht.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "War das enttäuschend für dich oder eher nervig?",
+      "transfer": "Ein Freund sagt kurzfristig ab.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Behutsame Gefühlsfragen lassen Raum für seine Sicht.",
+      "mission": "Frage einmal nach einem Gefühl ohne es festzulegen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 17,
+      "world": 2,
+      "title": "Nicht immer eine Lösung",
+      "objective": "Rat ist hilfreicher, wenn er erwünscht ist; bei Gefahr handeln Erwachsene.",
+      "scenario": "Mein Freund hat mich heute geärgert.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Möchtest du einfach erzählen oder zusammen überlegen?",
+          "feedback": "Hilfreich: Rat ist hilfreicher, wenn er erwünscht ist; bei Gefahr handeln Erwachsene.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann sag ihm morgen sofort, dass er aufhören soll.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Rat ist hilfreicher, wenn er erwünscht ist; bei Gefahr handeln Erwachsene.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Rat ist hilfreicher, wenn er erwünscht ist; bei Gefahr handeln Erwachsene.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Möchtest du einfach erzählen oder zusammen überlegen?",
+      "transfer": "Er ärgert sich über ein verlorenes Spiel.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Rat ist hilfreicher, wenn er erwünscht ist; bei Gefahr handeln Erwachsene.",
+      "mission": "Frage vor einem Ratschlag nach dem Wunsch des Kindes.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 18,
+      "world": 2,
+      "title": "Erinnern ohne Verdrehen",
+      "objective": "Erinnerung ist fehlbar; Korrektur muss kein Streit werden.",
+      "scenario": "Nein, das war nicht Tom, das war Ben.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Nein, du hast mir Tom gesagt.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Erinnerung ist fehlbar; Korrektur muss kein Streit werden.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Erinnerung ist fehlbar; Korrektur muss kein Streit werden.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Danke, dann habe ich das verwechselt.",
+          "feedback": "Hilfreich: Erinnerung ist fehlbar; Korrektur muss kein Streit werden.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke, dann habe ich das verwechselt.",
+      "transfer": "Er korrigiert den Namen einer Lehrerin.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Erinnerung ist fehlbar; Korrektur muss kein Streit werden.",
+      "mission": "Gestehe eine Erinnerungslücke ein.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 19,
+      "world": 2,
+      "title": "Unterbrechen erkennen",
+      "objective": "Reparatur nach Unterbrechen gibt den Gesprächsraum zurück.",
+      "scenario": "Und dann hat er ... Papa, lass mich ausreden.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Warte, das ist jetzt wichtiger.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Reparatur nach Unterbrechen gibt den Gesprächsraum zurück.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Sorry, erzähl weiter.",
+          "feedback": "Hilfreich: Reparatur nach Unterbrechen gibt den Gesprächsraum zurück.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Reparatur nach Unterbrechen gibt den Gesprächsraum zurück.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Sorry, erzähl weiter.",
+      "transfer": "Er sucht mitten im Satz nach einem Wort.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Reparatur nach Unterbrechen gibt den Gesprächsraum zurück.",
+      "mission": "Bemerke eine Unterbrechung und gib das Wort zurück.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 20,
+      "world": 2,
+      "title": "Zuhör-Labor – Challenge",
+      "objective": "Präsenz, Reparatur und verlässliche Alternativen verbinden.",
+      "scenario": "Ich wollte dir noch vom Turnier erzählen, aber du bist beschäftigt.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Erzähl einfach, ich höre nebenbei zu.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Präsenz, Reparatur und verlässliche Alternativen verbinden.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Ich mache das hier aus. Falls jetzt nicht passt, finden wir einen ruhigen Moment.",
+          "feedback": "Hilfreich: Präsenz, Reparatur und verlässliche Alternativen verbinden.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Präsenz, Reparatur und verlässliche Alternativen verbinden.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich mache das hier aus. Falls jetzt nicht passt, finden wir einen ruhigen Moment.",
+      "transfer": "Ein Arbeitsanruf kommt während eures Gesprächs.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Präsenz, Reparatur und verlässliche Alternativen verbinden.",
+      "mission": "Vereinbare einen ruhigen Zeitpunkt und halte ihn ein.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 21,
+      "world": 3,
+      "title": "Die Gut-Falle",
+      "objective": "Konkrete freiwillige Impulse erleichtern Erzählen.",
+      "scenario": "Wie war die Schule? – Gut.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Konkrete freiwillige Impulse erleichtern Erzählen.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Gut ist keine Antwort, was habt ihr alles gemacht?",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Konkrete freiwillige Impulse erleichtern Erzählen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Gab es heute etwas Lustiges? Oder lieber ein anderes Thema?",
+          "feedback": "Hilfreich: Konkrete freiwillige Impulse erleichtern Erzählen.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Gab es heute etwas Lustiges? Oder lieber ein anderes Thema?",
+      "transfer": "Er sagt auf Wie war dein Tag? nur Okay.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Konkrete freiwillige Impulse erleichtern Erzählen.",
+      "mission": "Stelle eine konkrete Frage außerhalb der Schule.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 22,
+      "world": 3,
+      "title": "Offene und geschlossene Fragen",
+      "objective": "Eine offene Frage bietet Raum; geschlossene Fragen sind für Absprachen nützlich.",
+      "scenario": "Ich habe ein neues Spiel ausprobiert.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Ist es gut? Ist es schwer? Ist es teuer?",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eine offene Frage bietet Raum; geschlossene Fragen sind für Absprachen nützlich.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eine offene Frage bietet Raum; geschlossene Fragen sind für Absprachen nützlich.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Was gefällt dir daran bisher am meisten?",
+          "feedback": "Hilfreich: Eine offene Frage bietet Raum; geschlossene Fragen sind für Absprachen nützlich.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was gefällt dir daran bisher am meisten?",
+      "transfer": "Er erwähnt einen neuen Comic.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eine offene Frage bietet Raum; geschlossene Fragen sind für Absprachen nützlich.",
+      "mission": "Verwandle eine Ja-nein-Frage in eine Was-Frage.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 23,
+      "world": 3,
+      "title": "Fragen mit Erlebnisbezug",
+      "objective": "Ein kleiner Anker hilft, Erinnerungen abzurufen.",
+      "scenario": "Heute war eigentlich nichts Besonderes.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ein kleiner Anker hilft, Erinnerungen abzurufen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Was war heute anders als gestern, falls dir etwas einfällt?",
+          "feedback": "Hilfreich: Ein kleiner Anker hilft, Erinnerungen abzurufen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann geh doch den ganzen Tag von morgens an durch.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ein kleiner Anker hilft, Erinnerungen abzurufen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was war heute anders als gestern, falls dir etwas einfällt?",
+      "transfer": "Er kommt vom Ausflug zurück.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ein kleiner Anker hilft, Erinnerungen abzurufen.",
+      "mission": "Frage nach einem konkreten Moment statt einem Tagesbericht.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 24,
+      "world": 3,
+      "title": "Was wäre wenn",
+      "objective": "Spielerische Fragen können Nähe schaffen, wenn das Kind Lust hat.",
+      "scenario": "Mir ist langweilig.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Wenn wir morgen einen verrückten Rekord aufstellen könnten, welchen?",
+          "feedback": "Hilfreich: Spielerische Fragen können Nähe schaffen, wenn das Kind Lust hat.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann mach eben etwas Sinnvolles.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Spielerische Fragen können Nähe schaffen, wenn das Kind Lust hat.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Spielerische Fragen können Nähe schaffen, wenn das Kind Lust hat.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wenn wir morgen einen verrückten Rekord aufstellen könnten, welchen?",
+      "transfer": "Ihr wartet auf den Zug.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Spielerische Fragen können Nähe schaffen, wenn das Kind Lust hat.",
+      "mission": "Probiere einen Fantasieimpuls oder lass ihn einen erfinden.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 25,
+      "world": 3,
+      "title": "Die Warum-Falle",
+      "objective": "Neutrale Fragen suchen Ursachen ohne Charakterurteil.",
+      "scenario": "Ich hab die Hausaufgabe vergessen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Neutrale Fragen suchen Ursachen ohne Charakterurteil.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Wie ist es dazu gekommen?",
+          "feedback": "Hilfreich: Neutrale Fragen suchen Ursachen ohne Charakterurteil.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Warum bist du immer so unorganisiert?",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Neutrale Fragen suchen Ursachen ohne Charakterurteil.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wie ist es dazu gekommen?",
+      "transfer": "Er verpasst den Bus.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Neutrale Fragen suchen Ursachen ohne Charakterurteil.",
+      "mission": "Ersetze eine vorwurfsvolle Warum-Frage.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 26,
+      "world": 3,
+      "title": "Anknüpfen statt Themenwechsel",
+      "objective": "Anknüpfen zeigt Interesse am gewählten Thema.",
+      "scenario": "Ich hab heute zwei Tore geschossen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Und wie lief Mathe?",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Anknüpfen zeigt Interesse am gewählten Thema.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Zwei Tore! Wie ist eines davon entstanden?",
+          "feedback": "Hilfreich: Anknüpfen zeigt Interesse am gewählten Thema.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Anknüpfen zeigt Interesse am gewählten Thema.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Zwei Tore! Wie ist eines davon entstanden?",
+      "transfer": "Er erzählt von einem schwierigen Level.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Anknüpfen zeigt Interesse am gewählten Thema.",
+      "mission": "Greife ein Detail aus seiner Antwort auf.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 27,
+      "world": 3,
+      "title": "Erzähle auch von dir",
+      "objective": "Wechselseitiges Erzählen reduziert Interviewcharakter.",
+      "scenario": "Du stellst immer so viele Fragen.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Stimmt. Mir ist heute auch etwas Lustiges passiert, magst du es hören?",
+          "feedback": "Hilfreich: Wechselseitiges Erzählen reduziert Interviewcharakter.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ich muss doch wissen, was bei dir los ist.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Wechselseitiges Erzählen reduziert Interviewcharakter.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Wechselseitiges Erzählen reduziert Interviewcharakter.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Stimmt. Mir ist heute auch etwas Lustiges passiert, magst du es hören?",
+      "transfer": "Er fragt, wie dein Tag war.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Wechselseitiges Erzählen reduziert Interviewcharakter.",
+      "mission": "Erzähle eine kurze eigene Geschichte ohne Moral.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 28,
+      "world": 3,
+      "title": "Humor auf Augenhöhe",
+      "objective": "Gemeinsames Lachen endet dort, wo jemand beschämt wird.",
+      "scenario": "Bitte erzähl den Witz über mich nicht weiter.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Du verstehst aber auch keinen Spaß.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gemeinsames Lachen endet dort, wo jemand beschämt wird.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gemeinsames Lachen endet dort, wo jemand beschämt wird.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Okay, der Witz bleibt weg. Tut mir leid.",
+          "feedback": "Hilfreich: Gemeinsames Lachen endet dort, wo jemand beschämt wird.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay, der Witz bleibt weg. Tut mir leid.",
+      "transfer": "Er findet deinen Spitznamen unangenehm.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gemeinsames Lachen endet dort, wo jemand beschämt wird.",
+      "mission": "Achte darauf, ob der Humor für beide angenehm ist.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 29,
+      "world": 3,
+      "title": "Wenn er keine Lust hat",
+      "objective": "Ein Nein zum Gespräch ist nicht zwingend ein Nein zur Beziehung.",
+      "scenario": "Ich will jetzt nicht reden.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Für deinen Vater hast du wohl nie Zeit.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ein Nein zum Gespräch ist nicht zwingend ein Nein zur Beziehung.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Alles klar. Schön, dass du es sagst. Bis später.",
+          "feedback": "Hilfreich: Ein Nein zum Gespräch ist nicht zwingend ein Nein zur Beziehung.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ein Nein zum Gespräch ist nicht zwingend ein Nein zur Beziehung.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Alles klar. Schön, dass du es sagst. Bis später.",
+      "transfer": "Er lehnt Video ab.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ein Nein zum Gespräch ist nicht zwingend ein Nein zur Beziehung.",
+      "mission": "Akzeptiere ein Nein ohne Vorwurf.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 30,
+      "world": 3,
+      "title": "Gesprächsabenteuer – Challenge",
+      "objective": "Wahlfreiheit und Gegenseitigkeit sind wichtiger als Informationsmenge.",
+      "scenario": "Keine Ahnung, was ich erzählen soll.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Macht nichts. Soll ich dir kurz etwas zeigen oder wollen wir später reden?",
+          "feedback": "Hilfreich: Wahlfreiheit und Gegenseitigkeit sind wichtiger als Informationsmenge.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann sag wenigstens, was du in allen Fächern gemacht hast.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Wahlfreiheit und Gegenseitigkeit sind wichtiger als Informationsmenge.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Wahlfreiheit und Gegenseitigkeit sind wichtiger als Informationsmenge.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Macht nichts. Soll ich dir kurz etwas zeigen oder wollen wir später reden?",
+      "transfer": "Er ist nach zwei Fragen schon genervt.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Wahlfreiheit und Gegenseitigkeit sind wichtiger als Informationsmenge.",
+      "mission": "Beende ein stockendes Gespräch freundlich.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 31,
+      "world": 4,
+      "title": "Der richtige Zeitpunkt",
+      "objective": "Absprachen ermöglichen Kontakt ohne ständige Unterbrechung.",
+      "scenario": "Ich bin gerade mitten in einem Spiel.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Absprachen ermöglichen Kontakt ohne ständige Unterbrechung.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Mach das jetzt aus, ich rufe schließlich an.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Absprachen ermöglichen Kontakt ohne ständige Unterbrechung.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Passt später besser? Sag gern, wann es für dich passt.",
+          "feedback": "Hilfreich: Absprachen ermöglichen Kontakt ohne ständige Unterbrechung.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Passt später besser? Sag gern, wann es für dich passt.",
+      "transfer": "Er ist beim Abendessen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Absprachen ermöglichen Kontakt ohne ständige Unterbrechung.",
+      "mission": "Frage zu Beginn, ob es gerade passt.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 32,
+      "world": 4,
+      "title": "Die ersten 30 Sekunden",
+      "objective": "Ein warmer Einstieg vermittelt Interesse an der Person.",
+      "scenario": "Hallo Papa.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Na, welche Noten hast du heute bekommen?",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ein warmer Einstieg vermittelt Interesse an der Person.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ein warmer Einstieg vermittelt Interesse an der Person.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Hey, schön dich zu hören. Hast du gerade ein bisschen Zeit?",
+          "feedback": "Hilfreich: Ein warmer Einstieg vermittelt Interesse an der Person.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Hey, schön dich zu hören. Hast du gerade ein bisschen Zeit?",
+      "transfer": "Er klingt am Telefon müde.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ein warmer Einstieg vermittelt Interesse an der Person.",
+      "mission": "Beginne einen Anruf mit Gruß und Wahlmöglichkeit.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 33,
+      "world": 4,
+      "title": "Fünf gute Minuten",
+      "objective": "Qualität zählt mehr als Dauer.",
+      "scenario": "Ich muss gleich los.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Wir haben erst fünf Minuten geredet, bleib noch dran.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Qualität zählt mehr als Dauer.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Alles klar, schön, dass wir kurz gesprochen haben.",
+          "feedback": "Hilfreich: Qualität zählt mehr als Dauer.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Qualität zählt mehr als Dauer.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Alles klar, schön, dass wir kurz gesprochen haben.",
+      "transfer": "Er hat Training in zehn Minuten.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Qualität zählt mehr als Dauer.",
+      "mission": "Lass ein kurzes Gespräch ohne Verlängerungsdruck enden.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 34,
+      "world": 4,
+      "title": "Kamera an oder aus",
+      "objective": "Das Medium sollte gemeinsam gewählt werden.",
+      "scenario": "Ich will die Kamera heute nicht anmachen.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Okay, Audio reicht völlig.",
+          "feedback": "Hilfreich: Das Medium sollte gemeinsam gewählt werden.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann kann ich doch gar nicht sehen, ob du aufpasst.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Das Medium sollte gemeinsam gewählt werden.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Das Medium sollte gemeinsam gewählt werden.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay, Audio reicht völlig.",
+      "transfer": "Er möchte lieber schreiben.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Das Medium sollte gemeinsam gewählt werden.",
+      "mission": "Biete Audio, Nachricht oder Video an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 35,
+      "world": 4,
+      "title": "Wenn nebenbei etwas passiert",
+      "objective": "Ablenkung respektvoll klären statt beschuldigen.",
+      "scenario": "Warte, ich muss kurz etwas holen.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Klar. Wollen wir warten oder später weitermachen?",
+          "feedback": "Hilfreich: Ablenkung respektvoll klären statt beschuldigen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du hörst ja nie richtig zu.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ablenkung respektvoll klären statt beschuldigen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ablenkung respektvoll klären statt beschuldigen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Klar. Wollen wir warten oder später weitermachen?",
+      "transfer": "Bei dir klingelt es an der Tür.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ablenkung respektvoll klären statt beschuldigen.",
+      "mission": "Sprich eine Störung sachlich an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 36,
+      "world": 4,
+      "title": "Gemeinsam statt gegenüber",
+      "objective": "Gemeinsame Tätigkeit schafft Gesprächsanlässe ohne Redezwang.",
+      "scenario": "Ich hab keine Idee, worüber wir reden sollen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gemeinsame Tätigkeit schafft Gesprächsanlässe ohne Redezwang.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Wollen wir beide etwas bauen und uns später zeigen?",
+          "feedback": "Hilfreich: Gemeinsame Tätigkeit schafft Gesprächsanlässe ohne Redezwang.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann streng dich mal an, ein Thema zu finden.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gemeinsame Tätigkeit schafft Gesprächsanlässe ohne Redezwang.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wollen wir beide etwas bauen und uns später zeigen?",
+      "transfer": "Ihr habt beide Papier und Stifte.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gemeinsame Tätigkeit schafft Gesprächsanlässe ohne Redezwang.",
+      "mission": "Biete eine freiwillige parallele Aktivität an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 37,
+      "world": 4,
+      "title": "Kleine digitale Momente",
+      "objective": "Asynchrone Grüße können Verbindung ohne Verpflichtung schaffen.",
+      "scenario": "Ich kann heute nicht telefonieren.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Dann musst du mir wenigstens fünf Nachrichten schreiben.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Asynchrone Grüße können Verbindung ohne Verpflichtung schaffen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Kein Problem. Ich schicke dir später das lustige Foto, keine Antwort nötig.",
+          "feedback": "Hilfreich: Asynchrone Grüße können Verbindung ohne Verpflichtung schaffen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Asynchrone Grüße können Verbindung ohne Verpflichtung schaffen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Kein Problem. Ich schicke dir später das lustige Foto, keine Antwort nötig.",
+      "transfer": "Er hat eine volle Woche.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Asynchrone Grüße können Verbindung ohne Verpflichtung schaffen.",
+      "mission": "Schicke einen kurzen Gruß ohne Rückfrage.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 38,
+      "world": 4,
+      "title": "Ein Ritual entwickeln",
+      "objective": "Rituale sollen gemeinsam vereinbart und veränderbar sein.",
+      "scenario": "Jeden Abend telefonieren ist mir zu viel.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Was wäre ein Rhythmus, der für dich gut passt?",
+          "feedback": "Hilfreich: Rituale sollen gemeinsam vereinbart und veränderbar sein.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ab jetzt telefonieren wir täglich um sieben.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Rituale sollen gemeinsam vereinbart und veränderbar sein.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Rituale sollen gemeinsam vereinbart und veränderbar sein.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was wäre ein Rhythmus, der für dich gut passt?",
+      "transfer": "Er möchte nur am Sonntag länger reden.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Rituale sollen gemeinsam vereinbart und veränderbar sein.",
+      "mission": "Schlage ein kleines freiwilliges Wochenritual vor.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 39,
+      "world": 4,
+      "title": "Das schöne Gesprächsende",
+      "objective": "Ein freundliches Ende macht Kontakt nicht zur Schuldfrage.",
+      "scenario": "Ich leg jetzt auf.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ein freundliches Ende macht Kontakt nicht zur Schuldfrage.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Na endlich, du willst mich wohl loswerden.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ein freundliches Ende macht Kontakt nicht zur Schuldfrage.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Okay, ich hab mich gefreut. Mach's gut.",
+          "feedback": "Hilfreich: Ein freundliches Ende macht Kontakt nicht zur Schuldfrage.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay, ich hab mich gefreut. Mach's gut.",
+      "transfer": "Er beendet einen Anruf spontan.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ein freundliches Ende macht Kontakt nicht zur Schuldfrage.",
+      "mission": "Verabschiede dich ohne Zusatzaufgabe.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 40,
+      "world": 4,
+      "title": "Telefontraining – Challenge",
+      "objective": "Kontaktangebote mit Wahlfreiheit verbinden.",
+      "scenario": "Ich bin müde und will keine Kamera. Vielleicht morgen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Kontaktangebote mit Wahlfreiheit verbinden.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Klar. Ruh dich aus. Möchtest du morgen kurz schreiben oder schauen wir spontan?",
+          "feedback": "Hilfreich: Kontaktangebote mit Wahlfreiheit verbinden.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du hast mich zwei Wochen nicht gesehen, jetzt bleib dran.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Kontaktangebote mit Wahlfreiheit verbinden.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Klar. Ruh dich aus. Möchtest du morgen kurz schreiben oder schauen wir spontan?",
+      "transfer": "Er antwortet spät auf eine Nachricht.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Kontaktangebote mit Wahlfreiheit verbinden.",
+      "mission": "Vereinbare nur einen realistischen nächsten Kontakt.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 41,
+      "world": 5,
+      "title": "Gefühle sind keine Schwäche",
+      "objective": "Gefühle sind menschlich; Verhalten kann trotzdem Grenzen haben.",
+      "scenario": "Ich war heute kurz vorm Heulen.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Das klingt nach einem harten Moment. Magst du erzählen?",
+          "feedback": "Hilfreich: Gefühle sind menschlich; Verhalten kann trotzdem Grenzen haben.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gefühle sind menschlich; Verhalten kann trotzdem Grenzen haben.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Jungs heulen doch nicht wegen so was.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gefühle sind menschlich; Verhalten kann trotzdem Grenzen haben.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Das klingt nach einem harten Moment. Magst du erzählen?",
+      "transfer": "Er ärgert sich über eine Niederlage.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gefühle sind menschlich; Verhalten kann trotzdem Grenzen haben.",
+      "mission": "Akzeptiere ein Gefühl ohne Rollenklischee.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 42,
+      "world": 5,
+      "title": "Angst ernst nehmen",
+      "objective": "Angst ernst nehmen bedeutet nicht Gefahr bestätigen.",
+      "scenario": "Ich hab Angst vor der Klassenfahrt.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Da brauchst du überhaupt keine Angst zu haben.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Angst ernst nehmen bedeutet nicht Gefahr bestätigen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Was macht dir daran am meisten Sorgen, wenn du erzählen magst?",
+          "feedback": "Hilfreich: Angst ernst nehmen bedeutet nicht Gefahr bestätigen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Angst ernst nehmen bedeutet nicht Gefahr bestätigen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was macht dir daran am meisten Sorgen, wenn du erzählen magst?",
+      "transfer": "Er fürchtet einen Zahnarzttermin.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Angst ernst nehmen bedeutet nicht Gefahr bestätigen.",
+      "mission": "Frage nach dem konkreten Auslöser einer Sorge.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 43,
+      "world": 5,
+      "title": "Die Macht der Scham",
+      "objective": "Scham verlangt Respekt und Schutz vor Bloßstellung.",
+      "scenario": "Bitte sag niemandem, dass ich mich versprochen habe.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Scham verlangt Respekt und Schutz vor Bloßstellung.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Das muss ich unbedingt deiner Oma erzählen.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Scham verlangt Respekt und Schutz vor Bloßstellung.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Verstanden. Ich mache daraus keine Geschichte.",
+          "feedback": "Hilfreich: Scham verlangt Respekt und Schutz vor Bloßstellung.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Verstanden. Ich mache daraus keine Geschichte.",
+      "transfer": "Er möchte ein Missgeschick nicht erzählen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Scham verlangt Respekt und Schutz vor Bloßstellung.",
+      "mission": "Respektiere eine harmlose Bitte um Privatheit.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 44,
+      "world": 5,
+      "title": "Wenn Papa lacht",
+      "objective": "Spott kann Vertrauen und Gesprächsbereitschaft beschädigen.",
+      "scenario": "Ich hab Schiss, dass alle beim Referat lachen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Spott kann Vertrauen und Gesprächsbereitschaft beschädigen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Vor der Klasse zu sprechen kann unangenehm sein. Was wäre hilfreich?",
+          "feedback": "Hilfreich: Spott kann Vertrauen und Gesprächsbereitschaft beschädigen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Haha, du bist doch kein Baby mehr.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Spott kann Vertrauen und Gesprächsbereitschaft beschädigen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Vor der Klasse zu sprechen kann unangenehm sein. Was wäre hilfreich?",
+      "transfer": "Er schämt sich für einen Fehler beim Sport.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Spott kann Vertrauen und Gesprächsbereitschaft beschädigen.",
+      "mission": "Reagiere bei Unsicherheit ernst und freundlich.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 45,
+      "world": 5,
+      "title": "Emotionale Validierung",
+      "objective": "Gefühl anerkennen und Grenze halten sind vereinbar.",
+      "scenario": "Es ist so unfair, dass ich früher heim muss.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Du bist enttäuscht, weil du länger bleiben wolltest. Die Zeit bleibt heute trotzdem.",
+          "feedback": "Hilfreich: Gefühl anerkennen und Grenze halten sind vereinbar.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gefühl anerkennen und Grenze halten sind vereinbar.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du hast keinen Grund, dich aufzuregen.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gefühl anerkennen und Grenze halten sind vereinbar.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du bist enttäuscht, weil du länger bleiben wolltest. Die Zeit bleibt heute trotzdem.",
+      "transfer": "Er ist wütend über Medienzeit.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gefühl anerkennen und Grenze halten sind vereinbar.",
+      "mission": "Benenne ein Gefühl und eine Grenze getrennt.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 46,
+      "world": 5,
+      "title": "Trost ohne Floskeln",
+      "objective": "Trost beginnt oft bei der Bedeutung für das Kind.",
+      "scenario": "Ich hab das Finale verloren.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Trost beginnt oft bei der Bedeutung für das Kind.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ist doch nur ein Spiel.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Trost beginnt oft bei der Bedeutung für das Kind.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Schade, du hattest dich so darauf gefreut.",
+          "feedback": "Hilfreich: Trost beginnt oft bei der Bedeutung für das Kind.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Schade, du hattest dich so darauf gefreut.",
+      "transfer": "Sein Bastelprojekt geht kaputt.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Trost beginnt oft bei der Bedeutung für das Kind.",
+      "mission": "Verzichte einmal auf Ist doch nicht schlimm.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 47,
+      "world": 5,
+      "title": "Wut verstehen",
+      "objective": "Gefühle zulassen, Beleidigungen oder Gewalt begrenzen.",
+      "scenario": "Alle nerven mich!",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gefühle zulassen, Beleidigungen oder Gewalt begrenzen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Klingt nach einem anstrengenden Tag. Willst du Ruhe oder erzählen?",
+          "feedback": "Hilfreich: Gefühle zulassen, Beleidigungen oder Gewalt begrenzen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Hör sofort auf, so schlechte Laune zu haben.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gefühle zulassen, Beleidigungen oder Gewalt begrenzen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Klingt nach einem anstrengenden Tag. Willst du Ruhe oder erzählen?",
+      "transfer": "Er knallt eine Tür.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gefühle zulassen, Beleidigungen oder Gewalt begrenzen.",
+      "mission": "Biete Raum an und setze nötige Grenzen ruhig.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 48,
+      "world": 5,
+      "title": "Geheimnisse und Vertrauen",
+      "objective": "Privatheit schützen, bei Gefährdung nicht schweigen.",
+      "scenario": "Versprich, dass du es niemandem sagst, egal was.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Ich behandle es vertraulich. Wenn jemand in Gefahr ist, hole ich Hilfe und erkläre dir das.",
+          "feedback": "Hilfreich: Privatheit schützen, bei Gefährdung nicht schweigen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Klar, ich schwöre absolute Geheimhaltung.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Privatheit schützen, bei Gefährdung nicht schweigen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Privatheit schützen, bei Gefährdung nicht schweigen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich behandle es vertraulich. Wenn jemand in Gefahr ist, hole ich Hilfe und erkläre dir das.",
+      "transfer": "Er bittet um Geheimhaltung bei einer bedrohlichen Situation.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Privatheit schützen, bei Gefährdung nicht schweigen.",
+      "mission": "Erkläre altersgerecht die Grenze von Vertraulichkeit.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 49,
+      "world": 5,
+      "title": "Gefühle als Vater zeigen",
+      "objective": "Eigene Gefühle mitteilen ohne Verantwortung auf das Kind zu übertragen.",
+      "scenario": "Warum klingst du so traurig?",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eigene Gefühle mitteilen ohne Verantwortung auf das Kind zu übertragen.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Mir geht es schlecht, weil du so selten anrufst.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eigene Gefühle mitteilen ohne Verantwortung auf das Kind zu übertragen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Ich hatte einen schwierigen Tag. Ich kümmere mich darum, du musst nichts lösen.",
+          "feedback": "Hilfreich: Eigene Gefühle mitteilen ohne Verantwortung auf das Kind zu übertragen.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich hatte einen schwierigen Tag. Ich kümmere mich darum, du musst nichts lösen.",
+      "transfer": "Du vermisst ihn nach einem Wochenende.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eigene Gefühle mitteilen ohne Verantwortung auf das Kind zu übertragen.",
+      "mission": "Teile ein eigenes Gefühl ohne Schuldzuweisung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 50,
+      "world": 5,
+      "title": "Vertrauensgespräch – Challenge",
+      "objective": "Ernst nehmen, Sicherheit klären und bei Bedarf Erwachsene einbeziehen.",
+      "scenario": "Ein paar Kinder machen sich über mich lustig. Sag bloß nichts.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Danke, dass du mir das sagst. Was passiert genau? Wir überlegen gemeinsam, wie du sicher bist.",
+          "feedback": "Hilfreich: Ernst nehmen, Sicherheit klären und bei Bedarf Erwachsene einbeziehen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ernst nehmen, Sicherheit klären und bei Bedarf Erwachsene einbeziehen.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ignorier sie einfach. Das gehört dazu.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ernst nehmen, Sicherheit klären und bei Bedarf Erwachsene einbeziehen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke, dass du mir das sagst. Was passiert genau? Wir überlegen gemeinsam, wie du sicher bist.",
+      "transfer": "Er berichtet von wiederholtem Ausgrenzen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ernst nehmen, Sicherheit klären und bei Bedarf Erwachsene einbeziehen.",
+      "mission": "Übe im Rollenspiel eine unterstützende Reaktion.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 51,
+      "world": 6,
+      "title": "Der Fehler-Suchmodus",
+      "objective": "Erst das Gesamtbild sehen; Korrektur nur wenn sinnvoll oder erwünscht.",
+      "scenario": "Ich hab mein Modell fertig. Ein Teil ist schief.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Das schiefe Teil musst du noch korrigieren.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Erst das Gesamtbild sehen; Korrektur nur wenn sinnvoll oder erwünscht.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Erst das Gesamtbild sehen; Korrektur nur wenn sinnvoll oder erwünscht.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Zeig mal, wie du es gebaut hast. Was gefällt dir daran?",
+          "feedback": "Hilfreich: Erst das Gesamtbild sehen; Korrektur nur wenn sinnvoll oder erwünscht.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Zeig mal, wie du es gebaut hast. Was gefällt dir daran?",
+      "transfer": "Er zeigt eine Zeichnung mit Radierstellen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Erst das Gesamtbild sehen; Korrektur nur wenn sinnvoll oder erwünscht.",
+      "mission": "Bemerke heute etwas Gelungenes vor einer Kritik.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 52,
+      "world": 6,
+      "title": "Die Stärken-Brille",
+      "objective": "Konkretes Verhalten macht mögliche Stärken sichtbar.",
+      "scenario": "Ich musste die Brücke dreimal neu bauen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Konkretes Verhalten macht mögliche Stärken sichtbar.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Du hast verschiedene Wege ausprobiert, bis sie gehalten hat.",
+          "feedback": "Hilfreich: Konkretes Verhalten macht mögliche Stärken sichtbar.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du hast ganz schön lange dafür gebraucht.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Konkretes Verhalten macht mögliche Stärken sichtbar.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du hast verschiedene Wege ausprobiert, bis sie gehalten hat.",
+      "transfer": "Er ändert die Regeln eines eigenen Spiels sinnvoll.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Konkretes Verhalten macht mögliche Stärken sichtbar.",
+      "mission": "Benenne eine beobachtete Strategie.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 53,
+      "world": 6,
+      "title": "Lob oder Bewertung",
+      "objective": "Konkrete Anerkennung ist nachvollziehbarer als pauschales Etikett.",
+      "scenario": "Ich hab meinem Freund beim Lernen geholfen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Du bist der beste Junge der Welt.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Konkrete Anerkennung ist nachvollziehbarer als pauschales Etikett.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Du hast dir Zeit für ihn genommen. Das fand ich aufmerksam.",
+          "feedback": "Hilfreich: Konkrete Anerkennung ist nachvollziehbarer als pauschales Etikett.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Konkrete Anerkennung ist nachvollziehbarer als pauschales Etikett.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du hast dir Zeit für ihn genommen. Das fand ich aufmerksam.",
+      "transfer": "Er räumt freiwillig mit auf.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Konkrete Anerkennung ist nachvollziehbarer als pauschales Etikett.",
+      "mission": "Beschreibe eine tatsächliche Handlung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 54,
+      "world": 6,
+      "title": "Beobachten statt etikettieren",
+      "objective": "Beobachtbare Strategien sind spezifisch und wiederholbar.",
+      "scenario": "Ich habe allein den Weg gefunden.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Beobachtbare Strategien sind spezifisch und wiederholbar.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du bist eben ein Genie.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Beobachtbare Strategien sind spezifisch und wiederholbar.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Du hast auf die Schilder geachtet und dir den Weg gemerkt.",
+          "feedback": "Hilfreich: Beobachtbare Strategien sind spezifisch und wiederholbar.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du hast auf die Schilder geachtet und dir den Weg gemerkt.",
+      "transfer": "Er erklärt eine schwierige Regel.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Beobachtbare Strategien sind spezifisch und wiederholbar.",
+      "mission": "Ersetze ein Etikett durch eine Beobachtung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 55,
+      "world": 6,
+      "title": "Intelligenz und Lernstrategien",
+      "objective": "Strategiewechsel würdigen statt Tempo oder Begabung idealisieren.",
+      "scenario": "Ich konnte die Aufgabe erst nach dem Zeichnen lösen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Für einen so Schlauen war das aber langsam.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Strategiewechsel würdigen statt Tempo oder Begabung idealisieren.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Strategiewechsel würdigen statt Tempo oder Begabung idealisieren.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Die Skizze hat dir geholfen, das Problem zu verstehen.",
+          "feedback": "Hilfreich: Strategiewechsel würdigen statt Tempo oder Begabung idealisieren.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Die Skizze hat dir geholfen, das Problem zu verstehen.",
+      "transfer": "Er lernt Vokabeln mit Karteikarten.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Strategiewechsel würdigen statt Tempo oder Begabung idealisieren.",
+      "mission": "Frage nach einer hilfreichen Strategie.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 56,
+      "world": 6,
+      "title": "Die Stärke hinter dem Fehler",
+      "objective": "Fehler nicht schönreden; Erkenntnisse anerkennen.",
+      "scenario": "Mein Versuch ist kaputtgegangen, aber ich weiß jetzt warum.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Kaputt ist kaputt. Mach es nächstes Mal richtig.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Fehler nicht schönreden; Erkenntnisse anerkennen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Du hast die Ursache untersucht. Was möchtest du damit machen?",
+          "feedback": "Hilfreich: Fehler nicht schönreden; Erkenntnisse anerkennen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Fehler nicht schönreden; Erkenntnisse anerkennen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du hast die Ursache untersucht. Was möchtest du damit machen?",
+      "transfer": "Er verliert wegen einer falschen Taktik.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Fehler nicht schönreden; Erkenntnisse anerkennen.",
+      "mission": "Würdige eine konkrete Erkenntnis aus einem Fehler.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 57,
+      "world": 6,
+      "title": "Das zerstörerische Aber",
+      "objective": "Anerkennung und notwendige Korrektur getrennt formulieren.",
+      "scenario": "Ich hab mein Zimmer aufgeräumt.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Anerkennung und notwendige Korrektur getrennt formulieren.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Gut, aber dein Schreibtisch ist immer noch schlimm.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Anerkennung und notwendige Korrektur getrennt formulieren.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Danke, dass du den Boden freigemacht hast.",
+          "feedback": "Hilfreich: Anerkennung und notwendige Korrektur getrennt formulieren.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke, dass du den Boden freigemacht hast.",
+      "transfer": "Er hat einen Teil einer Aufgabe geschafft.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Anerkennung und notwendige Korrektur getrennt formulieren.",
+      "mission": "Gib eine Anerkennung ohne anschließendes Aber.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 58,
+      "world": 6,
+      "title": "Feedback ohne Vergleich",
+      "objective": "Eigene Entwicklung statt Konkurrenz als Maßstab nutzen.",
+      "scenario": "Leo ist viel schneller als ich.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Dann musst du eben so trainieren wie Leo.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eigene Entwicklung statt Konkurrenz als Maßstab nutzen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Was klappt bei dir inzwischen besser als früher?",
+          "feedback": "Hilfreich: Eigene Entwicklung statt Konkurrenz als Maßstab nutzen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eigene Entwicklung statt Konkurrenz als Maßstab nutzen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was klappt bei dir inzwischen besser als früher?",
+      "transfer": "Er berichtet von einer besseren Note eines Freundes.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eigene Entwicklung statt Konkurrenz als Maßstab nutzen.",
+      "mission": "Verzichte auf einen Vergleich mit Mitschülern.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 59,
+      "world": 6,
+      "title": "Zuneigung ohne Leistung",
+      "objective": "Zuneigung braucht keinen Leistungsnachweis.",
+      "scenario": "Heute hab ich gar nichts Besonderes gemacht.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Dann erzähl wenigstens etwas, worauf ich stolz sein kann.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Zuneigung braucht keinen Leistungsnachweis.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Zuneigung braucht keinen Leistungsnachweis.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Musst du auch nicht. Ich freue mich einfach, dich zu hören.",
+          "feedback": "Hilfreich: Zuneigung braucht keinen Leistungsnachweis.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Musst du auch nicht. Ich freue mich einfach, dich zu hören.",
+      "transfer": "Er hat einen gewöhnlichen Sonntag.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Zuneigung braucht keinen Leistungsnachweis.",
+      "mission": "Sage etwas Wertschätzendes ohne Leistungsbezug.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 60,
+      "world": 6,
+      "title": "Stärken-Labor – Challenge",
+      "objective": "Strategie anerkennen und Selbstständigkeit respektieren.",
+      "scenario": "Mein Roboter fährt nicht, aber ich hab schon drei Sachen getestet.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Du hast systematisch gesucht. Möchtest du Hilfe oder weiter tüfteln?",
+          "feedback": "Hilfreich: Strategie anerkennen und Selbstständigkeit respektieren.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Strategie anerkennen und Selbstständigkeit respektieren.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du solltest das einfach besser planen.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Strategie anerkennen und Selbstständigkeit respektieren.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Du hast systematisch gesucht. Möchtest du Hilfe oder weiter tüfteln?",
+      "transfer": "Ein selbstgebauter Turm fällt um.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Strategie anerkennen und Selbstständigkeit respektieren.",
+      "mission": "Formuliere Beobachtung, Stärke und Wertschätzung in einem Satz.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 61,
+      "world": 7,
+      "title": "Eine Note ist keine Persönlichkeit",
+      "objective": "Eine Note beschreibt eine begrenzte Leistung, nicht den Menschen.",
+      "scenario": "Ich hab eine Vier in Deutsch.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eine Note beschreibt eine begrenzte Leistung, nicht den Menschen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Wie geht es dir damit?",
+          "feedback": "Hilfreich: Eine Note beschreibt eine begrenzte Leistung, nicht den Menschen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann bist du wohl schlecht in Deutsch.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eine Note beschreibt eine begrenzte Leistung, nicht den Menschen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wie geht es dir damit?",
+      "transfer": "Er hat eine schlechte Sportnote.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eine Note beschreibt eine begrenzte Leistung, nicht den Menschen.",
+      "mission": "Trenne Bewertung der Arbeit und Wert des Kindes.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 62,
+      "world": 7,
+      "title": "Die berüchtigte Drei",
+      "objective": "Erst Perspektive und Vorbereitung verstehen; keine Rechtfertigung verlangen.",
+      "scenario": "Papa, ich hab eine Drei in Mathe.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Warum hast du nicht mehr gelernt?",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Erst Perspektive und Vorbereitung verstehen; keine Rechtfertigung verlangen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Wie zufrieden bist du selbst damit?",
+          "feedback": "Hilfreich: Erst Perspektive und Vorbereitung verstehen; keine Rechtfertigung verlangen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Erst Perspektive und Vorbereitung verstehen; keine Rechtfertigung verlangen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wie zufrieden bist du selbst damit?",
+      "transfer": "Er freut sich über eine Drei.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Erst Perspektive und Vorbereitung verstehen; keine Rechtfertigung verlangen.",
+      "mission": "Reagiere auf eine Note zunächst ohne Urteil.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 63,
+      "world": 7,
+      "title": "Anstrengung und Ergebnis",
+      "objective": "Aufwand, Strategie und Ergebnis unterscheiden.",
+      "scenario": "Ich hab viel gelernt und trotzdem nur eine Vier.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Das ist enttäuschend. Wenn du magst, schauen wir später, was beim Lernen geholfen hat.",
+          "feedback": "Hilfreich: Aufwand, Strategie und Ergebnis unterscheiden.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Aufwand, Strategie und Ergebnis unterscheiden.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann hast du wohl nicht richtig gelernt.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Aufwand, Strategie und Ergebnis unterscheiden.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Das ist enttäuschend. Wenn du magst, schauen wir später, was beim Lernen geholfen hat.",
+      "transfer": "Er ist trotz Vorbereitung enttäuscht.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Aufwand, Strategie und Ergebnis unterscheiden.",
+      "mission": "Erfrage eine Lernstrategie erst nach Zustimmung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 64,
+      "world": 7,
+      "title": "Wie Lernen funktioniert",
+      "objective": "Aktives Abrufen und verteiltes Üben können Behalten unterstützen.",
+      "scenario": "Ich lese die Vokabeln immer wieder, aber vergesse sie.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Aktives Abrufen und verteiltes Üben können Behalten unterstützen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Wollen wir ausprobieren, ob du sie ohne Liste abrufen kannst, mit kleinen Pausen?",
+          "feedback": "Hilfreich: Aktives Abrufen und verteiltes Üben können Behalten unterstützen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann lies sie einfach zehnmal mehr.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Aktives Abrufen und verteiltes Üben können Behalten unterstützen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wollen wir ausprobieren, ob du sie ohne Liste abrufen kannst, mit kleinen Pausen?",
+      "transfer": "Er muss Geschichtsdaten behalten.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Aktives Abrufen und verteiltes Üben können Behalten unterstützen.",
+      "mission": "Biete ein kurzes freiwilliges Abrufspiel an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 65,
+      "world": 7,
+      "title": "Motivation statt Druck",
+      "objective": "Autonomie und klare Struktur unterstützen Motivation besser als Drohungen.",
+      "scenario": "Ich will jetzt nicht Mathe üben.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Was ist dein Plan? Wollen wir eine passende Zeit finden?",
+          "feedback": "Hilfreich: Autonomie und klare Struktur unterstützen Motivation besser als Drohungen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Autonomie und klare Struktur unterstützen Motivation besser als Drohungen.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du wirst später nichts erreichen, wenn du so weitermachst.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Autonomie und klare Struktur unterstützen Motivation besser als Drohungen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was ist dein Plan? Wollen wir eine passende Zeit finden?",
+      "transfer": "Er schiebt eine Präsentation auf.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Autonomie und klare Struktur unterstützen Motivation besser als Drohungen.",
+      "mission": "Vereinbare eine überschaubare Lernzeit gemeinsam.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 66,
+      "world": 7,
+      "title": "Angst vor Fehlern",
+      "objective": "Fehlerfreundlichkeit braucht kleine sichere Schritte.",
+      "scenario": "Ich trau mich nicht, mich zu melden, falls es falsch ist.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Fehlerfreundlichkeit braucht kleine sichere Schritte.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Dann meld dich halt einfach öfter.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Fehlerfreundlichkeit braucht kleine sichere Schritte.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Das kann sich unangenehm anfühlen. Was würde einen kleinen Versuch leichter machen?",
+          "feedback": "Hilfreich: Fehlerfreundlichkeit braucht kleine sichere Schritte.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Das kann sich unangenehm anfühlen. Was würde einen kleinen Versuch leichter machen?",
+      "transfer": "Er fürchtet eine falsche Antwort im Unterricht.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Fehlerfreundlichkeit braucht kleine sichere Schritte.",
+      "mission": "Würdige einen mutigen Versuch ohne Ergebnisfokus.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 67,
+      "world": 7,
+      "title": "Hilfe zur Selbsthilfe",
+      "objective": "Unterstützung soll Eigenständigkeit ermöglichen.",
+      "scenario": "Kannst du die Aufgabe für mich machen?",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Gib her, das geht schneller, wenn ich es mache.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Unterstützung soll Eigenständigkeit ermöglichen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Unterstützung soll Eigenständigkeit ermöglichen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Ich helfe dir beim ersten Schritt. Was hast du schon versucht?",
+          "feedback": "Hilfreich: Unterstützung soll Eigenständigkeit ermöglichen.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich helfe dir beim ersten Schritt. Was hast du schon versucht?",
+      "transfer": "Er stockt bei einer Textaufgabe.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Unterstützung soll Eigenständigkeit ermöglichen.",
+      "mission": "Gib einen Hinweis statt einer fertigen Lösung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 68,
+      "world": 7,
+      "title": "Erwartungen überprüfen",
+      "objective": "Eigene Ansprüche und realistische Anforderungen unterscheiden.",
+      "scenario": "Eine Zwei reicht mir, Papa.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Was ist dir an dem Fach wichtig? Lass uns auch die Anforderungen im Blick behalten.",
+          "feedback": "Hilfreich: Eigene Ansprüche und realistische Anforderungen unterscheiden.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Eine Eins muss für dich drin sein.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eigene Ansprüche und realistische Anforderungen unterscheiden.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eigene Ansprüche und realistische Anforderungen unterscheiden.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was ist dir an dem Fach wichtig? Lass uns auch die Anforderungen im Blick behalten.",
+      "transfer": "Er setzt sich ein anderes Lernziel als du.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eigene Ansprüche und realistische Anforderungen unterscheiden.",
+      "mission": "Notiere eine eigene Erwartung und prüfe ihren Nutzen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 69,
+      "world": 7,
+      "title": "Schule ist nicht alles",
+      "objective": "Beziehung braucht Raum jenseits schulischer Leistungen.",
+      "scenario": "Können wir mal über etwas anderes reden?",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Erst wenn wir alle Fächer besprochen haben.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Beziehung braucht Raum jenseits schulischer Leistungen.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Klar. Was möchtest du mir zeigen oder erzählen?",
+          "feedback": "Hilfreich: Beziehung braucht Raum jenseits schulischer Leistungen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Beziehung braucht Raum jenseits schulischer Leistungen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Klar. Was möchtest du mir zeigen oder erzählen?",
+      "transfer": "Er will über sein Hobby reden.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Beziehung braucht Raum jenseits schulischer Leistungen.",
+      "mission": "Beginne ein Gespräch ohne selbst Schule anzusprechen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 70,
+      "world": 7,
+      "title": "Eine Fünf – Challenge",
+      "objective": "Verantwortung ansprechen ohne Abwertung oder Liebesentzug.",
+      "scenario": "Ich hab eine Fünf und ehrlich gesagt wenig gelernt.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Verantwortung ansprechen ohne Abwertung oder Liebesentzug.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Das ist typisch. Du bist faul.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Verantwortung ansprechen ohne Abwertung oder Liebesentzug.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Danke für deine Ehrlichkeit. Wie siehst du das? Lass uns später einen machbaren Plan überlegen.",
+          "feedback": "Hilfreich: Verantwortung ansprechen ohne Abwertung oder Liebesentzug.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke für deine Ehrlichkeit. Wie siehst du das? Lass uns später einen machbaren Plan überlegen.",
+      "transfer": "Er hat eine Aufgabe nicht abgegeben.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Verantwortung ansprechen ohne Abwertung oder Liebesentzug.",
+      "mission": "Übe einen konkreten Plan ohne Drohung im Rollenspiel.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 71,
+      "world": 8,
+      "title": "Meine Trigger",
+      "objective": "Eigene Auslöser erkennen, statt sie dem Kind anzulasten.",
+      "scenario": "Du machst dir immer so einen Stress, Papa.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eigene Auslöser erkennen, statt sie dem Kind anzulasten.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Ich merke, dass mich das trifft. Ich höre trotzdem erst mal zu.",
+          "feedback": "Hilfreich: Eigene Auslöser erkennen, statt sie dem Kind anzulasten.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Rede nicht so mit mir, du weißt gar nichts.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eigene Auslöser erkennen, statt sie dem Kind anzulasten.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich merke, dass mich das trifft. Ich höre trotzdem erst mal zu.",
+      "transfer": "Er kritisiert deine Art zu fragen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eigene Auslöser erkennen, statt sie dem Kind anzulasten.",
+      "mission": "Notiere einen eigenen Trigger und eine Alternative.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 72,
+      "world": 8,
+      "title": "Die Pause vor der Antwort",
+      "objective": "Eine bewusste Pause kann automatische Abwertung unterbrechen.",
+      "scenario": "Ich hab das schon wieder vergessen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Wie oft muss ich dir das noch sagen?",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eine bewusste Pause kann automatische Abwertung unterbrechen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eine bewusste Pause kann automatische Abwertung unterbrechen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Moment, ich brauche kurz, um ruhig zu antworten. Dann schauen wir weiter.",
+          "feedback": "Hilfreich: Eine bewusste Pause kann automatische Abwertung unterbrechen.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Moment, ich brauche kurz, um ruhig zu antworten. Dann schauen wir weiter.",
+      "transfer": "Er vergisst einen vereinbarten Termin.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eine bewusste Pause kann automatische Abwertung unterbrechen.",
+      "mission": "Atme einmal ruhig, bevor du auf einen Trigger antwortest.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 73,
+      "world": 8,
+      "title": "Recht haben oder Beziehung",
+      "objective": "Nicht jede nebensächliche Differenz braucht eine Klärung.",
+      "scenario": "Das war Dienstag, nicht Mittwoch.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Nicht jede nebensächliche Differenz braucht eine Klärung.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Kann sein, dass ich das verwechselt habe. Ist der genaue Tag wichtig?",
+          "feedback": "Hilfreich: Nicht jede nebensächliche Differenz braucht eine Klärung.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Nein, ich beweise dir jetzt, dass es Mittwoch war.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Nicht jede nebensächliche Differenz braucht eine Klärung.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Kann sein, dass ich das verwechselt habe. Ist der genaue Tag wichtig?",
+      "transfer": "Ihr erinnert einen Filmtitel unterschiedlich.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Nicht jede nebensächliche Differenz braucht eine Klärung.",
+      "mission": "Lass eine belanglose Differenz stehen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 74,
+      "world": 8,
+      "title": "Ich kann mich geirrt haben",
+      "objective": "Ein Irrtum ist kein Autoritätsverlust.",
+      "scenario": "Ich hab Freitag gesagt, nicht Donnerstag.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Nein, du hast garantiert Donnerstag gesagt.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ein Irrtum ist kein Autoritätsverlust.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Danke, dann habe ich es falsch verstanden.",
+          "feedback": "Hilfreich: Ein Irrtum ist kein Autoritätsverlust.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ein Irrtum ist kein Autoritätsverlust.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke, dann habe ich es falsch verstanden.",
+      "transfer": "Er korrigiert deine Erinnerung an ein Spiel.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ein Irrtum ist kein Autoritätsverlust.",
+      "mission": "Gib eine eigene Unsicherheit zu.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 75,
+      "world": 8,
+      "title": "Kritik ohne Angriff",
+      "objective": "Konkretes Verhalten, Wirkung und Bitte statt Charakterangriff.",
+      "scenario": "Ich hab deine Sachen liegen lassen.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Die Sachen liegen noch draußen. Bitte bring sie rein.",
+          "feedback": "Hilfreich: Konkretes Verhalten, Wirkung und Bitte statt Charakterangriff.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Konkretes Verhalten, Wirkung und Bitte statt Charakterangriff.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du bist so rücksichtslos.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Konkretes Verhalten, Wirkung und Bitte statt Charakterangriff.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Die Sachen liegen noch draußen. Bitte bring sie rein.",
+      "transfer": "Er lässt Geschirr stehen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Konkretes Verhalten, Wirkung und Bitte statt Charakterangriff.",
+      "mission": "Formuliere eine Bitte ohne Immer oder Nie.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 76,
+      "world": 8,
+      "title": "Grenzen ohne Demütigung",
+      "objective": "Klare vorhersehbare Grenzen ohne Beschämung.",
+      "scenario": "Ich will bis Mitternacht spielen.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Heute endet die Spielzeit um neun. Du kannst dein Spiel noch speichern.",
+          "feedback": "Hilfreich: Klare vorhersehbare Grenzen ohne Beschämung.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Klare vorhersehbare Grenzen ohne Beschämung.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du bist süchtig, gib das Handy her.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Klare vorhersehbare Grenzen ohne Beschämung.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Heute endet die Spielzeit um neun. Du kannst dein Spiel noch speichern.",
+      "transfer": "Er möchte eine vereinbarte Schlafenszeit überschreiten.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Klare vorhersehbare Grenzen ohne Beschämung.",
+      "mission": "Erkläre eine Grenze kurz und respektvoll.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 77,
+      "world": 8,
+      "title": "Wenn mein Kind widerspricht",
+      "objective": "Widerspruch kann eine legitime eigene Perspektive ausdrücken.",
+      "scenario": "Ich finde deine Regel unfair.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Was findest du unfair? Ich höre dir zu, auch wenn die Regel heute bleibt.",
+          "feedback": "Hilfreich: Widerspruch kann eine legitime eigene Perspektive ausdrücken.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Widerspruch kann eine legitime eigene Perspektive ausdrücken.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Solange du bei mir bist, hast du nichts zu sagen.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Widerspruch kann eine legitime eigene Perspektive ausdrücken.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Was findest du unfair? Ich höre dir zu, auch wenn die Regel heute bleibt.",
+      "transfer": "Er kritisiert die Wochenendplanung.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Widerspruch kann eine legitime eigene Perspektive ausdrücken.",
+      "mission": "Höre eine Gegenmeinung bis zum Ende an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 78,
+      "world": 8,
+      "title": "Richtig entschuldigen",
+      "objective": "Eine Entschuldigung benennt Verhalten, Verantwortung und Veränderung ohne Gegenforderung.",
+      "scenario": "Du hast mich vorhin ausgelacht.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Sorry, aber du bist auch empfindlich.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Eine Entschuldigung benennt Verhalten, Verantwortung und Veränderung ohne Gegenforderung.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Eine Entschuldigung benennt Verhalten, Verantwortung und Veränderung ohne Gegenforderung.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Ich habe gelacht, als du Angst hattest. Das war nicht fair. Tut mir leid. Ich nehme das künftig ernst.",
+          "feedback": "Hilfreich: Eine Entschuldigung benennt Verhalten, Verantwortung und Veränderung ohne Gegenforderung.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich habe gelacht, als du Angst hattest. Das war nicht fair. Tut mir leid. Ich nehme das künftig ernst.",
+      "transfer": "Du hast ihn fälschlich beschuldigt.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Eine Entschuldigung benennt Verhalten, Verantwortung und Veränderung ohne Gegenforderung.",
+      "mission": "Entschuldige dich bei einem echten Anlass ohne Aber.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 79,
+      "world": 8,
+      "title": "Vertrauen wieder aufbauen",
+      "objective": "Verlässliche Taten zählen mehr als erzwungene Vergebung.",
+      "scenario": "Das hast du letztes Mal auch versprochen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Verlässliche Taten zählen mehr als erzwungene Vergebung.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Jetzt musst du mir aber endlich glauben.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Verlässliche Taten zählen mehr als erzwungene Vergebung.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Stimmt. Ich will es dir durch mein Verhalten zeigen, nicht durch noch ein Versprechen.",
+          "feedback": "Hilfreich: Verlässliche Taten zählen mehr als erzwungene Vergebung.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Stimmt. Ich will es dir durch mein Verhalten zeigen, nicht durch noch ein Versprechen.",
+      "transfer": "Du warst wiederholt beim Anruf abgelenkt.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Verlässliche Taten zählen mehr als erzwungene Vergebung.",
+      "mission": "Wähle eine kleine realistische Zusage und halte sie ein.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 80,
+      "world": 8,
+      "title": "Konflikt-Labor – Challenge",
+      "objective": "Selbstregulation, Verantwortung und Zuhören kombinieren.",
+      "scenario": "Du hörst nie zu, und jetzt behauptest du wieder, ich hätte das gesagt!",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Ich merke, du bist genervt. Ich war abgelenkt und könnte mich irren. Tut mir leid.",
+          "feedback": "Hilfreich: Selbstregulation, Verantwortung und Zuhören kombinieren.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Selbstregulation, Verantwortung und Zuhören kombinieren.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Hör auf, so frech zu sein. Ich weiß genau, was du gesagt hast.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Selbstregulation, Verantwortung und Zuhören kombinieren.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich merke, du bist genervt. Ich war abgelenkt und könnte mich irren. Tut mir leid.",
+      "transfer": "Du unterbrichst und erinnerst ein Detail falsch.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Selbstregulation, Verantwortung und Zuhören kombinieren.",
+      "mission": "Übe eine Reparatur in zwei kurzen Sätzen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 81,
+      "world": 9,
+      "title": "Zwei Zuhause",
+      "objective": "Unterschiede erklären ohne den anderen Haushalt abzuwerten.",
+      "scenario": "Bei Mama machen wir das anders.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Okay. Hier gilt heute diese Regel, lass uns schauen, wie du damit klarkommst.",
+          "feedback": "Hilfreich: Unterschiede erklären ohne den anderen Haushalt abzuwerten.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Bei Mama ist sowieso alles falsch.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Unterschiede erklären ohne den anderen Haushalt abzuwerten.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Unterschiede erklären ohne den anderen Haushalt abzuwerten.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay. Hier gilt heute diese Regel, lass uns schauen, wie du damit klarkommst.",
+      "transfer": "Beim anderen Elternteil ist die Essenszeit anders.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Unterschiede erklären ohne den anderen Haushalt abzuwerten.",
+      "mission": "Sprich eine Haushaltsregel neutral an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 82,
+      "world": 9,
+      "title": "Papa auf Distanz",
+      "objective": "Planbare Information schafft Orientierung ohne Elternkonflikt.",
+      "scenario": "Ich weiß nicht, wann wir uns wiedersehen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Planbare Information schafft Orientierung ohne Elternkonflikt.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Das liegt daran, dass Mama alles kompliziert macht.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Planbare Information schafft Orientierung ohne Elternkonflikt.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Ich sage dir den nächsten bestätigten Termin. Wenn sich etwas ändert, sage ich Bescheid.",
+          "feedback": "Hilfreich: Planbare Information schafft Orientierung ohne Elternkonflikt.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich sage dir den nächsten bestätigten Termin. Wenn sich etwas ändert, sage ich Bescheid.",
+      "transfer": "Ein Besuchstermin ist noch nicht bestätigt.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Planbare Information schafft Orientierung ohne Elternkonflikt.",
+      "mission": "Halte eine vereinbarte Kontaktzusage ein.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 83,
+      "world": 9,
+      "title": "Das Kind ist kein Bote",
+      "objective": "Organisatorische Konflikte gehören zwischen Erwachsene.",
+      "scenario": "Soll ich Mama sagen, dass du mich früher abholst?",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Nein, das kläre ich direkt mit ihr. Danke.",
+          "feedback": "Hilfreich: Organisatorische Konflikte gehören zwischen Erwachsene.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Organisatorische Konflikte gehören zwischen Erwachsene.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Sag ihr auch, dass sie endlich antworten soll.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Organisatorische Konflikte gehören zwischen Erwachsene.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Nein, das kläre ich direkt mit ihr. Danke.",
+      "transfer": "Du willst eine Ferienänderung mitteilen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Organisatorische Konflikte gehören zwischen Erwachsene.",
+      "mission": "Klär eine Abholung direkt auf Erwachsenenebene.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 84,
+      "world": 9,
+      "title": "Loyalitätskonflikte vermeiden",
+      "objective": "Freude am anderen Zuhause darf ohne Konkurrenz bestehen.",
+      "scenario": "Bei Mama hatte ich richtig viel Spaß.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Das freut mich. Was habt ihr Schönes gemacht, wenn du erzählen magst?",
+          "feedback": "Hilfreich: Freude am anderen Zuhause darf ohne Konkurrenz bestehen.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Bei mir ist es doch bestimmt schöner.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Freude am anderen Zuhause darf ohne Konkurrenz bestehen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Freude am anderen Zuhause darf ohne Konkurrenz bestehen.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Das freut mich. Was habt ihr Schönes gemacht, wenn du erzählen magst?",
+      "transfer": "Er erzählt von einem Ausflug mit der Patchworkfamilie.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Freude am anderen Zuhause darf ohne Konkurrenz bestehen.",
+      "mission": "Reagiere positiv auf ein Erlebnis im anderen Haushalt.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 85,
+      "world": 9,
+      "title": "Vermissen ohne Schuldgefühle",
+      "objective": "Sehnsucht ist Sache des Erwachsenen, nicht Schuld des Kindes.",
+      "scenario": "Ich hab vergessen, dich anzurufen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Ich war den ganzen Abend traurig wegen dir.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Sehnsucht ist Sache des Erwachsenen, nicht Schuld des Kindes.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Sehnsucht ist Sache des Erwachsenen, nicht Schuld des Kindes.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Okay. Ich hab mich auf dich gefreut, und wir finden wieder einen Moment.",
+          "feedback": "Hilfreich: Sehnsucht ist Sache des Erwachsenen, nicht Schuld des Kindes.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay. Ich hab mich auf dich gefreut, und wir finden wieder einen Moment.",
+      "transfer": "Er meldet sich in den Ferien selten.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Sehnsucht ist Sache des Erwachsenen, nicht Schuld des Kindes.",
+      "mission": "Drücke Zuneigung ohne Erwartung einer Antwort aus.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 86,
+      "world": 9,
+      "title": "Besuchswochenenden gestalten",
+      "objective": "Gemeinsame Zeit und Freiraum schließen sich nicht aus.",
+      "scenario": "Ich will am Samstag auch mal einfach zocken.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gemeinsame Zeit und Freiraum schließen sich nicht aus.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Wir sehen uns so selten, jede Minute gehört uns.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gemeinsame Zeit und Freiraum schließen sich nicht aus.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Lass uns gemeinsame Zeit und freie Zeit einplanen.",
+          "feedback": "Hilfreich: Gemeinsame Zeit und Freiraum schließen sich nicht aus.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Lass uns gemeinsame Zeit und freie Zeit einplanen.",
+      "transfer": "Er möchte einen Nachmittag allein lesen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gemeinsame Zeit und Freiraum schließen sich nicht aus.",
+      "mission": "Plane einen unverplanten Abschnitt beim nächsten Besuch.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 87,
+      "world": 9,
+      "title": "Alltag statt Dauerprogramm",
+      "objective": "Alltagsnähe ist wertvoll; Erwartungen können überfordern.",
+      "scenario": "Müssen wir schon wieder irgendwo hinfahren?",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Ich hab extra alles gebucht, jetzt sei dankbar.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Alltagsnähe ist wertvoll; Erwartungen können überfordern.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Alltagsnähe ist wertvoll; Erwartungen können überfordern.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Nein, wir können auch zusammen kochen oder einfach zu Hause sein.",
+          "feedback": "Hilfreich: Alltagsnähe ist wertvoll; Erwartungen können überfordern.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Nein, wir können auch zusammen kochen oder einfach zu Hause sein.",
+      "transfer": "Das geplante Ausflugswetter ist schlecht.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Alltagsnähe ist wertvoll; Erwartungen können überfordern.",
+      "mission": "Biete eine ruhige gemeinsame Tätigkeit an.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 88,
+      "world": 9,
+      "title": "Schwierige Abschiede",
+      "objective": "Abschiede dürfen unterschiedlich erlebt werden.",
+      "scenario": "Ich will jetzt los, Papa.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Abschiede dürfen unterschiedlich erlebt werden.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Alles klar. Ich hab unsere Zeit genossen. Gute Fahrt.",
+          "feedback": "Hilfreich: Abschiede dürfen unterschiedlich erlebt werden.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Du könntest wenigstens zeigen, dass du traurig bist.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Abschiede dürfen unterschiedlich erlebt werden.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Alles klar. Ich hab unsere Zeit genossen. Gute Fahrt.",
+      "transfer": "Er freut sich auf sein anderes Zuhause.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Abschiede dürfen unterschiedlich erlebt werden.",
+      "mission": "Verabschiede dich warm ohne Gefühlsprüfung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 89,
+      "world": 9,
+      "title": "Gemeinsam Eltern bleiben",
+      "objective": "Sachliche Koordination schützt vor Loyalitätsdruck.",
+      "scenario": "Mama hat gesagt, ich soll die Sportsachen mitbringen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Sachliche Koordination schützt vor Loyalitätsdruck.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Sag ihr, dass sie nicht immer alles bestimmen soll.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Sachliche Koordination schützt vor Loyalitätsdruck.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Danke. Ich kläre die Details mit ihr direkt.",
+          "feedback": "Hilfreich: Sachliche Koordination schützt vor Loyalitätsdruck.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke. Ich kläre die Details mit ihr direkt.",
+      "transfer": "Es gibt eine Unklarheit bei Schulmaterial.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Sachliche Koordination schützt vor Loyalitätsdruck.",
+      "mission": "Formuliere eine neutrale Nachricht an den anderen Elternteil.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 90,
+      "world": 9,
+      "title": "Patchwork-Labor – Challenge",
+      "objective": "Bedürfnis anhören, Absprachen erwachsen klären, nichts Unmögliches versprechen.",
+      "scenario": "Ich würde das nächste Wochenende gern zum Geburtstag meines Freundes.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Dann willst du mich wohl nicht sehen.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Bedürfnis anhören, Absprachen erwachsen klären, nichts Unmögliches versprechen.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Bedürfnis anhören, Absprachen erwachsen klären, nichts Unmögliches versprechen.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Das ist dir wichtig. Wir Erwachsenen schauen, was organisatorisch möglich ist.",
+          "feedback": "Hilfreich: Bedürfnis anhören, Absprachen erwachsen klären, nichts Unmögliches versprechen.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Das ist dir wichtig. Wir Erwachsenen schauen, was organisatorisch möglich ist.",
+      "transfer": "Ein Fußballturnier fällt auf ein Besuchswochenende.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Bedürfnis anhören, Absprachen erwachsen klären, nichts Unmögliches versprechen.",
+      "mission": "Prüfe eine Terminänderung ohne Schuldzuweisung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 91,
+      "world": 10,
+      "title": "Mein Vater-Leitbild",
+      "objective": "Werte sollen das eigene Verhalten leiten, nicht das Kind verpflichten.",
+      "scenario": "Was ist dir eigentlich wichtig, Papa?",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Dass du erfolgreich wirst und auf mich hörst.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Werte sollen das eigene Verhalten leiten, nicht das Kind verpflichten.",
+          "score": 0
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Werte sollen das eigene Verhalten leiten, nicht das Kind verpflichten.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Dass du weißt, dass du zu mir kommen kannst, auch wenn etwas schiefläuft.",
+          "feedback": "Hilfreich: Werte sollen das eigene Verhalten leiten, nicht das Kind verpflichten.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Dass du weißt, dass du zu mir kommen kannst, auch wenn etwas schiefläuft.",
+      "transfer": "Er fragt, warum du die App nutzt.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Werte sollen das eigene Verhalten leiten, nicht das Kind verpflichten.",
+      "mission": "Schreibe drei beobachtbare eigene Verhaltensziele auf.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 92,
+      "world": 10,
+      "title": "Erinnerungen schaffen",
+      "objective": "Gemeinsame Erinnerungen brauchen keine perfekte Leistung.",
+      "scenario": "Weißt du noch, als unsere Pizza verbrannt ist?",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Ja, und wir haben trotzdem so gelacht.",
+          "feedback": "Hilfreich: Gemeinsame Erinnerungen brauchen keine perfekte Leistung.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gemeinsame Erinnerungen brauchen keine perfekte Leistung.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Nächstes Mal machst du sie aber richtig.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gemeinsame Erinnerungen brauchen keine perfekte Leistung.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ja, und wir haben trotzdem so gelacht.",
+      "transfer": "Ihr findet ein altes Foto.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gemeinsame Erinnerungen brauchen keine perfekte Leistung.",
+      "mission": "Erinnere dich gemeinsam an einen schönen Moment.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 93,
+      "world": 10,
+      "title": "Versprechen und Verlässlichkeit",
+      "objective": "Konkrete realistische Zusagen sind überprüfbar.",
+      "scenario": "Rufst du morgen wirklich an?",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Ich kann um sechs sicher. Wenn sich etwas ändert, melde ich mich.",
+          "feedback": "Hilfreich: Konkrete realistische Zusagen sind überprüfbar.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Konkrete realistische Zusagen sind überprüfbar.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Klar, irgendwann bestimmt.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Konkrete realistische Zusagen sind überprüfbar.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich kann um sechs sicher. Wenn sich etwas ändert, melde ich mich.",
+      "transfer": "Du bist beruflich stark eingespannt.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Konkrete realistische Zusagen sind überprüfbar.",
+      "mission": "Gib nur eine Zusage, die du einhalten kannst.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 94,
+      "world": 10,
+      "title": "Gemeinsame Interessen",
+      "objective": "Ein gemeinsames Projekt braucht geteilte Entscheidung und freiwillige Beteiligung.",
+      "scenario": "Ich würde gern eine kleine Welt bauen.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Dann bauen wir aber etwas Vernünftiges nach meinen Regeln.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Ein gemeinsames Projekt braucht geteilte Entscheidung und freiwillige Beteiligung.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Wollen wir daraus ein Projekt machen, wenn du Lust hast?",
+          "feedback": "Hilfreich: Ein gemeinsames Projekt braucht geteilte Entscheidung und freiwillige Beteiligung.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Ein gemeinsames Projekt braucht geteilte Entscheidung und freiwillige Beteiligung.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Wollen wir daraus ein Projekt machen, wenn du Lust hast?",
+      "transfer": "Er möchte ein Rezept ausprobieren.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Ein gemeinsames Projekt braucht geteilte Entscheidung und freiwillige Beteiligung.",
+      "mission": "Sammle zwei gemeinsame Projektideen ohne Verpflichtung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 95,
+      "world": 10,
+      "title": "Das Kind wird älter",
+      "objective": "Autonomie wächst schrittweise innerhalb eines sicheren Rahmens.",
+      "scenario": "Ich will das jetzt selbst regeln.",
+      "options": [
+        {
+          "id": "unhelpful",
+          "text": "Dafür bist du noch zu klein, ich entscheide.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Autonomie wächst schrittweise innerhalb eines sicheren Rahmens.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Okay, wenn du Unterstützung brauchst, bin ich da. Bei Gefahr helfe ich natürlich.",
+          "feedback": "Hilfreich: Autonomie wächst schrittweise innerhalb eines sicheren Rahmens.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Autonomie wächst schrittweise innerhalb eines sicheren Rahmens.",
+          "score": 1
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay, wenn du Unterstützung brauchst, bin ich da. Bei Gefahr helfe ich natürlich.",
+      "transfer": "Er will eine Verabredung selbst organisieren.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Autonomie wächst schrittweise innerhalb eines sicheren Rahmens.",
+      "mission": "Überlasse eine passende Entscheidung bewusst dem Kind.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 96,
+      "world": 10,
+      "title": "Unaufgeforderte Wertschätzung",
+      "objective": "Zuneigung ohne versteckte Gegenleistung stärkt Freiwilligkeit.",
+      "scenario": "Warum schickst du mir das Foto?",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Ich musste an dich denken und wollte dir einen schönen Tag wünschen.",
+          "feedback": "Hilfreich: Zuneigung ohne versteckte Gegenleistung stärkt Freiwilligkeit.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Zuneigung ohne versteckte Gegenleistung stärkt Freiwilligkeit.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Damit du endlich mal wieder antwortest.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Zuneigung ohne versteckte Gegenleistung stärkt Freiwilligkeit.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Ich musste an dich denken und wollte dir einen schönen Tag wünschen.",
+      "transfer": "Du siehst etwas, das ihn interessiert.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Zuneigung ohne versteckte Gegenleistung stärkt Freiwilligkeit.",
+      "mission": "Sende einen freundlichen Impuls ohne Antwortforderung.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 97,
+      "world": 10,
+      "title": "Rückfälle erkennen",
+      "objective": "Veränderung braucht Reparatur statt Perfektionsanspruch.",
+      "scenario": "Papa, jetzt machst du wieder diese Notenfragen.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Veränderung braucht Reparatur statt Perfektionsanspruch.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ich habe mich doch schon genug geändert.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Veränderung braucht Reparatur statt Perfektionsanspruch.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Stimmt, ich bin ins alte Muster geraten. Wollen wir das Thema wechseln?",
+          "feedback": "Hilfreich: Veränderung braucht Reparatur statt Perfektionsanspruch.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Stimmt, ich bin ins alte Muster geraten. Wollen wir das Thema wechseln?",
+      "transfer": "Du erwischst dich beim Multitasking.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Veränderung braucht Reparatur statt Perfektionsanspruch.",
+      "mission": "Notiere einen eigenen Rückfall und einen nächsten Schritt.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 98,
+      "world": 10,
+      "title": "Feedback annehmen",
+      "objective": "Rückmeldung annehmen und konkret handeln.",
+      "scenario": "Ich mag es nicht, wenn du mich Kleiner nennst.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Rückmeldung annehmen und konkret handeln.",
+          "score": 1
+        },
+        {
+          "id": "helpful",
+          "text": "Danke, dass du mir das sagst. Ich lasse das.",
+          "feedback": "Hilfreich: Rückmeldung annehmen und konkret handeln.",
+          "score": 2
+        },
+        {
+          "id": "unhelpful",
+          "text": "Das war doch lieb gemeint, stell dich nicht an.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Rückmeldung annehmen und konkret handeln.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke, dass du mir das sagst. Ich lasse das.",
+      "transfer": "Er bittet dich, weniger Fragen zu stellen.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Rückmeldung annehmen und konkret handeln.",
+      "mission": "Akzeptiere eine Rückmeldung ohne Gegenkritik.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 99,
+      "world": 10,
+      "title": "Mein 30-Tage-Plan",
+      "objective": "Gewohnheiten beziehen sich auf das Verhalten des Erwachsenen.",
+      "scenario": "Du musst nicht jeden Tag anrufen, Papa.",
+      "options": [
+        {
+          "id": "helpful",
+          "text": "Okay. Ich übe, aufmerksam zu sein, wenn wir sprechen, und respektiere deinen Rhythmus.",
+          "feedback": "Hilfreich: Gewohnheiten beziehen sich auf das Verhalten des Erwachsenen.",
+          "score": 2
+        },
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Gewohnheiten beziehen sich auf das Verhalten des Erwachsenen.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Ich habe mir vorgenommen, täglich Kontakt zu haben, da musst du mitmachen.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Gewohnheiten beziehen sich auf das Verhalten des Erwachsenen.",
+          "score": 0
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Okay. Ich übe, aufmerksam zu sein, wenn wir sprechen, und respektiere deinen Rhythmus.",
+      "transfer": "Eine stressige Woche unterbricht dein Training.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Gewohnheiten beziehen sich auf das Verhalten des Erwachsenen.",
+      "mission": "Wähle zwei eigene Gewohnheiten mit realistischem Auslöser.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": false,
+      "version": 1,
+      "status": "draft"
+    },
+    {
+      "id": 100,
+      "world": 10,
+      "title": "Masterclass – Challenge",
+      "objective": "Emotionen, Noten, Autonomie und Aufmerksamkeit flexibel verbinden.",
+      "scenario": "Ich hab eine Drei, das Referat macht mir Angst und ich will gleich zu meinem Freund.",
+      "options": [
+        {
+          "id": "partial",
+          "text": "Okay, ich denke darüber nach.",
+          "feedback": "Eine Pause kann sinnvoll sein. Hier fehlt noch eine erkennbare Reaktion auf die konkrete Aussage. Emotionen, Noten, Autonomie und Aufmerksamkeit flexibel verbinden.",
+          "score": 1
+        },
+        {
+          "id": "unhelpful",
+          "text": "Erst besprechen wir die Note, dann das Referat, danach darfst du gehen.",
+          "feedback": "Diese Reaktion kann das Gespräch belasten. Emotionen, Noten, Autonomie und Aufmerksamkeit flexibel verbinden.",
+          "score": 0
+        },
+        {
+          "id": "helpful",
+          "text": "Danke, dass du mir das erzählst. Was brauchst du gerade: kurz reden, Hilfe oder lieber später? Viel Spaß nachher.",
+          "feedback": "Hilfreich: Emotionen, Noten, Autonomie und Aufmerksamkeit flexibel verbinden.",
+          "score": 2
+        }
+      ],
+      "free_task": "Formuliere in deinen eigenen Worten eine hilfreiche Antwort auf diese Situation.",
+      "model": "Danke, dass du mir das erzählst. Was brauchst du gerade: kurz reden, Hilfe oder lieber später? Viel Spaß nachher.",
+      "transfer": "Er korrigiert deine Erinnerung und hat wenig Zeit.",
+      "transfer_task": "Wie reagierst du in dieser neuen Situation? Formuliere eine kurze Antwort und begründe sie.",
+      "rubric": "Emotionen, Noten, Autonomie und Aufmerksamkeit flexibel verbinden.",
+      "mission": "Wähle einen eigenen Grundsatz für die nächsten vier Wochen.",
+      "reflection": "Was ist dir gelungen? Was möchtest du beim nächsten Mal anders machen?",
+      "recall": "Welche Verhaltensregel aus dieser Lektion hilft dir in der neuen Situation?",
+      "challenge": true,
+      "version": 1,
+      "status": "draft"
+    }
+  ]
+}
