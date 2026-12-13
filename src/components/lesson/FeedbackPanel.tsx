@@ -59,12 +59,11 @@ export function FeedbackPanel({
     <div className={`${s.feedback} ${META[option.quality].tone}`} role="status">
       <QualityMark quality={option.quality} large />
       <p className={s.feedbackQuote}>Deine Wahl: „{option.text}“</p>
-      <p className={s.feedbackText}>{option.feedback}</p>
 
       {option.intent && option.mayLandAs && (
         <div className={s.split}>
           <div>
-            <p className={s.splitLabel}>Was ich meine</p>
+            <p className={s.splitLabel}>Mögliche Absicht</p>
             <p>{option.intent}</p>
           </div>
           <div>
@@ -76,6 +75,8 @@ export function FeedbackPanel({
           </p>
         </div>
       )}
+
+      <p className={s.feedbackText}>{option.feedback}</p>
 
       {!option.feedback.includes(objective) && (
         <p className={s.objective}>

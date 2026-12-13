@@ -103,12 +103,20 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
 
       <article key={lesson.id} className={s.card} aria-labelledby={`card-${lesson.id}`}>
         <p className={s.from}>Aus „{lesson.title}“</p>
-        <h2 id={`card-${lesson.id}`} className={s.situation}>
-          {lesson.transferScenario}
-        </h2>
-        <label htmlFor={answerId} className={s.prompt}>
-          {recall.prompt}
-        </label>
+        {lesson.recallStandalone ? (
+          <h2 id={`card-${lesson.id}`} className={s.situation}>
+            <label htmlFor={answerId}>{recall.prompt}</label>
+          </h2>
+        ) : (
+          <>
+            <h2 id={`card-${lesson.id}`} className={s.situation}>
+              {lesson.transferScenario}
+            </h2>
+            <label htmlFor={answerId} className={s.prompt}>
+              {recall.prompt}
+            </label>
+          </>
+        )}
         <textarea
           id={answerId}
           className={s.textarea}
@@ -127,10 +135,19 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
         ) : (
           <>
             <div className={s.answer}>
-              <p className={s.answerLabel}>Die Regel</p>
-              <p>{lesson.objective}</p>
-              <p className={s.answerLabel}>Zum Beispiel</p>
-              <p className={s.answerQuote}>„{recall.answer ?? lesson.helpfulAnswer}“</p>
+              {recall.answer ? (
+                <>
+                  <p className={s.answerLabel}>Eine mögliche Antwort</p>
+                  <p className={s.answerText}>{recall.answer}</p>
+                </>
+              ) : (
+                <>
+                  <p className={s.answerLabel}>Die Regel</p>
+                  <p>{lesson.objective}</p>
+                  <p className={s.answerLabel}>Zum Beispiel</p>
+                  <p className={s.answerQuote}>„{lesson.helpfulAnswer}“</p>
+                </>
+              )}
             </div>
             <fieldset className={s.grade}>
               <legend>Hattest du es parat?</legend>

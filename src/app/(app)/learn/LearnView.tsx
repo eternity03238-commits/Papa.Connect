@@ -18,13 +18,14 @@ const STATUS_LABEL: Record<LessonStatus, string> = {
 };
 const DONE: LessonStatus[] = ["practiced", "review_due", "consolidated"];
 
-export function LearnView({
-  lessons,
-  worlds,
-}: {
-  lessons: LessonSummary[];
-  worlds: { id: number; title: string }[];
-}) {
+type WorldView = {
+  id: number;
+  title: string;
+  description: string | null;
+  learningPromise: string | null;
+};
+
+export function LearnView({ lessons, worlds }: { lessons: LessonSummary[]; worlds: WorldView[] }) {
   const { progress } = useLearning();
   const [query, setQuery] = useState("");
   const [openWorld, setOpenWorld] = useState<number | null>(null);
@@ -99,6 +100,7 @@ export function LearnView({
                   </ProgressRing>
                   <span className={s.worldText}>
                     <span className={s.worldTitle}>{w.title}</span>
+                    {w.description && <span className={s.worldDesc}>{w.description}</span>}
                     <span className="muted small">{done} von 10 geübt</span>
                   </span>
                   <svg
@@ -116,6 +118,11 @@ export function LearnView({
                 </button>
                 {open && (
                   <div id={`world-${w.id}`} className={s.worldBody}>
+                    {w.learningPromise && (
+                      <p className={s.promise}>
+                        <strong>Was du hier übst</strong> {w.learningPromise}
+                      </p>
+                    )}
                     <LessonList lessons={inWorld} progress={progress} />
                   </div>
                 )}

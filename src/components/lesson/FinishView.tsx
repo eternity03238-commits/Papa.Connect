@@ -60,7 +60,7 @@ export function FinishView({
       <p className="muted">
         {completions > 1
           ? "Du hast diese Lektion erneut geübt. Punkte gibt es pro Lektion einmal, das Üben zählt trotzdem."
-          : "Das Ziel ist nicht die perfekte Antwort, sondern eine Haltung, die du im Alltag wiedererkennst."}
+          : "Du hast eine neue Reaktion ausprobiert. Nimm dir daraus mit, was zu deinem nächsten Gespräch passt."}
       </p>
 
       <dl className={s.ledger}>

@@ -300,10 +300,18 @@
   color: var(--ink);
   font-size: var(--fs-14);
 }
+.feedback {
+  container-type: inline-size;
+}
 .split {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: var(--s-12);
+}
+@container (min-width: 520px) {
+  .split {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 .split > div {
   padding: var(--s-12);
@@ -316,11 +324,6 @@
 }
 .splitNote {
   grid-column: 1 / -1;
-}
-@media (max-width: 420px) {
-  .split {
-    grid-template-columns: 1fr;
-  }
 }
 .compare summary {
   min-height: 44px;
@@ -480,4 +483,7 @@
   .title {
     font-size: var(--fs-32);
   }
+}
+.assessNote {
+  margin-top: var(--s-12);
 }

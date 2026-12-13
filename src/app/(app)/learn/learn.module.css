@@ -130,3 +130,18 @@
 .lessonTitle {
   font-weight: 600;
 }
+.worldDesc {
+  font-size: var(--fs-14);
+  color: var(--ink);
+  opacity: 0.85;
+}
+.promise {
+  margin: 0 0 var(--s-12);
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--primary-soft);
+}
+.promise strong {
+  display: block;
+  font-size: var(--fs-14);
+}

@@ -134,8 +134,8 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
             <>
               <Scene context={lesson.scenario.context} line={lesson.scenario.childLine} />
               <p className="muted">
-                Stell dir vor, dein Kind sagt das zu dir. Gleich wählst du eine Reaktion. Es gibt
-                keine perfekte Antwort, nur hilfreichere und weniger hilfreiche.
+                Welche Reaktion passt zu dieser Situation? Du kannst verschiedene Möglichkeiten
+                ausprobieren.
               </p>
               <Actions>
                 <Button onClick={() => go("choice")}>Reaktion wählen</Button>
@@ -203,17 +203,15 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
               </details>
               <Actions>
                 <Button onClick={() => go("free")}>Weiter</Button>
-                {option.quality !== "helpful" && (
-                  <Button
-                    variant="ghost"
-                    onClick={() => {
-                      setChoice(null);
-                      go("choice");
-                    }}
-                  >
-                    Noch einmal wählen
-                  </Button>
-                )}
+                <Button
+                  variant="ghost"
+                  onClick={() => {
+                    setChoice(null);
+                    go("choice");
+                  }}
+                >
+                  Andere Reaktion ausprobieren
+                </Button>
               </Actions>
             </>
           )}
@@ -268,8 +266,16 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
                       <p className={s.model}>„{lesson.transfer.modelAnswer}“</p>
                     </>
                   )}
-                  <h3 className={s.revealTitle}>Prüffrage an dich</h3>
-                  <p>{lesson.objective} Passt deine Antwort dazu, auch in der veränderten Lage?</p>
+                  <h3 className={s.revealTitle}>Woran erkennst du eine hilfreiche Reaktion?</h3>
+                  {lesson.sourceFormat === 2 ? (
+                    <ul className={s.rubric}>
+                      {lesson.freeTask.rubric.map((r) => (
+                        <li key={r}>{r}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p>{lesson.objective}</p>
+                  )}
                 </>
               }
               onAssess={(a) => {
@@ -294,8 +300,9 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
                   <span>Mission übernehmen und später reflektieren</span>
                 </label>
                 <p className={s.missionNote}>
-                  Dein Kind muss nicht darauf reagieren. Auch wenn kein Gespräch zustande kommt, ist
-                  das in Ordnung.
+                  Du kannst die Mission auch für dich an einem ausgedachten Beispiel üben. Punkte
+                  gibt es für deine Reflexion, nie für einen Kontakt oder die Reaktion deines
+                  Kindes.
                 </p>
               </div>
               <ReflectionField prompt={lesson.reflection} />
@@ -332,8 +339,8 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
         }
       >
         <p className="muted">
-          Beim Verlassen startet die Lektion beim nächsten Mal von vorn. „Überspringen“ markiert sie
-          als übersprungen, nicht als geübt. Du kannst sie jederzeit wieder öffnen.
+          Beim nächsten Öffnen beginnt die Lektion von vorn. „Überspringen“ markiert sie als
+          übersprungen, nicht als geübt. Du kannst sie jederzeit wieder öffnen.
         </p>
       </Dialog>
     </div>
@@ -383,7 +390,7 @@ function PracticeStep({
   prompt: string;
   situation: ReactNode;
   reveal: ReactNode;
-  onAssess: (a: SelfAssessment) => void;
+  onAssess: (a: SelfAssessment | null) => void;
   onSkip: () => void;
 }) {
   const id = useId();
@@ -436,19 +443,28 @@ function PracticeStep({
         <>
           <div className={s.reveal}>{reveal}</div>
           <fieldset className={s.assess}>
-            <legend>Wie sicher fühlst du dich mit deiner Antwort?</legend>
+            <legend>Wie sicher fühlst du dich mit deiner Antwort? (freiwillig)</legend>
             <div className={s.assessButtons}>
               <Button variant="secondary" onClick={() => onAssess("sure")}>
-                Sitzt
+                Das traue ich mir zu
               </Button>
               <Button variant="secondary" onClick={() => onAssess("partly")}>
-                Teilweise
+                Ich möchte weiter üben
               </Button>
               <Button variant="secondary" onClick={() => onAssess("unsure")}>
-                Noch unsicher
+                Ich bin noch unsicher
               </Button>
             </div>
+            <p className={`${s.assessNote} muted small`}>
+              Deine Einschätzung dient nur deiner eigenen Orientierung. Sie ist keine Bewertung
+              deiner Fähigkeiten.
+            </p>
           </fieldset>
+          <Actions>
+            <Button variant="ghost" onClick={() => onAssess(null)}>
+              Ohne Einschätzung weiter
+            </Button>
+          </Actions>
         </>
       )}
     </>

@@ -20,7 +20,7 @@ interface Base {
 export type LearningEvent =
   | (Base & { type: "lesson_started"; version: number })
   | (Base & { type: "choice_submitted"; optionId: string; quality: OptionQuality })
-  | (Base & { type: "free_answer"; selfAssessment: SelfAssessment })
+  | (Base & { type: "free_answer"; selfAssessment: SelfAssessment | null })
   | (Base & { type: "transfer_done"; selfAssessment: SelfAssessment | null })
   | (Base & { type: "lesson_completed"; version: number })
   | (Base & { type: "lesson_skipped" })
