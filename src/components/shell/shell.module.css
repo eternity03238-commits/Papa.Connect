@@ -45,6 +45,7 @@
 }
 .main {
   grid-area: main;
+  min-width: 0;
   width: 100%;
   max-width: 760px;
   margin: 0 auto;

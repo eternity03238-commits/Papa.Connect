@@ -11,6 +11,7 @@ import { planSession } from "@/lib/engine/planner";
 import { progressFor } from "@/lib/engine/progress";
 import { XP } from "@/lib/engine/xp";
 import { useLearning } from "@/lib/progress/LearningProvider";
+import { useAccount } from "@/lib/auth/AccountProvider";
 import { formatRelativeDay } from "@/lib/format";
 import s from "./today.module.css";
 
@@ -32,6 +33,7 @@ export function TodayView({
 }) {
   const { progress, now, ready, events, record } = useLearning();
   const toast = useToast();
+  const account = useAccount();
   const byId = useMemo(() => new Map(lessons.map((l) => [l.id, l])), [lessons]);
   const [showAlternatives, setShowAlternatives] = useState(false);
   const [missionFor, setMissionFor] = useState<number | null>(null);
@@ -186,10 +188,21 @@ export function TodayView({
         </section>
       )}
 
-      <Notice icon="device">
-        Dein Fortschritt bleibt in diesem Browser auf diesem Gerät. Ein persönliches Konto folgt.{" "}
-        <Link href="/settings">Daten verwalten</Link>
-      </Notice>
+      {account.status === "signed_in" ? (
+        <Notice>
+          Dein Fortschritt ist in deinem Konto gesichert. <Link href="/settings">Konto</Link>
+        </Notice>
+      ) : account.status === "signed_out" ? (
+        <Notice icon="device">
+          Dein Fortschritt bleibt bisher nur in diesem Browser.{" "}
+          <Link href="/login">Anmelden und sichern</Link>
+        </Notice>
+      ) : (
+        <Notice icon="device">
+          Dein Fortschritt bleibt in diesem Browser auf diesem Gerät.{" "}
+          <Link href="/settings">Daten verwalten</Link>
+        </Notice>
+      )}
 
       <MissionDialog
         lesson={missionFor !== null ? byId.get(missionFor) : undefined}
