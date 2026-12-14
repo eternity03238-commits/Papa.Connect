@@ -1,0 +1,120 @@
+{
+  "id": 12,
+  "version": 2,
+  "world": 2,
+  "title": "Multitasking-Falle",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening",
+    "contact"
+  ],
+  "objectives": [
+    "Andere Tätigkeiten während eines Gesprächs unterbrechen oder transparent einen besseren Zeitpunkt vereinbaren.",
+    "Bei verpassten Informationen offen nachfragen."
+  ],
+  "scenario": {
+    "context": "Du räumst gerade die Küche auf und schaust nebenbei Nachrichten an. Das Kind erzählt begeistert von einem Modell.",
+    "child_line": "Und dann hat das Ding zum ersten Mal funktioniert! Papa, hörst du zu?"
+  },
+  "options": [
+    {
+      "id": "pretend",
+      "text": "Ja, natürlich, ich kann zwei Sachen gleichzeitig machen.",
+      "quality": "unhelpful",
+      "feedback": "Du behauptest Aufmerksamkeit, obwohl du gerade abgelenkt bist. Wenn du Details verpasst, kann das Kind sich unnötig wiederholen müssen.",
+      "intent": "Ich möchte zeigen, dass ich das Gespräch nebenbei schaffe.",
+      "may_land_as": "Ich muss offenbar um Papas Aufmerksamkeit kämpfen."
+    },
+    {
+      "id": "delay",
+      "text": "Warte kurz, ich mache noch fertig.",
+      "quality": "partial",
+      "feedback": "Du benennst die Ablenkung, statt sie zu verstecken. Ohne einen klaren Zeitpunkt bleibt aber offen, wann du wirklich zuhörst; eine kurze Pause oder ein neuer Termin kann fairer sein.",
+      "intent": "Ich möchte die Tätigkeit beenden und dann zuhören.",
+      "may_land_as": "Ich weiß nicht, wann Papa wirklich Zeit hat."
+    },
+    {
+      "id": "focus",
+      "text": "Du hast recht, ich war gerade abgelenkt. Ich lege das weg. Was hat zum ersten Mal funktioniert?",
+      "quality": "helpful",
+      "feedback": "Du übernimmst Verantwortung, stellst die Ablenkung ab und fragst konkret nach dem verpassten Teil. Wenn gerade keine Ruhe möglich ist, biete stattdessen ehrlich einen passenden Zeitpunkt an.",
+      "intent": "Ich möchte wieder aufmerksam sein.",
+      "may_land_as": "Papa merkt, dass er etwas verpasst hat, und interessiert sich."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du hast den Namen des Modells nicht verstanden. Bitte um Wiederholung, ohne so zu tun, als hättest du alles gehört.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Wie hieß das Modell noch mal? Ich habe den Namen verpasst."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich habe gerade nicht richtig zugehört. Sagst du mir den Namen noch mal?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Entschuldige, ich war abgelenkt. Den Teil mit dem Modell möchte ich richtig verstehen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Benanntes Aufmerksamkeitsproblem ehrlich korrigieren.",
+        "levels": {
+          "0": "Behauptet, alles gehört zu haben, oder rät Details.",
+          "1": "Fragt nach, lässt die Ablenkung aber bestehen.",
+          "2": "Räumt die Ablenkung ein, beendet sie und fragt konkret nach."
+        }
+      },
+      {
+        "dimension": "contact",
+        "criterion": "Vereinbart bei fehlender Zeit einen fairen Kontaktzeitpunkt.",
+        "levels": {
+          "0": "Hält das Kind hin oder verlangt Geduld ohne Ende.",
+          "1": "Benennt die Beschäftigung ohne klare Alternative.",
+          "2": "Bietet einen konkreten, freiwilligen späteren Zeitpunkt an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du wirst beim Anruf durch einen dringenden Anruf von der Arbeit unterbrochen.",
+    "prompt": "Wie kannst du das Gespräch respektvoll unterbrechen?",
+    "model_answer": "Ich muss kurz etwas Dringendes klären. Passt es dir, wenn ich dich um sieben noch mal frage, ob du Zeit hast?"
+  },
+  "mission": {
+    "text": "Lege bei einem freiwilligen Gespräch andere Apps und Tätigkeiten beiseite. Falls keine Gelegenheit entsteht, plane einen ruhigen Anrufplatz.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was lenkt mich am häufigsten ab? Welche konkrete Änderung ist möglich?"
+  },
+  "recall": [
+    {
+      "prompt": "Was tust du, wenn du beim Telefonieren einen Teil verpasst hast?",
+      "answer": "Gib es zu und frage gezielt nach, statt Details zu erfinden."
+    },
+    {
+      "prompt": "Wie verhinderst du Ablenkung vor einem Anruf?",
+      "answer": "Wähle einen ruhigen Ort, schließe andere Apps und plane ungeteilte Zeit ein."
+    },
+    {
+      "prompt": "Was ist besser als ein langes abgelenktes Gespräch?",
+      "answer": "Ein kurzer aufmerksamer Kontakt oder ein ehrlich vereinbarter späterer Zeitpunkt."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}

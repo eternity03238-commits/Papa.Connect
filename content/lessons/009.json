@@ -1,0 +1,120 @@
+{
+  "id": 9,
+  "version": 2,
+  "world": 1,
+  "title": "Absicht und Wirkung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation",
+    "emotional_safety"
+  ],
+  "objectives": [
+    "Gute eigene Absicht und mögliche Wirkung einer Aussage getrennt betrachten.",
+    "Bei einer missverständlichen Reaktion nachfragen statt sich zu rechtfertigen."
+  ],
+  "scenario": {
+    "context": "Beim Telefonat erzählst du dem Kind, dass es sich im Sport mehr zutrauen sollte. Es klingt genervt.",
+    "child_line": "Du musst nicht immer sagen, was ich besser machen soll."
+  },
+  "options": [
+    {
+      "id": "defend",
+      "text": "Ich meine es doch nur gut, du verstehst mich falsch.",
+      "quality": "unhelpful",
+      "feedback": "Du verteidigst deine Absicht, statt auf die Rückmeldung einzugehen. Eine gute Absicht schließt eine belastende Wirkung nicht aus.",
+      "intent": "Ich möchte nicht als unfair wahrgenommen werden.",
+      "may_land_as": "Meine Rückmeldung wird nicht ernst genommen."
+    },
+    {
+      "id": "promise",
+      "text": "Okay, dann sage ich eben nichts mehr dazu.",
+      "quality": "partial",
+      "feedback": "Du unterbrichst die Ratschläge, was entlasten kann. Das „eben“ und der vollständige Rückzug können jedoch wie ein Vorwurf klingen.",
+      "intent": "Ich möchte die Diskussion beenden.",
+      "may_land_as": "Jetzt bin ich schuld, dass Papa nichts mehr sagt."
+    },
+    {
+      "id": "curious",
+      "text": "Verstanden. War das gerade zu viel Rat von mir?",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Rückmeldung an und prüfst deine Wirkung, ohne das Kind für deine Absicht verantwortlich zu machen. Du kannst anschließend einfach zuhören, auch wenn keine Antwort kommt.",
+      "intent": "Ich möchte verstehen, wie meine Worte wirken.",
+      "may_land_as": "Ich kann sagen, wenn mir etwas zu viel wird."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind ergänzt: „Ja, du machst das dauernd.“ Formuliere eine Antwort, die nicht erklärt, warum deine Ratschläge berechtigt sind.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, danke, dass du es sagst."
+      },
+      {
+        "style": "direkt",
+        "text": "Das war zu viel Rat. Ich höre jetzt erst mal zu."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich wollte helfen, aber ich merke, dass ich dich damit genervt habe. Ich versuche es anders."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Nimmt Rückmeldung ohne Gegenangriff auf.",
+        "levels": {
+          "0": "Schiebt die Verantwortung dem Kind zu.",
+          "1": "Beendet den Streit, nimmt Rückmeldung aber kaum auf.",
+          "2": "Erkennt die Rückmeldung an und lässt sie stehen."
+        }
+      },
+      {
+        "dimension": "conversation",
+        "criterion": "Unterscheidet Absicht und mögliche Wirkung.",
+        "levels": {
+          "0": "Besteht darauf, dass gute Absicht jede Wirkung entschuldigt.",
+          "1": "Erkennt Wirkung an, rechtfertigt sich jedoch ausführlich.",
+          "2": "Übernimmt Verantwortung für die Formulierung ohne Rechtfertigung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Nach einem Scherz sagt das Kind: „Das fand ich nicht lustig.“",
+    "prompt": "Reagiere ohne Diskussion darüber, ob der Scherz objektiv lustig war.",
+    "model_answer": "Okay, ich sehe, das war für dich nicht lustig. Tut mir leid."
+  },
+  "mission": {
+    "text": "Achte auf einen Moment, in dem deine Absicht und die Wirkung auseinanderfallen könnten. Übe bei Bedarf fiktiv eine Nachfrage.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Bei welcher Rückmeldung werde ich schnell defensiv? Wie möchte ich dann antworten?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum sind Absicht und Wirkung nicht dasselbe?",
+      "answer": "Eine hilfreiche Absicht garantiert nicht, dass die Formulierung hilfreich ankommt."
+    },
+    {
+      "prompt": "Wie reagierst du auf „Das war gemein“, ohne über die Absicht zu streiten?",
+      "answer": "Das wollte ich nicht, aber ich nehme ernst, dass es dich getroffen hat. Tut mir leid."
+    },
+    {
+      "prompt": "Was ist eine sinnvolle Alternative zu einer langen Rechtfertigung?",
+      "answer": "Kurz anerkennen, nach Bedarf nachfragen und das eigene Verhalten anpassen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}

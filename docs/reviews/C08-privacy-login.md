@@ -1,0 +1,23 @@
+# C08 – Textreview Login und Datenschutz
+Quelltextreview gegen feat/m1-auth-sync. Keine Rechtsprüfung, kein unabhängiger Mailversand- oder Datenbanktest.
+
+## src/app/(app)/login/page.tsx
+- Alt: „Mit einem Konto ist dein Lernstand gesichert und auf jedem Gerät verfügbar.“ → Neu: „Mit einem Konto kannst du deinen Lernstand sichern und auf deinen Geräten weiterüben. Sobald eine Internetverbindung besteht, gleicht die App die gespeicherten Lernereignisse ab.“
+- Alt: „Ich habe den Datenschutzhinweis gelesen. Gespeichert werden nur meine E-Mail-Adresse und Lernereignisse, keine Freitexte und nichts über mein Kind.“ → Neu: „Ich habe den Datenschutzhinweis gelesen. Darin steht, welche Kontodaten und Lernereignisse gespeichert werden. Eigene Formulierungen werden in diesem Lernmodus nicht gespeichert.“ Grund: alter Satz unterschlägt Punkte, Einstellungen, Bestätigung und Metadaten. Checkbox nicht als pauschale DSGVO-Einwilligung ausgeben; Rechtsgrundlage und Notwendigkeit separat prüfen.
+- Alt: „Wir haben einen Anmeldelink an … geschickt.“ → Neu: „Wenn der Versand möglich war, findest du einen Anmeldelink in deinem Postfach. Öffne den Link in diesem Browser, möglichst auf demselben Gerät.“ Zustellung ist nicht allein durch API-Erfolg nachgewiesen; keine Kontoenumeration.
+- Alt: „Der Link ist eine Stunde gültig.“ → Neu: „Verwende den Link möglichst zeitnah.“ Erst nach bestätigter Auth-Konfiguration exakte Dauer nennen.
+- Alt: „Code aus der E-Mail (falls angegeben)“ → Neu: „Anmeldecode aus der E-Mail (falls vorhanden)“. Die Code-Option nur prominent zeigen, wenn das produktive Template tatsächlich einen Code enthält.
+- Ergänzen: „Keine E-Mail erhalten? Prüfe den Spam-Ordner und die Adresse. Du kannst einen neuen Link anfordern, sobald der Versand wieder möglich ist.“ Rate-Limit und Wiederholung serverseitig kontrollieren.
+- Beim erstmaligen Import lokaler Vorschau: vor Übernahme explizite Information, insbesondere auf gemeinsam genutzten Geräten; eine Option „Ohne bisherigen Lernstand beginnen“ prüfen. Kein unbemerkter Transfer des Lernstands anderer Personen.
+
+## src/app/(app)/privacy/page.tsx
+- Alt: „Was nie gespeichert wird“ → Neu: „Was die aktuelle LernApp nicht speichert“. Kein absolutes Versprechen für zukünftige KI-Module. Bei deren Einführung neue Datenfluss-/Datenschutzprüfung.
+- Alt: „Deine eigenen Formulierungen, Reflexionen und Antworten auf Abrufkarten. Sie bleiben im jeweiligen Schritt.“ → Neu: „Deine selbst formulierten Übungsantworten und Reflexionen werden in diesem Lernmodus nicht dauerhaft gespeichert oder an den Server übertragen. Sie bleiben während der Bearbeitung im jeweiligen Schritt.“ Nur sofern technisch einschließlich Telemetrie/Fehlerlogs bestätigt.
+- Alt: „Angaben über dein Kind. Es gibt dafür kein Datenfeld.“ → Neu: „Es gibt kein Kinderprofil und keine vorgesehenen Felder für persönliche Angaben über dein Kind. Bitte gib solche Angaben auch nicht in freie Übungstexte ein.“
+- Alt: „Die Daten liegen bei Supabase in einem Rechenzentrum in Frankfurt am Main. Nur du siehst deinen Lernstand. Andere Personen, auch ein anderer Elternteil, haben keinen Zugriff.“ → Neu: „Die Lerndaten werden in der für die App konfigurierten Supabase-Region Frankfurt am Main gespeichert. Dein Lernstand ist für andere Nutzerkonten nicht sichtbar, auch nicht für andere Elternteile. Informationen zur technischen Verarbeitung durch Dienstleister und berechtigte Administration werden in der rechtlich geprüften Datenschutzerklärung ergänzt.“ Keine absolute Zugriffsgarantie, die Betreiberzugriff/Logs/Anbieterdatenflüsse ausblendet.
+- Alt: „dein Konto mit allen Daten löschen“ → Neu: „die Löschung deines Kontos und der zugehörigen Lerndaten auslösen“. Löschumfang, Backup-Fristen, Auth-Daten und Ausnahmen vor Release bestätigen.
+- Ergänzen: Hinweis auf rein lokale Nutzung und lokale Löschung beim Abmelden, inkl. Warnung bei noch nicht synchronisierten Ereignissen.
+- Vor Release: Verantwortlicher/Kontakt, Zwecke, Rechtsgrundlagen, Empfänger/Verarbeiter, Transfers, Aufbewahrung, Rechte/Anlaufstelle, ggf. Pflicht-/freiwillige Angaben und technische Speichermechanismen juristisch prüfen; technische Beschreibung nicht als vollständige Datenschutzerklärung ausgeben.
+
+## Technische Release-Gates
+Supabase Site URL/Redirect-Allowlist, eigener SMTP/AVV, bestätigte OTP-Template-Konfiguration, echte Zustellung/Anmeldung auf Mobilgerät und Desktop, falscher/abgelaufener Link, Kontoübernahme auf gemeinsam genutztem Browser, Abmelden bei ausstehendem Sync und Konto-Löschung einschließlich verifizierter Datenbereinigung testen. Kein öffentlicher produktiver Release vor rechtlicher und pädagogischer Freigabe.

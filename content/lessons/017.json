@@ -1,0 +1,120 @@
+{
+  "id": 17,
+  "version": 2,
+  "world": 2,
+  "title": "Nicht immer eine Lösung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening",
+    "emotional_safety"
+  ],
+  "objectives": [
+    "Vor einem Ratschlag klären, ob das Kind Zuhören oder Unterstützung möchte.",
+    "Frust aufnehmen, ohne ihn zu bagatellisieren."
+  ],
+  "scenario": {
+    "context": "Das Kind kommt von einer Gruppenarbeit und klingt enttäuscht.",
+    "child_line": "Die anderen haben mich gar nicht mitreden lassen."
+  },
+  "options": [
+    {
+      "id": "listen",
+      "text": "Das klingt ärgerlich. Willst du erzählen, wie das gelaufen ist?",
+      "quality": "helpful",
+      "feedback": "Du greifst das Erlebnis auf und lädst zum Erzählen ein. Du kannst danach fragen, ob Ideen erwünscht sind, statt sofort eine Lösung vorzugeben.",
+      "intent": "Ich möchte verstehen, was passiert ist.",
+      "may_land_as": "Ich darf mich erst mal darüber ärgern."
+    },
+    {
+      "id": "fix",
+      "text": "Dann musst du dich eben mehr durchsetzen.",
+      "quality": "unhelpful",
+      "feedback": "Du gibst sofort eine Lösung und verlagert die Verantwortung auf das Kind, obwohl die Situation noch unklar ist. Es könnte sich zusätzlich kritisiert fühlen.",
+      "intent": "Ich möchte, dass mein Kind sich behauptet.",
+      "may_land_as": "Auch daran bin ich wohl selbst schuld."
+    },
+    {
+      "id": "distract",
+      "text": "Ach, vergiss es. Morgen sieht das anders aus.",
+      "quality": "partial",
+      "feedback": "Du möchtest entlasten, aber wechselst zu schnell weg von dem Erlebnis. Erst eine kurze Anerkennung kann Raum schaffen, bevor ein anderer Gedanke hilfreich wird.",
+      "intent": "Ich möchte, dass mein Kind nicht länger traurig ist.",
+      "may_land_as": "Das, was mich beschäftigt, soll schnell vorbei sein."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich will einfach nur kurz Dampf ablassen.“ Antworte, ohne einen Lösungsvorschlag zu machen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, ich höre zu."
+      },
+      {
+        "style": "direkt",
+        "text": "Verstanden. Erzähl ruhig, wenn du magst."
+      },
+      {
+        "style": "empathisch",
+        "text": "Dann brauchen wir gerade keine Lösung. Ich bin da."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Respektiert den Wunsch nach Zuhören.",
+        "levels": {
+          "0": "Drängt eine Strategie oder Aufgabe auf.",
+          "1": "Hört zu, fügt jedoch ungefragt Rat hinzu.",
+          "2": "Bleibt beim Zuhören und fragt nur bei Bedarf nach."
+        }
+      },
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Nimmt Frust ernst.",
+        "levels": {
+          "0": "Macht Frust klein oder gibt dem Kind Schuld.",
+          "1": "Reagiert freundlich, ohne auf das Erlebnis einzugehen.",
+          "2": "Erkennt das Erlebnis an, ohne Gefühle festzuschreiben."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind ärgert sich über einen verlorenen Spielstand und sagt, es brauche keine Tipps.",
+    "prompt": "Wie zeigst du Interesse ohne technischen Rat?",
+    "model_answer": "Oh nein, das ist nervig. Wenn du dich darüber auslassen möchtest, höre ich zu."
+  },
+  "mission": {
+    "text": "Warte bei einer freiwillig erzählten Schwierigkeit mit Tipps. Frage bei Bedarf, ob Zuhören oder Ideen gewünscht sind; übe sonst fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann gebe ich besonders schnell Rat? Wie kann ich erkennen, ob er gewünscht ist?"
+  },
+  "recall": [
+    {
+      "prompt": "Welche Frage hilft vor einem Ratschlag?",
+      "answer": "Möchtest du gerade erzählen oder gemeinsam nach einer Lösung suchen?"
+    },
+    {
+      "prompt": "Warum kann ein guter Tipp zum falschen Zeitpunkt stören?",
+      "answer": "Er kann vermitteln, dass das Erlebnis nicht erst einmal gehört wird."
+    },
+    {
+      "prompt": "Was sagst du, wenn ein Kind ausdrücklich keinen Rat möchte?",
+      "answer": "Okay, ich höre dir gerne zu."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}

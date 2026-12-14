@@ -1,0 +1,120 @@
+{
+  "id": 78,
+  "version": 2,
+  "world": 8,
+  "title": "Richtig entschuldigen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": true,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork",
+    "emotional_safety"
+  ],
+  "objectives": [
+    "Eigenes konkretes Fehlverhalten ohne Relativierung benennen und sich entschuldigen.",
+    "Eine realistische Verhaltensänderung anbieten, ohne Vergebung einzufordern."
+  ],
+  "scenario": {
+    "context": "Du hast gestern über die Sorge des Kindes vor einem Referat gelacht. Heute spricht es dich darauf an.",
+    "child_line": "Das fand ich gestern echt gemein."
+  },
+  "options": [
+    {
+      "id": "excuse",
+      "text": "Tut mir leid, aber ich wollte doch nur einen Witz machen.",
+      "quality": "unhelpful",
+      "feedback": "Die Entschuldigung wird durch die Rechtfertigung abgeschwächt. Die Aussage macht die eigene Absicht zum Mittelpunkt, statt das abwertende Verhalten klar anzuerkennen.",
+      "intent": "Ich möchte erklären, dass ich es nicht böse meinte.",
+      "may_land_as": "Papa findet eigentlich, dass ich überreagiere."
+    },
+    {
+      "id": "vague",
+      "text": "Sorry, kommt nicht wieder vor. Alles wieder gut?",
+      "quality": "partial",
+      "feedback": "Du entschuldigst dich und kündigst Veränderung an. Es fehlt jedoch, was genau falsch war, und die Frage kann das Kind unter Druck setzen, dich sofort zu beruhigen.",
+      "intent": "Ich möchte den Konflikt schnell beenden.",
+      "may_land_as": "Ich soll jetzt sagen, dass alles wieder okay ist."
+    },
+    {
+      "id": "repair",
+      "text": "Ich habe über deine Sorge gelacht. Das war nicht fair. Tut mir leid. Nächstes Mal höre ich dir zu, ohne darüber zu lachen.",
+      "quality": "helpful",
+      "feedback": "Du benennst dein Verhalten, übernimmst Verantwortung und nennst eine konkrete Veränderung. Das Kind muss weder sofort antworten noch die Entschuldigung annehmen.",
+      "intent": "Ich möchte meinen Fehler anerkennen und anders handeln.",
+      "may_land_as": "Papa übernimmt Verantwortung, ohne etwas von mir zu verlangen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind antwortet: „Das sagst du immer.“ Reagiere ohne Forderung nach Vertrauen oder Vergebung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du musst mir das nicht sofort glauben."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich verstehe, dass Worte allein nicht reichen. Ich muss es anders machen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Du hast recht, dass du Veränderung erst erleben musst. Ich werde auf mein Verhalten achten."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Entschuldigt sich konkret ohne Rechtfertigung und benennt realistische Änderung.",
+        "levels": {
+          "0": "Relativiert, beschuldigt oder fordert Vergebung.",
+          "1": "Entschuldigt sich allgemein, ohne Verhalten oder Änderung zu benennen.",
+          "2": "Benennt Verhalten und Verantwortung, drückt Bedauern aus und bietet konkrete Änderung an."
+        }
+      },
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Lässt dem Kind Zeit und Wahlfreiheit.",
+        "levels": {
+          "0": "Drängt auf Versöhnung oder emotionalen Trost durch das Kind.",
+          "1": "Entschuldigt sich, fragt aber nach sofortiger Bestätigung.",
+          "2": "Akzeptiert, dass das Kind nicht sofort reagieren oder vergeben muss."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du hast eine Schulnote kritisiert, bevor du nach dem Lernaufwand gefragt hast.",
+    "prompt": "Formuliere eine Entschuldigung ohne Aber und ohne Vergebungsfrage.",
+    "model_answer": "Ich habe dir sofort vorgeworfen, zu wenig gelernt zu haben. Das war unfair, weil ich es nicht wusste. Tut mir leid. Nächstes Mal frage ich zuerst nach."
+  },
+  "mission": {
+    "text": "Wenn du einen konkreten eigenen Fehler erkennst, entschuldige dich ohne Gegenforderung. Ohne Anlass: übe die vier Bausteine fiktiv; kein neues Gespräch erforderlich.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welches Verhalten fällt mir schwer einzugestehen? Welche Änderung kann ich wirklich einhalten?"
+  },
+  "recall": [
+    {
+      "prompt": "Welche vier Bausteine kann eine Entschuldigung enthalten?",
+      "answer": "Konkretes Verhalten, Verantwortung, Bedauern und eine realistische Änderung."
+    },
+    {
+      "prompt": "Warum ist „Tut mir leid, aber du…“ ungünstig?",
+      "answer": "Es verschiebt Verantwortung auf das Kind und relativiert das eigene Bedauern."
+    },
+    {
+      "prompt": "Was tust du, wenn eine Entschuldigung nicht angenommen wird?",
+      "answer": "Respektiere das, fordere keine Vergebung und zeige Veränderung durch dein Verhalten."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}

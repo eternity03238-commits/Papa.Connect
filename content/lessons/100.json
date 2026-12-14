@@ -1,0 +1,130 @@
+{
+  "id": 100,
+  "version": 2,
+  "world": 10,
+  "title": "Masterclass – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "listening",
+    "emotional_safety",
+    "contact"
+  ],
+  "objectives": [
+    "In einer kombinierten Gesprächssituation zuhören, Belastung anerkennen und Kontaktgrenzen respektieren.",
+    "Eigenen Fehler korrigieren und einen passenden nächsten Schritt ohne Druck anbieten."
+  ],
+  "scenario": {
+    "context": "Das Kind ruft kurz vor dem Abendessen an. Du hast nebenbei gearbeitet und eine erzählte Schulnote falsch verstanden. Das Kind klingt müde.",
+    "child_line": "Nein, ich hab eine Drei gesagt, nicht zwei. War echt blöd heute. Ich will gleich wieder auflegen."
+  },
+  "options": [
+    {
+      "id": "skip",
+      "text": "Okay, Drei, alles klar. Dann bis morgen.",
+      "quality": "partial",
+      "feedback": "Du nimmst die Korrektur auf und respektierst das Ende. Die Belastung bleibt unangesprochen; ein kurzer Satz dazu könnte zeigen, dass du auch das Erlebnis gehört hast.",
+      "intent": "Ich möchte dich nicht länger aufhalten.",
+      "may_land_as": "Papa hat die Zahl verstanden, aber nicht, wie der Tag war."
+    },
+    {
+      "id": "combine",
+      "text": "Ah, Drei. Das hatte ich falsch verstanden. Klingt nach einem anstrengenden Tag. Wir müssen jetzt nicht darüber reden. Schön, dich kurz gehört zu haben.",
+      "quality": "helpful",
+      "feedback": "Du korrigierst deinen Irrtum, greifst die berichtete Belastung auf und akzeptierst das Ende. Ein späteres freiwilliges Gespräch bleibt möglich, ohne dass das Kind jetzt eine Zusage machen muss.",
+      "intent": "Ich möchte zuhören, Verantwortung übernehmen und keinen Druck machen.",
+      "may_land_as": "Ich darf müde sein und muss Papa nichts beweisen."
+    },
+    {
+      "id": "pressure",
+      "text": "Warte, du musst mir erst erklären, warum es nur eine Drei war.",
+      "quality": "unhelpful",
+      "feedback": "Du übergehst die Korrektur, die Belastung und den Wunsch nach einem Ende. So entsteht Rechtfertigungsdruck, statt die knappe Zeit aufmerksam zu nutzen.",
+      "intent": "Ich möchte das schulische Problem sofort klären.",
+      "may_land_as": "Ich muss erst eine Erklärung liefern, bevor ich gehen darf."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt noch: „Ich hab mir echt Mühe gegeben, aber egal.“ Formuliere eine kurze Antwort, die konkrete Anerkennung, fehlende Gewissheit über die Note und den Wunsch nach Ruhe verbindet.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich höre, dass du dir Mühe gegeben hast. Danke, dass du es erzählst. Bis dann!"
+      },
+      {
+        "style": "direkt",
+        "text": "Du hast dich vorbereitet und es war trotzdem schwierig. Wenn du später Hilfe möchtest, sag Bescheid. Jetzt lass ich dich in Ruhe."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das klingt enttäuschend. Ich finde gut, dass du mir davon erzählt hast. Wir müssen es heute nicht lösen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Korrigiert falsches Erinnern und greift eine konkrete Mitteilung auf.",
+        "levels": {
+          "0": "Beharrt auf falscher Erinnerung oder ignoriert das Gesagte.",
+          "1": "Akzeptiert Korrektur, bleibt aber ohne konkreten Bezug.",
+          "2": "Gesteht Irrtum ein und greift die tatsächliche Aussage auf."
+        }
+      },
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Erkennt Belastung und Anstrengung an, ohne die Note zu bewerten.",
+        "levels": {
+          "0": "Beschämt, unterstellt oder relativiert die Belastung.",
+          "1": "Beruhigt pauschal oder lobt ohne Bezug.",
+          "2": "Würdigt konkrete Mitteilung und vermeidet Leistungsdruck."
+        }
+      },
+      {
+        "dimension": "contact",
+        "criterion": "Akzeptiert das gewünschte Ende ohne neue Verpflichtung.",
+        "levels": {
+          "0": "Verlängert gegen den Wunsch oder fordert spätere Wiedergutmachung.",
+          "1": "Beendet das Gespräch kühl oder mit einer Ersatzpflicht.",
+          "2": "Verabschiedet sich freundlich ohne Verpflichtung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind erzählt von einem misslungenen Projekt, korrigiert dein Verständnis und möchte zu einem Freund gehen.",
+    "prompt": "Wie kombinierst du Korrektur, Anerkennung und einen freundlichen Abschluss?",
+    "model_answer": "Ah, dann hatte ich das falsch verstanden. Du hast einiges ausprobiert, auch wenn es noch nicht geklappt hat. Viel Spaß bei deinem Freund; wir können später darüber reden, wenn du möchtest."
+  },
+  "mission": {
+    "text": "Wähle eine eigene Gewohnheit aus den letzten 14 Lektionen und übe sie freiwillig im Alltag oder in einem fiktiven Gespräch. Reflektiere nur dein Verhalten, nicht die Reaktion des Kindes.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche meiner Reaktionen hat sich im Training verändert? Welche Fähigkeit möchte ich weiter üben?"
+  },
+  "recall": [
+    {
+      "prompt": "Welche Reihenfolge hilft bei einer enttäuschenden Nachricht und wenig Gesprächszeit?",
+      "answer": "Aufmerksam aufnehmen, die Sicht oder Belastung anerkennen, die Kontaktgrenze respektieren."
+    },
+    {
+      "prompt": "Was zeigt ein Lernabschluss nicht?",
+      "answer": "Er beweist weder eine veränderte reale Beziehung noch eine bestimmte Reaktion des Kindes."
+    },
+    {
+      "prompt": "Wie gehst du mit einem Rückfall in alte Gesprächsgewohnheiten um?",
+      "answer": "Bemerke ihn, übernimm gegebenenfalls Verantwortung und übe eine konkrete alternative Reaktion."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}

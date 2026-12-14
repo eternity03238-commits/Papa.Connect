@@ -1,0 +1,120 @@
+{
+  "id": 44,
+  "version": 2,
+  "world": 5,
+  "title": "Wenn Papa lacht",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": true,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Angst und Scham ohne Spott oder Bagatellisierung ernst nehmen.",
+    "Eine abwertende Reaktion erkennen und bei Bedarf wiedergutmachen."
+  ],
+  "scenario": {
+    "context": "Das Kind muss vor der Klasse ein Referat halten und klingt angespannt.",
+    "child_line": "Ich hab Schiss, dass mich alle auslachen."
+  },
+  "options": [
+    {
+      "id": "respect",
+      "text": "Vor der Klasse zu stehen kann echt unangenehm sein. Was macht dir am meisten Sorgen?",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Situation ernst, ohne zu behaupten, genau zu wissen, wie es dem Kind geht. Du lädst es ein, die Sorge zu beschreiben, und kannst anschließend fragen, ob Hilfe gewünscht ist.",
+      "intent": "Ich möchte verstehen, was daran schwierig ist.",
+      "may_land_as": "Ich darf unsicher sein und werde ernst genommen."
+    },
+    {
+      "id": "mock",
+      "text": "Haha, deswegen? Du bist doch kein Baby mehr.",
+      "quality": "unhelpful",
+      "feedback": "Du machst die Unsicherheit lächerlich und verknüpfst sie mit Unreife. Das ist abwertend; selbst wenn du Mut machen wolltest, braucht das Kind eine ernsthafte Reaktion.",
+      "intent": "Ich möchte die Angst mit Humor kleiner machen.",
+      "may_land_as": "Meine Angst ist peinlich und ich sollte sie lieber verbergen."
+    },
+    {
+      "id": "reassure",
+      "text": "Ach, das klappt bestimmt. Mach dir keinen Kopf.",
+      "quality": "partial",
+      "feedback": "Du möchtest beruhigen und verspotten nicht. Die Zusicherung überspringt aber die konkrete Sorge und kann das Gefühl unbeabsichtigt kleinmachen.",
+      "intent": "Ich möchte Zuversicht vermitteln.",
+      "may_land_as": "Papa merkt vielleicht nicht, wie unangenehm mir das ist."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind ergänzt: „Letztes Mal hat einer gelacht, als ich mich versprochen habe.“ Reagiere ohne Garantien, Spott oder ungefragten Trainingsplan.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Das war bestimmt unangenehm. Danke, dass du es erzählst."
+      },
+      {
+        "style": "direkt",
+        "text": "Jetzt verstehe ich besser, warum du dir Sorgen machst. Möchtest du erzählen, wie das war?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Das kann einen echt verunsichern. Wollen wir darüber sprechen oder soll ich einfach zuhören?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Erkennt Scham oder Angst respektvoll an.",
+        "levels": {
+          "0": "Lacht über die Sorge, beschämt oder wertet ab.",
+          "1": "Beruhigt pauschal, ohne die konkrete Erfahrung aufzugreifen.",
+          "2": "Erkennt die konkrete Erfahrung an und lässt dem Kind Raum."
+        }
+      },
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Vermeidet Rechtfertigung und kann eigenen Spott korrigieren.",
+        "levels": {
+          "0": "Verteidigt Spott oder gibt dem Kind die Schuld.",
+          "1": "Hört mit dem Spott auf, benennt den Fehler aber nicht, wenn er bereits passiert ist.",
+          "2": "Reagiert respektvoll; bei vorherigem Spott übernimmt Verantwortung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind hat Angst, beim Schwimmen vor anderen schlecht auszusehen.",
+    "prompt": "Formuliere einen ersten Satz, der die Sorge ernst nimmt, ohne sie zu verstärken.",
+    "model_answer": "Ich verstehe, dass dir das unangenehm sein kann. Magst du sagen, was dir dabei Sorgen macht?"
+  },
+  "mission": {
+    "text": "Reagiere auf eine freiwillig geäußerte Unsicherheit ohne Spott und ohne sofortigen Tipp. Falls kein Anlass entsteht, übe fiktiv eine respektvolle Antwort.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Unsicherheiten neige ich kleinzureden? Wie könnte ich sie nächstes Mal ernst nehmen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was unterscheidet gemeinsames Lachen von Auslachen?",
+      "answer": "Gemeinsames Lachen verbindet; Auslachen macht eine Person oder ihre Unsicherheit zum Gegenstand des Spotts."
+    },
+    {
+      "prompt": "Wie reagierst du, wenn ein Kind sagt, ihm sei etwas peinlich?",
+      "answer": "Nimm das Gefühl ernst und lade bei Bedarf zum Erzählen ein, ohne es herunterzuspielen."
+    },
+    {
+      "prompt": "Was tust du, wenn du eine Angst bereits verspottet hast?",
+      "answer": "Benenne dein Verhalten, entschuldige dich ohne Aber und ändere es beim nächsten Mal."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}
