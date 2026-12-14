@@ -1,0 +1,120 @@
+{
+  "id": 74,
+  "version": 2,
+  "world": 8,
+  "title": "Ich kann mich geirrt haben",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Bei einer Erinnerungskorrektur die eigene Unsicherheit eingestehen.",
+    "Das Gespräch ohne unnötigen Beweisstreit fortsetzen."
+  ],
+  "scenario": {
+    "context": "Du erinnerst dich, dass das Kind am Donnerstag eine Arbeit schreibt. Es korrigiert dich.",
+    "child_line": "Nein, Papa, ich hab Freitag gesagt."
+  },
+  "options": [
+    {
+      "id": "correct",
+      "text": "Ach, Freitag! Dann hab ich mir das wohl falsch gemerkt. Danke fürs Korrigieren.",
+      "quality": "helpful",
+      "feedback": "Du übernimmst Verantwortung für deine unsichere Erinnerung und akzeptierst die Korrektur. Das Gespräch kann beim eigentlichen Thema bleiben; wichtige Termine lassen sich bei Bedarf gemeinsam nachsehen.",
+      "intent": "Ich möchte den richtigen Termin wissen, nicht recht behalten.",
+      "may_land_as": "Ich darf Papa korrigieren, ohne diskutieren zu müssen."
+    },
+    {
+      "id": "insist",
+      "text": "Nein, du hast ganz sicher Donnerstag gesagt.",
+      "quality": "unhelpful",
+      "feedback": "Du behandelst deine Erinnerung als sicheren Beweis und stellst die Aussage des Kindes infrage. Der Streit über ein Detail verdrängt das eigentliche Thema.",
+      "intent": "Ich möchte zeigen, dass ich aufmerksam war.",
+      "may_land_as": "Ich muss beweisen, was ich gesagt habe."
+    },
+    {
+      "id": "dismiss",
+      "text": "Na ja, ist doch egal, wann die ist.",
+      "quality": "partial",
+      "feedback": "Du beendest den Streit, lässt aber das korrigierte Detail und deinen Irrtum unberücksichtigt. Gerade wenn der Termin dem Kind wichtig ist, kann das desinteressiert wirken.",
+      "intent": "Ich möchte keinen Streit über einen Tag.",
+      "may_land_as": "Papa nimmt den Termin nicht wirklich ernst."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Das passiert dir ständig.“ Formuliere eine Antwort, die seinen Eindruck nicht wegdiskutiert.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Stimmt, da muss ich genauer zuhören."
+      },
+      {
+        "style": "direkt",
+        "text": "Das kann nerven, wenn ich Dinge verwechsle. Ich frage künftig lieber nach."
+      },
+      {
+        "style": "empathisch",
+        "text": "Danke, dass du es sagst. Wenn ich unsicher bin, werde ich nicht mehr so tun, als wüsste ich es sicher."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Akzeptiert Korrektur oder kennzeichnet Unsicherheit.",
+        "levels": {
+          "0": "Besteht unbelegt auf der eigenen Erinnerung.",
+          "1": "Wechselt das Thema, ohne die Korrektur aufzunehmen.",
+          "2": "Übernimmt die korrigierte Information und markiert eigene Unsicherheit."
+        }
+      },
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Vermeidet einen Recht-haben-Konflikt.",
+        "levels": {
+          "0": "Diskutiert die Glaubwürdigkeit des Kindes anstelle des Details.",
+          "1": "Beendet den Streit abweisend.",
+          "2": "Bleibt respektvoll und führt zum eigentlichen Thema zurück."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du verwechselst den Namen eines Freundes und wirst korrigiert.",
+    "prompt": "Wie reagierst du, ohne den Fehler dem Kind zuzuschreiben?",
+    "model_answer": "Ah, Jonas, nicht Ben. Danke, das hatte ich verwechselt."
+  },
+  "mission": {
+    "text": "Markiere bei einer natürlichen Erinnerungslücke deine Unsicherheit statt zu raten. Ohne Anlass: übe eine fiktive Korrektur.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann fällt es mir schwer, einen Irrtum zuzugeben? Was gewinne ich durch ein kurzes Eingeständnis?"
+  },
+  "recall": [
+    {
+      "prompt": "Wie leitest du eine unsichere Erinnerung ein?",
+      "answer": "Ich glaube, es war Freitag – stimmt das, oder verwechsle ich etwas?"
+    },
+    {
+      "prompt": "Warum lohnt sich ein Streit über ein unwichtiges Erinnerungsdetail selten?",
+      "answer": "Er kann das eigentliche Gespräch verdrängen und das Kind in eine Beweisrolle bringen."
+    },
+    {
+      "prompt": "Wie reagierst du auf eine berechtigte Korrektur?",
+      "answer": "Danke fürs Korrigieren, das hatte ich falsch im Kopf."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}
