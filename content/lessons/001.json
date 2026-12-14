@@ -1,0 +1,120 @@
+{
+  "id": 1,
+  "version": 2,
+  "world": 1,
+  "title": "Kein kleines Kind mehr",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "development_autonomy",
+    "conversation"
+  ],
+  "objectives": [
+    "Eigenständigkeit anerkennen und Hilfe anbieten, ohne zu übernehmen.",
+    "In einem normalen, altersgerechten Ton sprechen."
+  ],
+  "scenario": {
+    "context": "Das Kind packt für einen Ausflug und möchte selbst entscheiden, was mitkommt.",
+    "child_line": "Ich kann das alleine packen."
+  },
+  "options": [
+    {
+      "id": "conditional",
+      "text": "Okay, aber zeig mir danach alles, damit ich kontrollieren kann.",
+      "quality": "partial",
+      "feedback": "Du lässt das Kind zunächst handeln. Die angekündigte Kontrolle kann jedoch vermitteln, dass seine Entscheidung erst durch dich gültig wird; vereinbare eine Überprüfung nur bei tatsächlichem Bedarf.",
+      "intent": "Ich möchte sicherstellen, dass alles dabei ist.",
+      "may_land_as": "Am Ende entscheidet Papa doch."
+    },
+    {
+      "id": "trust",
+      "text": "Klar, mach du. Wenn du Hilfe brauchst, sag Bescheid.",
+      "quality": "helpful",
+      "feedback": "Du respektierst seinen Wunsch und bleibst verfügbar. Bei einer echten Sicherheitsanforderung kannst du diese konkret und ohne Herabsetzung benennen.",
+      "intent": "Ich möchte dir etwas zutrauen und erreichbar bleiben.",
+      "may_land_as": "Ich darf es selbst versuchen."
+    },
+    {
+      "id": "takeover",
+      "text": "Lass mal, mein Kleiner, Papa macht das schnell.",
+      "quality": "unhelpful",
+      "feedback": "Die Verniedlichung und das Übernehmen nehmen dem Kind eine Gelegenheit, selbstständig zu handeln. Wenn keine konkrete Gefahr besteht, lass es zunächst selbst versuchen.",
+      "intent": "Ich möchte, dass nichts vergessen wird.",
+      "may_land_as": "Papa traut mir das noch nicht zu."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich weiß schon, was ich brauche.“ Antworte auf Augenhöhe und benenne nur eine tatsächlich notwendige Grenze, falls es eine gibt.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Alles klar, viel Spaß beim Packen."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich lasse dich machen. Die Trinkflasche brauchen wir auf jeden Fall."
+      },
+      {
+        "style": "empathisch",
+        "text": "Du hast einen Plan. Ich bin da, falls du mich brauchst."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Lässt eine altersangemessene Entscheidung beim Kind.",
+        "levels": {
+          "0": "Übernimmt oder verniedlicht.",
+          "1": "Lässt handeln, kündigt aber unnötige Kontrolle an.",
+          "2": "Respektiert die Entscheidung und bietet bei Bedarf Hilfe an."
+        }
+      },
+      {
+        "dimension": "conversation",
+        "criterion": "Spricht auf Augenhöhe.",
+        "levels": {
+          "0": "Nutzt einen herablassenden oder verniedlichenden Ton.",
+          "1": "Spricht neutral, aber wenig zugewandt.",
+          "2": "Spricht klar, natürlich und respektvoll."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind will ein Geburtstagsgeschenk selbst aussuchen.",
+    "prompt": "Wie kannst du einen Budgetrahmen nennen, ohne die Wahl abzunehmen?",
+    "model_answer": "Bis zehn Euro kannst du selbst entscheiden. Wenn du Ideen brauchst, helfe ich gerne."
+  },
+  "mission": {
+    "text": "Lass eine ungefährliche Alltagsentscheidung bewusst beim Kind. Ohne Gelegenheit: formuliere eine fiktive Antwort.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wo neige ich dazu, aus Zeitdruck zu übernehmen? Was kann ich stattdessen zutrauen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was unterscheidet Hilfe von Übernahme?",
+      "answer": "Hilfe lässt dem Kind die eigene Handlung; Übernahme erledigt sie ohne Bedarf für das Kind."
+    },
+    {
+      "prompt": "Wie setzt du eine notwendige Grenze altersgerecht?",
+      "answer": "Nenne den konkreten Grund und lasse innerhalb des sicheren Rahmens Wahlmöglichkeiten."
+    },
+    {
+      "prompt": "Welche Alternative zu „mein Kleiner, ich mache das“ passt bei einem selbstständigen Kind?",
+      "answer": "Mach du; falls du Hilfe brauchst, bin ich da."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}
