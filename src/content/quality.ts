@@ -111,6 +111,24 @@ export function auditContent(lessons: Lesson[]): Finding[] {
     }
   }
 
+  // Length cue: if the helpful option is usually the longest, it can be guessed without reading.
+  const v2 = lessons.filter((l) => l.sourceFormat === 2);
+  const longestHelpful = v2.filter((l) => {
+    const sorted = [...l.options].sort((a, b) => b.text.length - a.text.length);
+    return (
+      sorted[0]?.quality === "helpful" &&
+      sorted[0].text.length >= 1.4 * (sorted[1]?.text.length ?? 0)
+    );
+  });
+  if (v2.length >= 5 && longestHelpful.length / v2.length > 0.25) {
+    findings.push({
+      code: "helpful-length-cue",
+      severity: "warning",
+      lessonIds: longestHelpful.map((l) => l.id),
+      message: `Hilfreiche Option ist deutlich die längste (≥ 1,4×) in ${longestHelpful.length} von ${v2.length} v2-Lektionen`,
+    });
+  }
+
   // Correct-answer position should vary (QA / Definition of Done).
   const positions = [0, 1, 2].map(
     (p) => lessons.filter((l) => l.options[p]?.quality === "helpful").length,
