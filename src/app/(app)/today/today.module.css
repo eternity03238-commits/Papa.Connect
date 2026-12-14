@@ -167,3 +167,16 @@
     padding: var(--s-32) var(--s-48) var(--s-32) var(--s-32);
   }
 }
+.onboard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-12) var(--s-16);
+  padding: var(--s-16) var(--s-24);
+  border-radius: var(--r-20);
+  border: 1.5px dashed var(--border);
+}
+.onboardTitle {
+  font-size: var(--fs-16);
+}
