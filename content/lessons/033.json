@@ -1,0 +1,120 @@
+{
+  "id": 33,
+  "version": 2,
+  "world": 4,
+  "title": "Fünf gute Minuten",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact",
+    "conversation"
+  ],
+  "objectives": [
+    "Kontaktqualität nicht an Gesprächsdauer messen.",
+    "Ein Gespräch freundlich beenden, wenn das Kind fertig ist."
+  ],
+  "scenario": {
+    "context": "Ihr habt ein paar Minuten über ein Spiel gesprochen. Das Kind hat erzählt, was es wollte.",
+    "child_line": "Okay, ich geh jetzt wieder spielen."
+  },
+  "options": [
+    {
+      "id": "extend",
+      "text": "Warte, wir haben erst fünf Minuten geredet. Was war denn noch in der Schule?",
+      "quality": "unhelpful",
+      "feedback": "Du machst die Dauer zum Maßstab und startest gegen den geäußerten Wunsch ein neues Thema. Ein kurzer guter Kontakt braucht keine Verlängerung, um wertvoll zu sein.",
+      "intent": "Ich möchte die seltene Gesprächszeit nutzen.",
+      "may_land_as": "Ich komme erst weg, wenn Papa genug gefragt hat."
+    },
+    {
+      "id": "bargain",
+      "text": "Okay, aber morgen reden wir dafür länger.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst das Ende zunächst, knüpfst es aber an eine spätere Verpflichtung. Das kann aus dem heutigen kurzen Kontakt eine Schuld entstehen lassen.",
+      "intent": "Ich möchte morgen mehr Zeit haben.",
+      "may_land_as": "Für heute muss ich morgen etwas nachholen."
+    },
+    {
+      "id": "close",
+      "text": "Klar. War schön, kurz von dir zu hören. Viel Spaß!",
+      "quality": "helpful",
+      "feedback": "Du würdigst die gemeinsame Zeit, ohne ihre Dauer zu bewerten. Der freundliche Abschluss respektiert den Wunsch des Kindes und lässt weiteren Kontakt offen.",
+      "intent": "Ich möchte, dass unser kurzer Moment zählt.",
+      "may_land_as": "Auch ein kurzes Gespräch ist für Papa okay."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt beim Auflegen: „Tschüss!“ Formuliere einen kurzen Abschluss, der weder eine Frage noch eine neue Verpflichtung enthält.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Tschüss, viel Spaß!"
+      },
+      {
+        "style": "direkt",
+        "text": "War schön, dich zu hören. Bis dann!"
+      },
+      {
+        "style": "empathisch",
+        "text": "Hab noch einen schönen Abend. Ich freue mich aufs nächste Mal."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Respektiert das Gesprächsende.",
+        "levels": {
+          "0": "Verlängert, verhandelt oder verlangt einen Ersatz.",
+          "1": "Beendet das Gespräch mit einem Vorwurf oder einer Pflicht.",
+          "2": "Beendet es freundlich ohne zusätzliche Erwartung."
+        }
+      },
+      {
+        "dimension": "conversation",
+        "criterion": "Würdigt den Kontakt ohne Bewertung seiner Länge.",
+        "levels": {
+          "0": "Bewertet die Dauer als zu kurz oder ungenügend.",
+          "1": "Verabschiedet sich neutral.",
+          "2": "Drückt kurz echte Freude oder Wertschätzung aus."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Videoanruf endet nach zwei Minuten, weil Freunde vor der Tür stehen.",
+    "prompt": "Wie schließt du ihn ohne enttäuschte Bemerkung ab?",
+    "model_answer": "Alles klar, dann geh zu deinen Freunden. Schön, dass wir uns kurz gesehen haben."
+  },
+  "mission": {
+    "text": "Wenn ein Gespräch ohnehin stattfindet, beende es beim Signal des Kindes freundlich. Alternativ: übe drei kurze Abschiedssätze.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Woran mache ich bisher einen gelungenen Anruf fest? Welche andere Messlatte wäre hilfreicher?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist wichtiger als die Länge eines freiwilligen Gesprächs?",
+      "answer": "Aufmerksamkeit, gegenseitiger Respekt und ein Kontakt ohne Druck."
+    },
+    {
+      "prompt": "Wie verabschiedest du dich ohne neue Verpflichtung?",
+      "answer": "War schön, dich zu hören. Viel Spaß noch!"
+    },
+    {
+      "prompt": "Was bedeutet ein kurzes Telefonat nicht automatisch?",
+      "answer": "Es bedeutet weder Ablehnung noch eine schlechte Beziehung."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}
