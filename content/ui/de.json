@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "locale": "de",
+  "review_status": "needs_editorial_review",
+  "onboarding": {
+    "title": "Dein nächster Schritt",
+    "intro": "Du entscheidest, woran du arbeiten möchtest. Die Angaben dienen nur dazu, dir passende Übungen vorzuschlagen. Du kannst alles überspringen oder später ändern.",
+    "goals": {
+      "label": "Was möchtest du häufiger erleben oder besser können?",
+      "multiple": true,
+      "options": [
+        [
+          "listening",
+          "Aufmerksam zuhören"
+        ],
+        [
+          "conversation",
+          "Leichtere Gespräche führen"
+        ],
+        [
+          "contact",
+          "Kontakt ohne Druck gestalten"
+        ],
+        [
+          "emotional_safety",
+          "Gefühle ernst nehmen"
+        ],
+        [
+          "strengths",
+          "Stärken konkret würdigen"
+        ],
+        [
+          "learning_support",
+          "Schule gelassener begleiten"
+        ],
+        [
+          "development_autonomy",
+          "Selbstständigkeit respektieren"
+        ],
+        [
+          "conflict_patchwork",
+          "Konflikte fair lösen"
+        ]
+      ]
+    },
+    "learning_time": {
+      "label": "Wie viel Zeit passt zu deinem Alltag?",
+      "options": [
+        [
+          "3",
+          "3 Minuten"
+        ],
+        [
+          "5",
+          "5 Minuten"
+        ],
+        [
+          "10",
+          "10 Minuten"
+        ],
+        [
+          "flex",
+          "Flexibel"
+        ]
+      ]
+    },
+    "contact_form": {
+      "label": "Welche Kontaktformen passen zu eurem Alltag?",
+      "multiple": true,
+      "options": [
+        [
+          "in_person",
+          "Persönlich"
+        ],
+        [
+          "phone",
+          "Telefon"
+        ],
+        [
+          "video",
+          "Video"
+        ],
+        [
+          "messages",
+          "Nachrichten"
+        ],
+        [
+          "shared_activity",
+          "Gemeinsame Aktivität"
+        ],
+        [
+          "other",
+          "Unterschiedlich"
+        ]
+      ]
+    },
+    "assessment": {
+      "title": "Wie würdest du reagieren?",
+      "intro": "Acht kurze Situationen helfen uns, Übungen vorzuschlagen. Das ist kein Test deiner Erziehungsfähigkeit. Jede Frage darfst du überspringen.",
+      "questions": [
+        {
+          "id": "autonomy",
+          "dimension": "development_autonomy",
+          "scenario": "Das Kind möchte seine Tasche selbst packen.",
+          "options": [
+            {
+              "text": "Ich packe sicherheitshalber alles selbst.",
+              "score": 0
+            },
+            {
+              "text": "Ich lasse es packen, prüfe aber anschließend alles.",
+              "score": 1
+            },
+            {
+              "text": "Ich lasse es packen und biete Hilfe an.",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "dimension": "listening",
+          "scenario": "Während du arbeitest, beginnt das Kind begeistert zu erzählen.",
+          "options": [
+            {
+              "text": "Ich sage, es soll kurz warten, ohne einen Zeitpunkt zu nennen.",
+              "score": 1
+            },
+            {
+              "text": "Ich unterbreche meine Arbeit oder vereinbare eine passende Zeit.",
+              "score": 2
+            },
+            {
+              "text": "Ich höre nebenbei zu.",
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "conversation",
+          "dimension": "conversation",
+          "scenario": "Auf deine Frage nach dem Tag antwortet das Kind nur „Gut“.",
+          "options": [
+            {
+              "text": "Ich akzeptiere die Antwort und biete einen konkreten anderen Gesprächsimpuls an.",
+              "score": 2
+            },
+            {
+              "text": "Ich stelle mehrere Fragen zu Schule und Aufgaben.",
+              "score": 0
+            },
+            {
+              "text": "Ich frage noch einmal, ob wirklich alles gut war.",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "id": "contact",
+          "dimension": "contact",
+          "scenario": "Das Kind möchte heute nicht telefonieren.",
+          "options": [
+            {
+              "text": "Ich bestehe auf fünf Minuten.",
+              "score": 0
+            },
+            {
+              "text": "Ich beende den Anruf, verlange aber morgen mehr Zeit.",
+              "score": 1
+            },
+            {
+              "text": "Ich akzeptiere das Nein und verabschiede mich freundlich.",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "id": "emotion",
+          "dimension": "emotional_safety",
+          "scenario": "Das Kind hat Angst, vor der Klasse zu sprechen.",
+          "options": [
+            {
+              "text": "Ich sage, dass es sich keine Sorgen machen soll.",
+              "score": 1
+            },
+            {
+              "text": "Ich nehme die Sorge ernst und frage, was daran schwierig ist.",
+              "score": 2
+            },
+            {
+              "text": "Ich mache einen Witz über die Angst.",
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "strengths",
+          "dimension": "strengths",
+          "scenario": "Nach mehreren Versuchen hat das Kind ein Modell fertig gebaut.",
+          "options": [
+            {
+              "text": "Ich würdige konkret, wie es unterschiedliche Lösungen ausprobiert hat.",
+              "score": 2
+            },
+            {
+              "text": "Ich weise darauf hin, dass es zu lange gedauert hat.",
+              "score": 0
+            },
+            {
+              "text": "Ich sage: Super, du bist ein Genie.",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "id": "school",
+          "dimension": "learning_support",
+          "scenario": "Das Kind berichtet von einer unerwarteten Drei.",
+          "options": [
+            {
+              "text": "Ich frage, warum es nicht mehr gelernt hat.",
+              "score": 0
+            },
+            {
+              "text": "Ich sage, dass eine Drei nicht schlimm ist.",
+              "score": 1
+            },
+            {
+              "text": "Ich frage, wie zufrieden es selbst damit ist.",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "id": "conflict",
+          "dimension": "conflict_patchwork",
+          "scenario": "Das Kind sagt, du hättest einen Termin falsch erinnert.",
+          "options": [
+            {
+              "text": "Ich beende die Diskussion mit: Ist doch egal.",
+              "score": 1
+            },
+            {
+              "text": "Ich räume ein, dass ich mich geirrt haben könnte, und nehme die Korrektur auf.",
+              "score": 2
+            },
+            {
+              "text": "Ich bestehe darauf, dass meine Erinnerung stimmt.",
+              "score": 0
+            }
+          ]
+        }
+      ],
+      "result": "Das sind Vorschläge für deinen Einstieg, keine Bewertung deiner Person oder Beziehung."
+    }
+  },
+  "empty": {
+    "today_done": {
+      "title": "Für heute geübt",
+      "body": "Du kannst hier aufhören oder freiwillig weiterlernen. Auch eine Pause gehört dazu.",
+      "action": "Lernwelten entdecken"
+    },
+    "review_empty": {
+      "title": "Heute ist keine Wiederholung fällig",
+      "body": "Deine nächste Wiederholung erscheint automatisch. Wenn du möchtest, kannst du etwas anderes üben.",
+      "action": "Zum Lernpfad"
+    },
+    "journal_empty": {
+      "title": "Platz für deine Reflexion",
+      "body": "Du musst hier nichts festhalten. Verwende keine persönlichen Angaben über dein Kind.",
+      "action": "Zurück"
+    },
+    "no_progress": {
+      "title": "Deine Reise beginnt hier",
+      "body": "Wähle eine Lektion, die gerade zu deinem Alltag passt.",
+      "action": "Erste Lektion wählen"
+    }
+  },
+  "errors": {
+    "401": {
+      "title": "Bitte melde dich erneut an",
+      "body": "Deine Sitzung ist abgelaufen. Melde dich an, um dein Konto wieder zu öffnen.",
+      "action": "Anmelden"
+    },
+    "403": {
+      "title": "Kein Zugriff",
+      "body": "Diese Aktion ist für dein Konto nicht verfügbar. Prüfe, ob du im richtigen Konto angemeldet bist.",
+      "action": "Zurück"
+    },
+    "409": {
+      "title": "Der Lernstand hat sich geändert",
+      "body": "Lade den aktuellen Stand. Nicht bestätigte Lernereignisse bleiben bis zum erfolgreichen Abgleich vorgemerkt.",
+      "action": "Erneut abgleichen"
+    },
+    "422": {
+      "title": "Das hat noch nicht geklappt",
+      "body": "Prüfe deine Eingaben und versuche es erneut. Lass private Angaben über dein Kind weg.",
+      "action": "Eingaben prüfen"
+    },
+    "429": {
+      "title": "Zu viele Anfragen",
+      "body": "Versuche es später erneut. Du kannst mit verfügbaren Lerninhalten weiterüben.",
+      "action": "Weiterüben"
+    },
+    "503": {
+      "title": "Der Dienst ist gerade nicht erreichbar",
+      "body": "Versuche es später erneut. Bereits lokal gespeicherte Lernereignisse bleiben auf diesem Gerät vorgemerkt.",
+      "action": "Erneut versuchen"
+    }
+  },
+  "offline": {
+    "title": "Du bist offline",
+    "body": "Du kannst mit bereits verfügbaren Inhalten üben. Nicht bestätigte Lernereignisse werden beim nächsten erfolgreichen Abgleich übertragen. Melde dich auf gemeinsam genutzten Geräten ab, wenn du fertig bist.",
+    "pending": "Noch nicht mit deinem Konto abgeglichen",
+    "synced": "Mit deinem Konto abgeglichen",
+    "retry": "Jetzt abgleichen",
+    "local_only": "Dein Lernstand bleibt nur in diesem Browser.",
+    "logout_warning": "Noch nicht abgeglichener Fortschritt kann beim Abmelden verloren gehen."
+  }
+}
