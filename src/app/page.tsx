@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { LightPath, LogoMark } from "@/components/ui/LightPath";
+import { LightPath } from "@/components/ui/LightPath";
+import { BrandLogo } from "@/components/brand/Brand";
 import { getSummaries } from "@/content/summaries";
 import { START_PATH } from "@/content/normalize";
 import s from "./landing.module.css";
@@ -13,8 +14,7 @@ export default function Landing() {
     <div className={s.page}>
       <section className={s.hero}>
         <header className={s.brand}>
-          <LogoMark size={30} />
-          <span>Papa Connect</span>
+          <BrandLogo width={168} />
         </header>
         <div className={s.heroBody}>
           <h1 className={s.claim}>Verbindung statt Kontrolle.</h1>

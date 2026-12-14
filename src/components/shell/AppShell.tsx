@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, type ReactNode } from "react";
-import { LogoMark } from "@/components/ui/LightPath";
+import { BrandLogo } from "@/components/brand/Brand";
+import { ImportDialog } from "./ImportDialog";
 import { useToast } from "@/components/ui";
 import { useLearning } from "@/lib/progress/LearningProvider";
 import s from "./shell.module.css";
@@ -95,10 +96,10 @@ export function AppShell({ children }: { children: ReactNode }) {
         Zum Inhalt springen
       </a>
       <RouteFocus />
+      <ImportDialog />
       <header className={s.header}>
         <Link href="/today" className={s.brand} aria-label="Papa Connect, zur Startseite Heute">
-          <LogoMark />
-          <span>Papa Connect</span>
+          <BrandLogo width={136} title="Papa Connect" />
         </Link>
         <span className={s.xp} aria-live="off">
           <span className="visually-hidden">Erfahrungspunkte:</span>

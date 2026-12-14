@@ -244,6 +244,7 @@ export function Dialog({
   actions: ReactNode;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const titleId = useId();
   const returnTo = useRef<HTMLElement | null>(null);
   useEffect(() => {
     const d = ref.current;
@@ -260,12 +261,12 @@ export function Dialog({
     <dialog
       ref={ref}
       className={s.dialog}
-      aria-labelledby="dialog-title"
+      aria-labelledby={titleId}
       onClose={onClose}
       onCancel={onClose}
     >
       <div className={s.dialogBody}>
-        <h2 id="dialog-title">{title}</h2>
+        <h2 id={titleId}>{title}</h2>
         {children}
         <div className={s.dialogActions}>{actions}</div>
       </div>

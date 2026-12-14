@@ -8,6 +8,7 @@ import { MAX_REVIEWS_PER_SESSION } from "@/lib/engine/planner";
 import { progressFor } from "@/lib/engine/progress";
 import { XP } from "@/lib/engine/xp";
 import { useLearning } from "@/lib/progress/LearningProvider";
+import { ui } from "@/content/ui";
 import s from "./review.module.css";
 
 export function ReviewSession({ lessons }: { lessons: LessonSummary[] }) {
@@ -44,16 +45,16 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
       <div className={s.page}>
         <h1>{finished ? "Wiederholung geschafft" : "Wiederholen"}</h1>
         <EmptyState
-          title={finished ? "Für heute ist alles abgerufen." : "Gerade ist nichts fällig."}
+          title={finished ? "Für heute ist alles abgerufen." : ui.empty.review_empty.title}
           action={
-            <ButtonLink href="/today" variant="secondary">
-              Zu Heute
+            <ButtonLink href={finished ? "/today" : "/learn"} variant="secondary">
+              {finished ? "Zu Heute" : ui.empty.review_empty.action}
             </ButtonLink>
           }
         >
           {finished
             ? "Die nächsten Karten kommen in größeren Abständen wieder. So bleibt das Gelernte länger verfügbar."
-            : "Abrufkarten erscheinen einen Tag nach einer Lektion und dann in wachsenden Abständen."}
+            : ui.empty.review_empty.body}
         </EmptyState>
         {practiced.length > 0 && (
           <section className={s.voluntary} aria-labelledby="voluntary">

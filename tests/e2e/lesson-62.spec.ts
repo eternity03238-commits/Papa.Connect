@@ -43,7 +43,7 @@ test.describe("Vertical slice: Lektion 62", () => {
     // Reload: review is not due again, no second +10
     await page.reload();
     await page.waitForFunction(() => document.documentElement.dataset.hydrated === "true");
-    await expect(page.getByText("Gerade ist nichts fällig.")).toBeVisible();
+    await expect(page.getByText("Heute ist keine Wiederholung fällig")).toBeVisible();
     await expect.poll(() => xpTotal(page)).toBe(45);
 
     // Reflect the mission from Today

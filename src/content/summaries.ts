@@ -12,6 +12,7 @@ export interface LessonSummary {
   challenge: boolean;
   status: Lesson["status"];
   skillTags: Lesson["skillTags"];
+  skillTagsDerived: boolean;
   recall: Lesson["recall"];
   transferScenario: string;
   /** v2 recall cards are self-contained; v1 needs the transfer scenario as context. */
@@ -30,6 +31,7 @@ export function getSummaries(): LessonSummary[] {
     challenge: l.challenge,
     status: l.status,
     skillTags: l.skillTags,
+    skillTagsDerived: l.skillTagsDerived,
     recall: l.recall,
     transferScenario: l.transfer.scenario,
     recallStandalone: l.sourceFormat === 2,

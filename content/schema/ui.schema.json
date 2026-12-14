@@ -1,0 +1,588 @@
+{
+  "title": "PAPA CONNECT UI copy",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "locale": {
+      "type": "string",
+      "const": "de"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "needs_editorial_review",
+        "needs_expert_review",
+        "approved"
+      ]
+    },
+    "onboarding": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "goals": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "multiple": {
+              "type": "boolean",
+              "const": true
+            },
+            "options": {
+              "minItems": 8,
+              "maxItems": 8,
+              "type": "array",
+              "items": {
+                "type": "array",
+                "prefixItems": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "development_autonomy",
+                      "listening",
+                      "conversation",
+                      "contact",
+                      "emotional_safety",
+                      "strengths",
+                      "learning_support",
+                      "conflict_patchwork"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ],
+                "items": false,
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          },
+          "required": [
+            "label",
+            "multiple",
+            "options"
+          ],
+          "additionalProperties": false
+        },
+        "learning_time": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "options": {
+              "minItems": 4,
+              "maxItems": 4,
+              "type": "array",
+              "items": {
+                "type": "array",
+                "prefixItems": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "3",
+                      "5",
+                      "10",
+                      "flex"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ],
+                "items": false,
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          },
+          "required": [
+            "label",
+            "options"
+          ],
+          "additionalProperties": false
+        },
+        "contact_form": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "multiple": {
+              "type": "boolean",
+              "const": true
+            },
+            "options": {
+              "minItems": 6,
+              "maxItems": 6,
+              "type": "array",
+              "items": {
+                "type": "array",
+                "prefixItems": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "in_person",
+                      "phone",
+                      "video",
+                      "messages",
+                      "shared_activity",
+                      "other"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ],
+                "items": false,
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          },
+          "required": [
+            "label",
+            "multiple",
+            "options"
+          ],
+          "additionalProperties": false
+        },
+        "assessment": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "questions": {
+              "minItems": 8,
+              "maxItems": 8,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z_]+$"
+                  },
+                  "dimension": {
+                    "type": "string",
+                    "enum": [
+                      "development_autonomy",
+                      "listening",
+                      "conversation",
+                      "contact",
+                      "emotional_safety",
+                      "strengths",
+                      "learning_support",
+                      "conflict_patchwork"
+                    ]
+                  },
+                  "scenario": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "options": {
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "score": {
+                          "anyOf": [
+                            {
+                              "type": "number",
+                              "const": 0
+                            },
+                            {
+                              "type": "number",
+                              "const": 1
+                            },
+                            {
+                              "type": "number",
+                              "const": 2
+                            }
+                          ]
+                        }
+                      },
+                      "required": [
+                        "text",
+                        "score"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "id",
+                  "dimension",
+                  "scenario",
+                  "options"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "result": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "intro",
+            "questions",
+            "result"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "title",
+        "intro",
+        "goals",
+        "learning_time",
+        "contact_form",
+        "assessment"
+      ],
+      "additionalProperties": false
+    },
+    "empty": {
+      "type": "object",
+      "properties": {
+        "today_done": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "review_empty": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "journal_empty": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "no_progress": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "today_done",
+        "review_empty",
+        "journal_empty",
+        "no_progress"
+      ],
+      "additionalProperties": false
+    },
+    "errors": {
+      "type": "object",
+      "properties": {
+        "401": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "403": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "409": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "422": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "429": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "503": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "title",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "401",
+        "403",
+        "409",
+        "422",
+        "429",
+        "503"
+      ],
+      "additionalProperties": false
+    },
+    "offline": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pending": {
+          "type": "string",
+          "minLength": 1
+        },
+        "synced": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retry": {
+          "type": "string",
+          "minLength": 1
+        },
+        "local_only": {
+          "type": "string",
+          "minLength": 1
+        },
+        "logout_warning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "title",
+        "body",
+        "pending",
+        "synced",
+        "retry",
+        "local_only",
+        "logout_warning"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "version",
+    "locale",
+    "review_status",
+    "onboarding",
+    "empty",
+    "errors",
+    "offline"
+  ],
+  "additionalProperties": false
+}

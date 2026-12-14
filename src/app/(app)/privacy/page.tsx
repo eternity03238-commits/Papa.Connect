@@ -21,26 +21,39 @@ export default function PrivacyPage() {
         <li>Darstellungseinstellungen und deine Zustimmung zu diesem Hinweis mit Datum.</li>
       </ul>
 
-      <h2 style={{ fontSize: "var(--fs-20)" }}>Was nie gespeichert wird</h2>
+      <h2 style={{ fontSize: "var(--fs-20)" }}>Was die aktuelle LernApp nicht speichert</h2>
       <ul>
         <li>
-          Deine eigenen Formulierungen, Reflexionen und Antworten auf Abrufkarten. Sie bleiben im
-          jeweiligen Schritt.
+          Deine selbst formulierten Übungsantworten und Reflexionen werden in diesem Lernmodus nicht
+          dauerhaft gespeichert oder an den Server übertragen. Sie bleiben während der Bearbeitung
+          im jeweiligen Schritt.
         </li>
-        <li>Angaben über dein Kind. Es gibt dafür kein Datenfeld.</li>
+        <li>
+          Es gibt kein Kinderprofil und keine vorgesehenen Felder für persönliche Angaben über dein
+          Kind. Bitte gib solche Angaben auch nicht in freie Übungstexte ein.
+        </li>
       </ul>
 
       <h2 style={{ fontSize: "var(--fs-20)" }}>Wo und für wen</h2>
       <p>
-        Die Daten liegen bei Supabase in einem Rechenzentrum in Frankfurt am Main. Nur du siehst
-        deinen Lernstand. Andere Personen, auch ein anderer Elternteil, haben keinen Zugriff.
+        Die Lerndaten werden in der für die App konfigurierten Supabase-Region Frankfurt am Main
+        gespeichert. Dein Lernstand ist für andere Nutzerkonten nicht sichtbar, auch nicht für
+        andere Elternteile. Informationen zur technischen Verarbeitung durch Dienstleister und
+        berechtigte Administration werden in der rechtlich geprüften Datenschutzerklärung ergänzt.
+      </p>
+
+      <h2 style={{ fontSize: "var(--fs-20)" }}>Ohne Konto</h2>
+      <p>
+        Ohne Konto bleibt dein Lernstand nur in diesem Browser und wird nicht übertragen. Beim
+        Abmelden wird der Lernstand auf dem Gerät gelöscht. Ist dann noch etwas nicht abgeglichen,
+        warnt die App vorher.
       </p>
 
       <h2 style={{ fontSize: "var(--fs-20)" }}>Deine Kontrolle</h2>
       <p>
-        Unter „Ich“ kannst du dich abmelden und dein Konto mit allen Daten löschen. Zum Löschen
-        musst du dich vorher neu anmelden, damit niemand anderes das an einem offenen Gerät tun
-        kann.
+        Unter „Ich“ kannst du dich abmelden und die Löschung deines Kontos und der zugehörigen
+        Lerndaten auslösen. Zum Löschen musst du dich vorher neu anmelden, damit niemand anderes das
+        an einem offenen Gerät tun kann.
       </p>
     </article>
   );

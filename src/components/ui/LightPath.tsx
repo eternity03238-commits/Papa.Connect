@@ -100,15 +100,5 @@ export function LightPath({
   );
 }
 
-export function LogoMark({ size = 28 }: { size?: number }) {
-  // Interim mark until asset A01 is delivered (see public/brand/README.md).
-  return (
-    <svg width={size} height={size} viewBox="0 0 48 48" fill="none" aria-hidden focusable="false">
-      <circle cx="24" cy="24" r="20" stroke="currentColor" strokeWidth="2.5" opacity="0.35" />
-      <path d="M8 31c6-7 26-7 32 0" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M24 7l5.5 17L24 41l-5.5-17z" fill="var(--primary)" />
-      <path d="M24 7l5.5 17h-11z" fill="var(--accent)" />
-      <circle cx="24" cy="24" r="2.6" fill="var(--background)" />
-    </svg>
-  );
-}
+/** @deprecated use BrandMark from components/brand – kept as alias for existing imports */
+export { BrandMark as LogoMark } from "@/components/brand/Brand";

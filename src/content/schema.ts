@@ -227,3 +227,111 @@ export const WorldsFile = z
     });
   });
 export type WorldMeta = z.infer<typeof WorldMeta>;
+
+/* ------------------------------------------------------ UI microcopy (C05) */
+
+const Choice = <T extends z.ZodTypeAny>(id: T) => z.tuple([id, text]);
+const Copy = z.object({ title: text, body: text, action: text }).strict();
+
+export const LEARNING_TIMES = ["3", "5", "10", "flex"] as const;
+export const CONTACT_FORMS = [
+  "in_person",
+  "phone",
+  "video",
+  "messages",
+  "shared_activity",
+  "other",
+] as const;
+
+export const AssessmentQuestion = z
+  .object({
+    id: z.string().regex(/^[a-z_]+$/),
+    dimension: SkillDimension,
+    scenario: text,
+    options: z
+      .array(
+        z.object({ text, score: z.union([z.literal(0), z.literal(1), z.literal(2)]) }).strict(),
+      )
+      .length(3),
+  })
+  .strict()
+  .superRefine((q, ctx) => {
+    if (
+      q.options
+        .map((o) => o.score)
+        .sort()
+        .join() !== "0,1,2"
+    ) {
+      ctx.addIssue({
+        code: "custom",
+        message: `question ${q.id}: scores must be 0, 1 and 2 once each`,
+      });
+    }
+  });
+
+export const UiCopy = z
+  .object({
+    version: z.number().int().min(1),
+    locale: z.literal("de"),
+    review_status: z.enum(["needs_editorial_review", "needs_expert_review", "approved"]),
+    onboarding: z
+      .object({
+        title: text,
+        intro: text,
+        goals: z
+          .object({
+            label: text,
+            multiple: z.literal(true),
+            options: z.array(Choice(SkillDimension)).length(8),
+          })
+          .strict(),
+        learning_time: z
+          .object({ label: text, options: z.array(Choice(z.enum(LEARNING_TIMES))).length(4) })
+          .strict(),
+        contact_form: z
+          .object({
+            label: text,
+            multiple: z.literal(true),
+            options: z.array(Choice(z.enum(CONTACT_FORMS))).length(6),
+          })
+          .strict(),
+        assessment: z
+          .object({
+            title: text,
+            intro: text,
+            questions: z.array(AssessmentQuestion).length(8),
+            result: text,
+          })
+          .strict(),
+      })
+      .strict(),
+    empty: z
+      .object({ today_done: Copy, review_empty: Copy, journal_empty: Copy, no_progress: Copy })
+      .strict(),
+    errors: z
+      .object({ "401": Copy, "403": Copy, "409": Copy, "422": Copy, "429": Copy, "503": Copy })
+      .strict(),
+    offline: z
+      .object({
+        title: text,
+        body: text,
+        pending: text,
+        synced: text,
+        retry: text,
+        local_only: text,
+        logout_warning: text,
+      })
+      .strict(),
+  })
+  .strict()
+  .superRefine((u, ctx) => {
+    const dims = u.onboarding.assessment.questions.map((q) => q.dimension);
+    if (new Set(dims).size !== 8)
+      ctx.addIssue({ code: "custom", message: "assessment must cover all 8 dimensions once" });
+    const positions = u.onboarding.assessment.questions.map((q) =>
+      q.options.findIndex((o) => o.score === 2),
+    );
+    if (new Set(positions).size < 3)
+      ctx.addIssue({ code: "custom", message: "best answer position must vary" });
+  });
+export type UiCopy = z.infer<typeof UiCopy>;

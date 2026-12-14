@@ -37,7 +37,9 @@ test.describe("Mit Konfiguration", () => {
     });
     await page.getByRole("textbox", { name: "E-Mail-Adresse" }).fill("kein-at-zeichen");
     await page.getByRole("button", { name: "Anmeldelink senden" }).click();
-    await expect(page.getByRole("alert").filter({ hasText: "gültige E-Mail-Adresse" })).toBeVisible();
+    await expect(
+      page.getByRole("alert").filter({ hasText: "gültige E-Mail-Adresse" }),
+    ).toBeVisible();
     await page.getByRole("textbox", { name: "E-Mail-Adresse" }).fill("test@example.org");
     await page.getByRole("button", { name: "Anmeldelink senden" }).click();
     await expect(page.getByRole("alert").filter({ hasText: "Datenschutzhinweis" })).toBeVisible();
@@ -66,6 +68,8 @@ test.describe("Mit Konfiguration", () => {
 
 test("Datenschutzhinweis nennt, was nie gespeichert wird", async ({ page }) => {
   await open(page, "/privacy");
-  await expect(page.getByRole("heading", { name: "Was nie gespeichert wird" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Was die aktuelle LernApp nicht speichert" }),
+  ).toBeVisible();
   await expect(page.getByText("Entwurf, rechtlich noch nicht geprüft")).toBeVisible();
 });

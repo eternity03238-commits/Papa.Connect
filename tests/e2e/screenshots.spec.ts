@@ -2,7 +2,7 @@ import { test, type Page } from "@playwright/test";
 import { open, completeLesson62, DAY, startClock, T0 } from "./helpers";
 
 /** PR screenshots (AGENT-HANDOFF.md): 390 px mobile / 1440 px desktop, light / dark. */
-const OUT = "docs/screenshots/m1";
+const OUT = "docs/screenshots/m1-c02";
 const VIEWPORTS = [
   { tag: "390", width: 390, height: 844 },
   { tag: "1440", width: 1440, height: 900 },
@@ -47,6 +47,16 @@ for (const vp of VIEWPORTS) {
       await open(page, "/learn");
       await page.getByRole("button", { name: /Schule ohne Leistungsdruck/ }).click();
       await shot(page, n("10-learn"));
+      await open(page, "/settings");
+      await shot(page, n("11-compass"));
+      await open(page, "/lesson/44");
+      await page.getByRole("button", { name: "Reaktion wählen" }).click();
+      await page.getByRole("radio").first().check();
+      await page.getByRole("button", { name: "Antwort bestätigen" }).click();
+      await shot(page, n("12-lesson44-feedback"));
+      await open(page, "/onboarding");
+      await page.getByRole("checkbox").nth(1).check();
+      await shot(page, n("13-onboarding"));
     });
   }
 }

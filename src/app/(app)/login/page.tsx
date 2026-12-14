@@ -82,8 +82,9 @@ export default function LoginPage() {
           aria-describedby={error ? errorId : undefined}
         >
           <p className="muted">
-            Mit einem Konto ist dein Lernstand gesichert und auf jedem Gerät verfügbar. Du bekommst
-            einen Anmeldelink per E-Mail, ein Passwort brauchst du nicht.
+            Mit einem Konto kannst du deinen Lernstand sichern und auf deinen Geräten weiterüben.
+            Sobald eine Internetverbindung besteht, gleicht die App die gespeicherten Lernereignisse
+            ab. Ein Passwort brauchst du nicht, du bekommst einen Anmeldelink per E-Mail.
           </p>
           <label htmlFor={emailId} className={s.label}>
             E-Mail-Adresse
@@ -106,9 +107,9 @@ export default function LoginPage() {
               onChange={(e) => setAccepted(e.target.checked)}
             />
             <span>
-              Ich habe den <Link href="/privacy">Datenschutzhinweis</Link> gelesen. Gespeichert
-              werden nur meine E-Mail-Adresse und Lernereignisse, keine Freitexte und nichts über
-              mein Kind.
+              Ich habe den <Link href="/privacy">Datenschutzhinweis</Link> gelesen. Darin steht,
+              welche Kontodaten und Lernereignisse gespeichert werden. Eigene Formulierungen werden
+              in diesem Lernmodus nicht gespeichert.
             </span>
           </label>
           {error && (
@@ -121,20 +122,22 @@ export default function LoginPage() {
           </Button>
           <p className="muted small">
             Ohne Konto kannst du weiter üben. Dein Fortschritt bleibt dann nur in diesem Browser.
-            Beim ersten Anmelden wird er in dein Konto übernommen.
+            Beim ersten Anmelden fragen wir, ob du ihn in dein Konto übernehmen möchtest.
           </p>
         </form>
       ) : (
         <form className={s.form} onSubmit={submitCode} noValidate>
           <p>
-            Wir haben einen Anmeldelink an <strong>{email}</strong> geschickt. Öffne ihn am besten
-            auf diesem Gerät und in diesem Browser.
+            Wenn der Versand möglich war, findest du einen Anmeldelink im Postfach von{" "}
+            <strong>{email}</strong>. Öffne den Link in diesem Browser, möglichst auf demselben
+            Gerät.
           </p>
           <p className="muted small">
-            Keine E-Mail da? Schau im Spam-Ordner nach. Der Link ist eine Stunde gültig.
+            Keine E-Mail erhalten? Prüfe den Spam-Ordner und die Adresse. Du kannst einen neuen Link
+            anfordern, sobald der Versand wieder möglich ist. Verwende den Link möglichst zeitnah.
           </p>
           <label htmlFor={codeId} className={s.label}>
-            Code aus der E-Mail (falls angegeben)
+            Anmeldecode aus der E-Mail (falls vorhanden)
           </label>
           <input
             id={codeId}

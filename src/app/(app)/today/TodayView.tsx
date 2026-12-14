@@ -5,15 +5,26 @@ import { useMemo, useState } from "react";
 import { START_PATH } from "@/content/normalize";
 import type { LessonSummary } from "@/content/summaries";
 import { SKILL_LABELS } from "@/content/schema";
-import { Button, ButtonLink, Dialog, Notice, useToast } from "@/components/ui";
+import { Button, ButtonLink, Dialog, EmptyState, Notice, useToast } from "@/components/ui";
 import { LightPath } from "@/components/ui/LightPath";
 import { planSession } from "@/lib/engine/planner";
 import { progressFor } from "@/lib/engine/progress";
 import { XP } from "@/lib/engine/xp";
 import { useLearning } from "@/lib/progress/LearningProvider";
 import { useAccount } from "@/lib/auth/AccountProvider";
+import { usePreferences } from "@/lib/prefs/usePreferences";
+import type { LearningTime } from "@/lib/prefs/preferences";
+import { ui } from "@/content/ui";
 import { formatRelativeDay } from "@/lib/format";
 import s from "./today.module.css";
+
+function timeLine(t: LearningTime | null): string {
+  if (t === "3")
+    return "Für heute reichen drei Minuten: eine Wiederholung oder der erste Schritt einer Lektion.";
+  if (t === "10")
+    return "Du hast etwa zehn Minuten: eine Lektion und deine fälligen Wiederholungen.";
+  return "Eine Lektion dauert etwa fünf Minuten. Heute ist kein Muss.";
+}
 
 function greeting(ready: boolean) {
   if (!ready) return "Hallo.";
@@ -34,6 +45,7 @@ export function TodayView({
   const { progress, now, ready, events, record } = useLearning();
   const toast = useToast();
   const account = useAccount();
+  const prefs = usePreferences();
   const byId = useMemo(() => new Map(lessons.map((l) => [l.id, l])), [lessons]);
   const [showAlternatives, setShowAlternatives] = useState(false);
   const [missionFor, setMissionFor] = useState<number | null>(null);
@@ -47,8 +59,16 @@ export function TodayView({
     [events],
   );
   const plan = useMemo(
-    () => planSession({ lessons, progress, now, startPath: START_PATH, recentLessonIds: recent }),
-    [lessons, progress, now, recent],
+    () =>
+      planSession({
+        lessons,
+        progress,
+        now,
+        goals: prefs.goals,
+        startPath: START_PATH,
+        recentLessonIds: recent,
+      }),
+    [lessons, progress, now, recent, prefs.goals],
   );
 
   const pathSteps = START_PATH.map((id) => ({
@@ -72,8 +92,37 @@ export function TodayView({
     <div className={s.page}>
       <header className={s.intro}>
         <h1>{greeting(ready)}</h1>
-        <p className="muted">Eine Lektion dauert etwa fünf Minuten. Heute ist kein Muss.</p>
+        <p className="muted">{timeLine(prefs.learningTime)}</p>
       </header>
+
+      {ready && !prefs.onboardedAt && (
+        <aside className={s.onboard} aria-labelledby="onboard-title">
+          <div>
+            <h2 id="onboard-title" className={s.onboardTitle}>
+              Einstieg anpassen
+            </h2>
+            <p className="muted small">
+              Wähle, woran du arbeiten möchtest. Dauert etwa eine Minute und ist freiwillig.
+            </p>
+          </div>
+          <ButtonLink href="/onboarding" variant="secondary">
+            Ziele wählen
+          </ButtonLink>
+        </aside>
+      )}
+
+      {!next && ready && (
+        <EmptyState
+          title={ui.empty.today_done.title}
+          action={
+            <ButtonLink href="/learn" variant="secondary">
+              {ui.empty.today_done.action}
+            </ButtonLink>
+          }
+        >
+          {ui.empty.today_done.body}
+        </EmptyState>
+      )}
 
       {next && (
         <section className={s.hero} aria-labelledby="next-title">

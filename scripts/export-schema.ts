@@ -1,7 +1,7 @@
 /* Writes the v2 lesson JSON Schema – the contract for editorial deliveries. */
 import { writeFileSync } from "node:fs";
 import { z } from "zod";
-import { LessonV2, WorldsFile } from "../src/content/schema";
+import { LessonV2, UiCopy, WorldsFile } from "../src/content/schema";
 
 const schema = z.toJSONSchema(LessonV2, { target: "draft-2020-12", io: "input" });
 writeFileSync(
@@ -13,4 +13,6 @@ writeFileSync(
   "content/schema/worlds.schema.json",
   JSON.stringify({ title: "PAPA CONNECT Worlds", ...worlds }, null, 2) + "\n",
 );
-console.log("content/schema/lesson.v2.schema.json und worlds.schema.json geschrieben");
+const uiSchema = z.toJSONSchema(UiCopy, { target: "draft-2020-12", io: "input" });
+writeFileSync("content/schema/ui.schema.json", JSON.stringify({ title: "PAPA CONNECT UI copy", ...uiSchema }, null, 2) + "\n");
+console.log("content/schema: lesson.v2, worlds, ui geschrieben");
