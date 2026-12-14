@@ -11,6 +11,8 @@ const ROUTES = [
   "/lesson/62",
   "/login",
   "/privacy",
+  "/onboarding",
+  "/lesson/44",
 ];
 
 for (const scheme of ["light", "dark"] as const) {
