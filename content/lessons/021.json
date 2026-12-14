@@ -1,0 +1,110 @@
+{
+  "id": 21,
+  "version": 2,
+  "world": 3,
+  "title": "Die Gut-Falle",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation"
+  ],
+  "objectives": [
+    "Eine konkrete, freiwillig beantwortbare Frage statt eines allgemeinen Tagesverhörs stellen.",
+    "Auf eine kurze Antwort nicht mit einer Fragenserie reagieren."
+  ],
+  "scenario": {
+    "context": "Du fragst beim Abendanruf: „Wie war dein Tag?“ Das Kind antwortet knapp.",
+    "child_line": "Gut."
+  },
+  "options": [
+    {
+      "id": "interrogate",
+      "text": "Was habt ihr in Mathe gemacht? Und in Deutsch? Gab es Noten?",
+      "quality": "unhelpful",
+      "feedback": "Mehrere Fragen hintereinander verlangen einen Bericht und verengen das Gespräch auf Schule. Ein einzelner konkreter Impuls mit einer echten Wahlmöglichkeit ist oft leichter.",
+      "intent": "Ich möchte wissen, was heute passiert ist.",
+      "may_land_as": "Ich muss jetzt meinen ganzen Tag aufzählen."
+    },
+    {
+      "id": "repeat",
+      "text": "War wirklich alles gut?",
+      "quality": "partial",
+      "feedback": "Du zeigst Interesse, bleibst aber bei einer sehr allgemeinen Frage. Das „wirklich“ könnte zusätzlich wie ein Zweifel an der ersten Antwort wirken.",
+      "intent": "Ich möchte sicher sein, dass nichts Schlimmes war.",
+      "may_land_as": "Gut reicht als Antwort anscheinend nicht."
+    },
+    {
+      "id": "specific",
+      "text": "Okay. Gab's heute irgendwas, das dich überrascht hat – oder eher einen ganz normalen Tag?",
+      "quality": "helpful",
+      "feedback": "Du gibst einen konkreteren Anknüpfungspunkt und erlaubst zugleich eine unspektakuläre Antwort. Bleibt das Kind knapp, akzeptiere das und erzähle bei Bedarf selbst etwas.",
+      "intent": "Ich möchte ein kleines gemeinsames Thema finden.",
+      "may_land_as": "Ich kann etwas erzählen, muss aber keinen Bericht abgeben."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind antwortet: „Ganz normal.“ Zeige, dass du die Antwort akzeptierst, und biete ein anderes Thema an, ohne erneut eine Liste von Fragen zu stellen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Alles klar. Bei mir gab's heute etwas Lustiges."
+      },
+      {
+        "style": "direkt",
+        "text": "Dann war's wohl ein normaler Tag. Ich hab vorhin etwas gesehen, das dich interessieren könnte."
+      },
+      {
+        "style": "empathisch",
+        "text": "Muss nichts Besonderes passiert sein. Wollen wir kurz über etwas anderes reden?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Nutzt konkrete, druckarme Impulse statt einer Fragenkette.",
+        "levels": {
+          "0": "Drängt auf weitere Einzelheiten oder bezweifelt die Antwort.",
+          "1": "Bleibt freundlich, wiederholt aber die allgemeine Frage.",
+          "2": "Akzeptiert die kurze Antwort und bietet höchstens einen konkreten Impuls oder erzählt selbst."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind antwortet auf „Wie war das Wochenende?“ mit „Okay“.",
+    "prompt": "Wie beginnst du einen neuen, konkreten Gesprächsfaden?",
+    "model_answer": "Okay. Ich hab gestern ein ziemlich kurioses Fahrrad gesehen. Das hätte dir gefallen können."
+  },
+  "mission": {
+    "text": "Probiere bei einem ohnehin stattfindenden Kontakt einen konkreten Gesprächsimpuls. Eine kurze Antwort ist ausreichend. Alternativ: fiktiv üben.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Frage stelle ich aus Gewohnheit? Wie könnte ich sie konkreter machen?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum führen sehr breite Fragen oft zu kurzen Antworten?",
+      "answer": "Sie verlangen, viele Erlebnisse auf einmal zu sortieren; ein konkreter Bezug erleichtert den Einstieg."
+    },
+    {
+      "prompt": "Wie reagierst du auf ein zweites knappes „Keine Ahnung“?",
+      "answer": "Akzeptiere es; erzähle selbst etwas oder lass das Thema ruhen."
+    },
+    {
+      "prompt": "Nenne eine Frage, die nicht nach Noten fragt.",
+      "answer": "Gab es heute etwas, das dich überrascht hat?"
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}
