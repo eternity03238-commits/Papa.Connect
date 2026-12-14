@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { Button, ButtonLink, Dialog, useToast } from "@/components/ui";
 import { useAccount } from "@/lib/auth/AccountProvider";
+import { ui } from "@/content/ui";
 import { useLearning } from "@/lib/progress/LearningProvider";
 import { formatRelativeDay } from "@/lib/format";
 import {
@@ -14,6 +15,8 @@ import {
   type ThemePreference,
 } from "@/lib/theme/theme";
 import s from "./settings.module.css";
+import { Compass } from "@/components/compass/Compass";
+import type { LessonSummary } from "@/content/summaries";
 
 const THEMES: { value: ThemePreference; label: string }[] = [
   { value: "system", label: "Wie das Gerät" },
@@ -33,7 +36,7 @@ function syncLabel(sync: ReturnType<typeof useAccount>["sync"]): string {
   return "Noch nicht gesichert.";
 }
 
-export default function SettingsPage() {
+export function SettingsView({ lessons }: { lessons: LessonSummary[] }) {
   const router = useRouter();
   const { events, xpTotal, reset } = useLearning();
   const account = useAccount();
@@ -45,12 +48,15 @@ export default function SettingsPage() {
   );
   const [confirmLocal, setConfirmLocal] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [confirmLogout, setConfirmLogout] = useState(false);
   const [deleteState, setDeleteState] = useState<"idle" | "busy" | "reauth" | "error">("idle");
   const signedIn = account.status === "signed_in";
 
   return (
     <div className={s.page}>
       <h1>Ich</h1>
+
+      <Compass lessons={lessons} />
 
       <section className={s.section} aria-labelledby="account">
         <h2 id="account" className={s.h2}>
@@ -89,7 +95,11 @@ export default function SettingsPage() {
               <Button
                 variant="secondary"
                 onClick={async () => {
-                  await account.signOut();
+                  const r = await account.signOut();
+                  if (r === "pending") {
+                    setConfirmLogout(true);
+                    return;
+                  }
                   toast({ text: "Abgemeldet. Auf diesem Gerät ist nichts mehr gespeichert." });
                   router.push("/today");
                 }}
@@ -99,6 +109,20 @@ export default function SettingsPage() {
             </div>
           </>
         )}
+      </section>
+
+      <section className={s.section} aria-labelledby="goals">
+        <h2 id="goals" className={s.h2}>
+          Ziele und Lernzeit
+        </h2>
+        <p className="muted">
+          Deine Ziele beeinflussen nur, welche Lektion „Heute“ vorschlägt. Alles bleibt offen.
+        </p>
+        <div>
+          <ButtonLink href="/onboarding" variant="secondary">
+            Einstieg anpassen
+          </ButtonLink>
+        </div>
       </section>
 
       <section className={s.section} aria-labelledby="appearance">
@@ -128,8 +152,8 @@ export default function SettingsPage() {
         </h2>
         <p>
           Gespeichert sind nur Lernereignisse wie „Lektion geübt“ oder „Wiederholung erledigt“ (
-          {events.length} Einträge, {xpTotal} XP). Deine freien Antworten und Reflexionen werden
-          nicht gespeichert. <Link href="/privacy">Datenschutzhinweis</Link>
+          {events.length} Einträge, {xpTotal} XP). Deine freien Antworten und Reflexionen werden in
+          diesem Lernmodus nicht gespeichert. <Link href="/privacy">Datenschutzhinweis</Link>
         </p>
         <div>
           {signedIn ? (
@@ -160,6 +184,37 @@ export default function SettingsPage() {
           110.
         </p>
       </section>
+
+      <Dialog
+        open={confirmLogout}
+        onClose={() => setConfirmLogout(false)}
+        title="Trotzdem abmelden?"
+        actions={
+          <>
+            <Button variant="ghost" onClick={() => setConfirmLogout(false)}>
+              Angemeldet bleiben
+            </Button>
+            <Button
+              onClick={async () => {
+                await account.signOut({ force: true });
+                setConfirmLogout(false);
+                toast({ text: "Abgemeldet. Auf diesem Gerät ist nichts mehr gespeichert." });
+                router.push("/today");
+              }}
+            >
+              Trotzdem abmelden
+            </Button>
+          </>
+        }
+      >
+        <p role="alert">
+          {ui.offline.logout_warning} Betroffen: {account.pendingCount()}{" "}
+          {account.pendingCount() === 1 ? "Eintrag" : "Einträge"}.
+        </p>
+        <p className="muted">
+          Bleib angemeldet, bis du wieder online bist, dann wird alles abgeglichen.
+        </p>
+      </Dialog>
 
       <Dialog
         open={confirmLocal}
@@ -243,8 +298,8 @@ export default function SettingsPage() {
           </p>
         ) : (
           <p>
-            Dein Konto, alle Lernereignisse, Wiederholungen und Punkte werden sofort und endgültig
-            gelöscht. Das lässt sich nicht rückgängig machen.
+            Damit löst du die Löschung deines Kontos und der zugehörigen Lerndaten aus:
+            Lernereignisse, Wiederholungen und Punkte. Das lässt sich nicht rückgängig machen.
           </p>
         )}
       </Dialog>

@@ -1,0 +1,129 @@
+.compass {
+  display: grid;
+  gap: var(--s-16);
+}
+.title {
+  font-size: var(--fs-20);
+}
+.layout {
+  display: grid;
+  gap: var(--s-24);
+  align-items: start;
+}
+@media (min-width: 760px) {
+  .layout {
+    grid-template-columns: 280px 1fr;
+  }
+}
+.svg {
+  width: 100%;
+  max-width: 280px;
+  justify-self: center;
+  overflow: visible;
+}
+.ring {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 1.5;
+}
+.axis {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+.num {
+  font-size: 13px;
+  font-weight: 700;
+  fill: var(--muted);
+}
+.markHollow {
+  fill: var(--surface);
+  stroke: var(--primary);
+  stroke-width: 2.5;
+}
+.markFilled {
+  fill: var(--primary);
+}
+.markStrong {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 1.5;
+}
+.markerIn {
+  animation: markerIn 240ms var(--ease) both;
+}
+@keyframes markerIn {
+  from {
+    opacity: 0;
+  }
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-8);
+}
+.row {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: var(--s-12);
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--surface);
+}
+.rowNum {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--surface-sunken);
+  font-weight: 700;
+  font-size: var(--fs-14);
+}
+.rowBody {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.rowTitle {
+  font-weight: 700;
+}
+.rowStatus {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-14);
+}
+.legendShape {
+  width: 12px;
+  height: 12px;
+  flex: none;
+}
+.legendShape[data-level="no_evidence"] {
+  border: 1.5px dashed var(--muted);
+  border-radius: 50%;
+}
+.legendShape[data-level="first"] {
+  border: 2.5px solid var(--primary);
+  border-radius: 50%;
+}
+.legendShape[data-level="practicing"] {
+  background: var(--primary);
+  border-radius: 50%;
+}
+.legendShape[data-level="repeated"] {
+  background: var(--accent);
+  transform: rotate(45deg) scale(0.85);
+}
+.due {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--accent-ink);
+}
+.next {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
