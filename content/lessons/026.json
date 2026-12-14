@@ -1,0 +1,120 @@
+{
+  "id": 26,
+  "version": 2,
+  "world": 3,
+  "title": "Anknüpfen statt Themenwechsel",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation",
+    "listening"
+  ],
+  "objectives": [
+    "Eine konkrete Information aus der Antwort aufgreifen.",
+    "Eigene Erlebnisse dosiert einbringen, ohne das Thema zu übernehmen."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt von einem selbst gebauten Turm in einem Spiel.",
+    "child_line": "Der Turm ist mir fast eingestürzt, aber ich hab's noch gerettet."
+  },
+  "options": [
+    {
+      "id": "follow",
+      "text": "Fast eingestürzt? Wie hast du ihn denn gerettet?",
+      "quality": "helpful",
+      "feedback": "Du greifst die konkrete Schwierigkeit auf und zeigst Interesse an der Lösung des Kindes. Die Frage bleibt bei seinem Thema, ohne gleich Verbesserungsvorschläge zu liefern.",
+      "intent": "Ich möchte verstehen, wie du das geschafft hast.",
+      "may_land_as": "Papa hat gehört, was an meinem Turm spannend war."
+    },
+    {
+      "id": "school",
+      "text": "Okay. Hast du eigentlich deine Hausaufgaben gemacht?",
+      "quality": "unhelpful",
+      "feedback": "Du übergehst die gerade erzählte Erfahrung und wechselst zu einer Pflicht. Dadurch kann der Eindruck entstehen, dass das eigene Thema des Kindes weniger zählt.",
+      "intent": "Ich möchte wichtige Aufgaben im Blick behalten.",
+      "may_land_as": "Mein Turm interessiert Papa nicht wirklich."
+    },
+    {
+      "id": "general",
+      "text": "Cool. Und was war sonst so?",
+      "quality": "partial",
+      "feedback": "Du reagierst positiv, greifst aber kein Detail auf. Die nächste breite Frage beendet möglicherweise den spannenden Gesprächsfaden.",
+      "intent": "Ich möchte noch mehr vom Tag erfahren.",
+      "may_land_as": "Das war wohl nicht wichtig genug, um darüber zu reden."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich hab unten eine zweite Stütze gebaut.“ Antworte mit einer konkreten Rückmeldung und gegebenenfalls einem kurzen eigenen Bezug.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Clever, du hast das Gewicht anders verteilt."
+      },
+      {
+        "style": "direkt",
+        "text": "Ah, die zweite Stütze hat ihn stabil gemacht. Das würde ich gern mal sehen, wenn du magst."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das erinnert mich an einen wackeligen Schrank, den ich mal gebaut habe. Deine Lösung klingt durchdacht."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Greift ein tatsächlich genanntes Detail auf.",
+        "levels": {
+          "0": "Wechselt das Thema oder erfindet ein Detail.",
+          "1": "Reagiert allgemein positiv.",
+          "2": "Nimmt die zweite Stütze oder die Stabilität konkret auf."
+        }
+      },
+      {
+        "dimension": "conversation",
+        "criterion": "Vertieft den Faden ohne Übernahme.",
+        "levels": {
+          "0": "Hält einen eigenen Vortrag oder gibt ungefragt Tipps.",
+          "1": "Bleibt beim Thema, fragt aber mehrere Dinge zugleich.",
+          "2": "Bleibt bei einem Detail und lässt dem Kind Raum."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind erzählt, dass es in der Pause im Tor stand und einen schwierigen Ball gehalten hat.",
+    "prompt": "Formuliere eine Anschlussreaktion, die bei seinem Erlebnis bleibt.",
+    "model_answer": "Den schwierigen Ball hast du gehalten? Wie ist das passiert?"
+  },
+  "mission": {
+    "text": "Greife bei einem freiwilligen Gespräch ein konkretes Detail auf, statt sofort ein neues Thema zu starten. Ohne Gespräch: übe an einem Beispielsatz.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Details nehme ich oft nicht auf? Wann erzähle ich zu viel von mir?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist ein Gesprächsfaden?",
+      "answer": "Ein Thema oder Detail aus der letzten Aussage, an das man natürlich anknüpft."
+    },
+    {
+      "prompt": "Wie zeigst du mit einer kurzen Aussage, dass du zugehört hast?",
+      "answer": "Greife ein tatsächlich genanntes Detail auf, statt nur „cool“ zu sagen."
+    },
+    {
+      "prompt": "Wann ist ein eigenes Erlebnis hilfreich?",
+      "answer": "Wenn es kurz zum Thema passt und dem Gegenüber Raum lässt, weiterzuerzählen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    }
+  ]
+}
