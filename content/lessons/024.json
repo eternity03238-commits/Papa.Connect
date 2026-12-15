@@ -1,0 +1,119 @@
+{
+  "id": 24,
+  "version": 2,
+  "world": 3,
+  "title": "Was wäre, wenn?",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation",
+    "contact"
+  ],
+  "objectives": [
+    "Spielerische Impulse einsetzen, wenn sie zur Stimmung passen, und ein Nein respektieren."
+  ],
+  "scenario": {
+    "context": "Du möchtest den Kontakt auflockern. Das Kind wartet gerade auf den Bus und hat kurz Zeit.",
+    "child_line": "Mir ist langweilig."
+  },
+  "options": [
+    {
+      "id": "quiz",
+      "text": "Dann frage ich dich jetzt ein paar Sachen ab, damit dir nicht langweilig ist.",
+      "quality": "unhelpful",
+      "feedback": "Du machst aus Langeweile eine Prüfung und entscheidest ungefragt über die Beschäftigung. Ein spielerisches Angebot darf abgelehnt werden.",
+      "intent": "Ich möchte die Wartezeit sinnvoll nutzen.",
+      "may_land_as": "Jetzt muss ich wieder etwas leisten."
+    },
+    {
+      "id": "play",
+      "text": "Lust auf eine Quatschfrage? Welche Superkraft wäre beim Buswarten praktisch?",
+      "quality": "helpful",
+      "feedback": "Du bietest ausdrücklich ein Spiel an und greifst die aktuelle Situation auf. Auch ein Nein oder eine kurze Antwort ist ausreichend.",
+      "intent": "Ich möchte einen leichten gemeinsamen Moment anbieten.",
+      "may_land_as": "Ich kann mitspielen, wenn ich möchte."
+    },
+    {
+      "id": "perform",
+      "text": "Ich erzähle dir einen langen Witz, dann wird dir bestimmt nicht langweilig.",
+      "quality": "partial",
+      "feedback": "Du möchtest unterhalten, setzt aber voraus, dass das Kind gerade zuhören möchte. Ein kurzer Impuls oder eine Wahl lässt mehr Raum.",
+      "intent": "Ich möchte die Wartezeit auflockern.",
+      "may_land_as": "Papa entscheidet schon, wie wir die Zeit füllen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Unsichtbar sein!“ Greife die Idee spielerisch auf, ohne sie zu korrigieren.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Dann würde dich keiner in der Schlange sehen!"
+      },
+      {
+        "style": "direkt",
+        "text": "Was wäre daran beim Buswarten am besten?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Unsichtbar sein klingt nach einer guten Geheimagenten-Fähigkeit. Ich würde wohl Teleportieren wählen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Greift eine Fantasieidee auf, statt sie sachlich zu korrigieren.",
+        "levels": {
+          "0": "Bewertet die Idee als unsinnig oder macht daraus eine Prüfung.",
+          "1": "Reagiert freundlich, lenkt aber auf die eigene Idee.",
+          "2": "Spielt mit der Idee weiter oder bringt kurz eine eigene ein."
+        }
+      },
+      {
+        "dimension": "contact",
+        "criterion": "Lässt das Spiel freiwillig.",
+        "levels": {
+          "0": "Drängt auf Teilnahme oder weitere Antworten.",
+          "1": "Bietet ein Spiel ohne erkennbare Wahl an.",
+          "2": "Fragt nach Lust und akzeptiert einen Abbruch."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind hat beim Warten auf das Essen Langeweile.",
+    "prompt": "Biete eine freiwillige Fantasiefrage an.",
+    "model_answer": "Lust auf eine kleine Quatschfrage? Wenn unser Kühlschrank reden könnte, was würde er wohl sagen?"
+  },
+  "mission": {
+    "text": "Halte eine spielerische Frage bereit und nutze sie nur, wenn die Situation passt. Ohne Kontakt: erfinde eine eigene.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Art von Humor mag ich selbst? Woran erkenne ich, dass ein Angebot gerade nicht passt?"
+  },
+  "recall": [
+    {
+      "prompt": "Wann ist eine Was-wäre-wenn-Frage hilfreich?",
+      "answer": "Wenn sie zur Situation passt und als freiwilliges Spiel angeboten wird."
+    },
+    {
+      "prompt": "Wie reagierst du auf eine absurde Fantasieantwort?",
+      "answer": "Greife sie spielerisch auf, ohne sie als falsch zu bewerten."
+    },
+    {
+      "prompt": "Was tust du, wenn das Kind keine Lust auf die Quatschfrage hat?",
+      "answer": "Akzeptiere das Nein ohne Diskussion."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

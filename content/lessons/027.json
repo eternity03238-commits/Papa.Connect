@@ -1,0 +1,109 @@
+{
+  "id": 27,
+  "version": 2,
+  "world": 3,
+  "title": "Erzähle auch von dir",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation"
+  ],
+  "objectives": [
+    "Einseitige Befragung durch kurze, passende eigene Beiträge in wechselseitiges Erzählen verwandeln."
+  ],
+  "scenario": {
+    "context": "Das Kind hat mehrere deiner Fragen knapp beantwortet und weist auf die Gesprächsdynamik hin.",
+    "child_line": "Du stellst immer so viele Fragen."
+  },
+  "options": [
+    {
+      "id": "defend",
+      "text": "Ich muss ja fragen, sonst erfahre ich von dir überhaupt nichts mehr.",
+      "quality": "unhelpful",
+      "feedback": "Du machst das Kind für die einseitige Dynamik verantwortlich. Ein eigener Beitrag kann das Gespräch öffnen, ohne weitere Auskünfte einzufordern.",
+      "intent": "Ich möchte am Alltag teilhaben.",
+      "may_land_as": "Ich soll mehr erzählen, damit Papa zufrieden ist."
+    },
+    {
+      "id": "lecture",
+      "text": "Na gut, dann erzähle ich jetzt mal ausführlich, was heute bei der Arbeit los war.",
+      "quality": "partial",
+      "feedback": "Du wechselst vom Fragen zum Erzählen, nimmst aber womöglich den gesamten Gesprächsraum ein. Ein kurzer, altersgerechter eigener Moment ist ein besseres Angebot.",
+      "intent": "Ich möchte auch etwas von mir teilen.",
+      "may_land_as": "Jetzt muss ich mir einen langen Erwachsenenbericht anhören."
+    },
+    {
+      "id": "share",
+      "text": "Stimmt. Bei mir gab's heute auch was Lustiges. Willst du es hören?",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Rückmeldung an und bietest einen kurzen eigenen Beitrag freiwillig an. Ein Gespräch darf aus Geben und Nehmen bestehen, auch wenn wenig erzählt wird.",
+      "intent": "Ich möchte das Interviewmuster unterbrechen.",
+      "may_land_as": "Papa erzählt auch mal etwas und lässt mir die Wahl."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Okay, was denn?“ Erzähle eine erfundene Alltagsepisode in höchstens zwei Sätzen, ohne eine Gegenfrage anzuhängen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ein Kollege hat heute seinen Kaffee im falschen Büro gesucht. Er stand die ganze Zeit auf seinem eigenen Schreibtisch."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich habe beim Kochen aus Versehen zwei Teelöffel Salz statt Zucker genommen. Zum Glück hab ich es gemerkt."
+      },
+      {
+        "style": "empathisch",
+        "text": "Auf dem Heimweg ist mir ein Hund mit einem winzigen Regenmantel begegnet. Der sah aus wie ein kleiner Wetterreporter."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Bringt einen kurzen eigenen Beitrag ohne Gegenleistung ein.",
+        "levels": {
+          "0": "Verlangt anschließend einen Bericht oder hält einen langen Vortrag.",
+          "1": "Erzählt etwas Eigenes, macht daraus aber eine neue Befragung.",
+          "2": "Teilt kurz ein altersgerechtes Erlebnis und lässt die Reaktion offen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind antwortet auf drei Fragen mit „weiß nicht“.",
+    "prompt": "Wie kannst du die Dynamik ändern, ohne noch mehr Fragen zu stellen?",
+    "model_answer": "Bei mir ist heute etwas Seltsames passiert: Die Ampel war kaputt und alle mussten plötzlich selber aufpassen."
+  },
+  "mission": {
+    "text": "Teile bei passender Gelegenheit einen kurzen eigenen Alltagsmoment, ohne eine Antwort zu erwarten. Ohne Anlass: formuliere eine solche Mini-Geschichte.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie viel erzähle ich im Verhältnis zu meinen Fragen? Welche eigene Geschichte wäre kindgerecht?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum kann eigenes Erzählen ein Gespräch erleichtern?",
+      "answer": "Es macht den Kontakt wechselseitiger und nimmt dem Kind die Pflicht, ständig Antworten zu liefern."
+    },
+    {
+      "prompt": "Wie lang sollte ein eigener Einstieg ungefähr sein?",
+      "answer": "Kurz genug, dass das Kind leicht reagieren oder das Thema wechseln kann."
+    },
+    {
+      "prompt": "Welche eigenen Themen gehören nicht in ein Kindergespräch?",
+      "answer": "Erwachsenenkonflikte, intime Belastungen und Dinge, für die das Kind emotional Verantwortung übernehmen müsste."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

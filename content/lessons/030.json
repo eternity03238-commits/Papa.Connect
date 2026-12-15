@@ -1,0 +1,120 @@
+{
+  "id": 30,
+  "version": 2,
+  "world": 3,
+  "title": "Gesprächsabenteuer – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "conversation",
+    "listening",
+    "contact"
+  ],
+  "objectives": [
+    "Kurze Antworten, freiwillige Impulse und eigene Beiträge in einem Gespräch kombinieren."
+  ],
+  "scenario": {
+    "context": "Der Anruf hat gerade begonnen. Du möchtest Kontakt, das Kind hat kein bestimmtes Thema.",
+    "child_line": "Keine Ahnung, was ich erzählen soll."
+  },
+  "options": [
+    {
+      "id": "press",
+      "text": "Du kannst mir doch wenigstens sagen, was du heute in der Schule gemacht hast.",
+      "quality": "unhelpful",
+      "feedback": "Du machst aus fehlendem Thema eine Mindestanforderung und lenkst auf Schule. Der Kontakt braucht keinen ausführlichen Bericht.",
+      "intent": "Ich möchte einen sicheren Gesprächseinstieg finden.",
+      "may_land_as": "Ich muss erst etwas erzählen, damit der Anruf sinnvoll ist."
+    },
+    {
+      "id": "question",
+      "text": "Dann überleg mal: Was war lustig, was war blöd und was hast du gelernt?",
+      "quality": "partial",
+      "feedback": "Du bietest konkrete Anker an, aber gleich drei auf einmal. Das kann wie ein Fragenkatalog wirken; ein einzelner Impuls oder ein eigener Beitrag wäre leichter.",
+      "intent": "Ich möchte die Themenwahl erleichtern.",
+      "may_land_as": "Ich muss mehrere Fragen beantworten."
+    },
+    {
+      "id": "choice",
+      "text": "Macht nichts. Soll ich was erzählen, oder möchtest du gerade Ruhe?",
+      "quality": "helpful",
+      "feedback": "Du akzeptierst den fehlenden Erzählwunsch und bietest zwei gleichwertige Möglichkeiten. Dadurch wird der Gesprächsverlauf nicht an eine Leistung des Kindes gebunden.",
+      "intent": "Ich möchte einen freiwilligen Austausch ermöglichen.",
+      "may_land_as": "Ich darf entscheiden, ob ich jetzt etwas hören oder Ruhe haben möchte."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Erzähl du mal, aber nur kurz.“ Teile einen kurzen erfundenen Alltagsmoment und beende ihn ohne Frage.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Heute hat ein Vogel versucht, ein viel zu großes Stück Brot wegzutragen. Das sah lustig aus."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich habe heute den falschen Bus genommen und es noch vor dem Losfahren gemerkt. Glück gehabt."
+      },
+      {
+        "style": "empathisch",
+        "text": "Vorhin habe ich beim Aufräumen ein altes Foto gefunden, auf dem ich selbst ungefähr in deinem Alter war."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Teilt einen kurzen passenden eigenen Beitrag.",
+        "levels": {
+          "0": "Verlangt anschließend eine Gegenleistung oder hält einen langen Vortrag.",
+          "1": "Erzählt kurz, hängt aber eine Fragenserie an.",
+          "2": "Erzählt kurz und lässt die Reaktion offen."
+        }
+      },
+      {
+        "dimension": "contact",
+        "criterion": "Respektiert die vereinbarte Kürze.",
+        "levels": {
+          "0": "Verlängert trotz erkennbarer Grenze.",
+          "1": "Beendet mit einer zusätzlichen Verpflichtung.",
+          "2": "Hält die Kürze ein und lässt weiteren Kontakt freiwillig."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind erzählt nach einer kurzen Geschichte von dir plötzlich, dass es einen neuen Trick beim Skateboarden gelernt hat.",
+    "prompt": "Wie greifst du den Faden auf, ohne zur Schule zurückzuwechseln?",
+    "model_answer": "Cool, was für einen Trick hast du gelernt?"
+  },
+  "mission": {
+    "text": "Übe einen konkreten Impuls, einen kurzen eigenen Beitrag und einen freiwilligen Abschluss. Das kann vollständig fiktiv geschehen.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Gesprächsgewohnheit möchte ich zuerst ändern? Woran merke ich, dass ich nicht in einen Berichtsdruck zurückfalle?"
+  },
+  "recall": [
+    {
+      "prompt": "Was hilft gegen Interviewcharakter?",
+      "answer": "An Aussagen anknüpfen, selbst kurz erzählen und Pausen zulassen."
+    },
+    {
+      "prompt": "Wie reagierst du auf fehlenden Erzählwunsch?",
+      "answer": "Akzeptiere ihn; biete höchstens eine freiwillige Alternative an."
+    },
+    {
+      "prompt": "Woran misst du den Erfolg eines Gesprächstrainings?",
+      "answer": "An deinem respektvollen Verhalten, nicht an der Menge der Informationen oder Gesprächsminuten."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
