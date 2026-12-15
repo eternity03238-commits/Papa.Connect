@@ -5,7 +5,7 @@
   "title": "Wut verstehen",
   "status": "in_review",
   "review_status": "needs_expert_review",
-  "critical": false,
+  "critical": true,
   "challenge": false,
   "skill_tags": [
     "emotional_safety",
@@ -37,11 +37,11 @@
     },
     {
       "id": "partial",
-      "text": "Ja, die sind bestimmt alle blöd. Lass ruhig alles an ihnen aus.",
+      "text": "Das klingt echt ärgerlich. Erzähl ruhig, was dich gerade so nervt.",
       "quality": "partial",
-      "feedback": "Du bestätigst pauschale Abwertungen und unterstellst den anderen Motive. Verständnis für Wut braucht keine Zustimmung zu Beschimpfungen.",
-      "intent": "Ich möchte auf der Seite meines Kindes stehen.",
-      "may_land_as": "Wenn ich wütend bin, darf ich andere fertig machen."
+      "feedback": "Du erkennst den Ärger an und lädst zum Erzählen ein, ohne andere abzuwerten. Da bereits Beschimpfungen gefallen sind, fehlt noch eine klare Grenze: Zuhören ja, Beleidigungen nein.",
+      "intent": "Ich möchte dem Ärger Raum geben.",
+      "may_land_as": "Ich darf erzählen, wie wütend ich bin."
     }
   ],
   "free_task": {
@@ -105,6 +105,12 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review PR #22: Sicherheitsbezug, Formulierung oder Längenbalance redaktionell korrigiert; Fachprüfung offen."
     }
-  ]
+  ],
+  "safety_ref": "anger"
 }
