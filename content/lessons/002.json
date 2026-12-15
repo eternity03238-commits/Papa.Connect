@@ -30,7 +30,7 @@
     },
     {
       "id": "takeover",
-      "text": "Dann schreibe ich dir jeden Abend, was du einpacken musst.",
+      "text": "Dann schreibe ich dir jeden Abend genau, was du einpacken musst.",
       "quality": "partial",
       "feedback": "Ein Erinnerungsangebot kann vorübergehend helfen. Hier übernimmst du aber ungefragt die Planung, statt herauszufinden, welche Hilfe das Kind selbst nutzen könnte.",
       "intent": "Ich möchte das Vergessen verhindern.",
@@ -38,7 +38,7 @@
     },
     {
       "id": "strategy",
-      "text": "Mathe können und ans Heft denken sind zwei Dinge. Was würde dir helfen?",
+      "text": "Mathe können und ans Heft denken sind zwei Dinge. Was hilft dir?",
       "quality": "helpful",
       "feedback": "Du trennst zwei Fähigkeiten und fragst nach einer passenden Unterstützung. So könnt ihr eine kleine Organisationsstrategie entwickeln, ohne das Kind abzuwerten.",
       "intent": "Ich möchte eine konkrete Schwierigkeit verstehen.",
