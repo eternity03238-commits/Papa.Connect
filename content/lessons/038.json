@@ -1,0 +1,110 @@
+{
+  "id": 38,
+  "version": 2,
+  "world": 4,
+  "title": "Ein Ritual entwickeln",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact",
+    "development_autonomy"
+  ],
+  "objectives": [
+    "Ein freiwilliges, veränderbares Kontaktritual gemeinsam planen."
+  ],
+  "scenario": {
+    "context": "Ihr habt versucht, jeden Abend zu telefonieren. Das Kind möchte weniger feste Termine.",
+    "child_line": "Jeden Abend telefonieren ist mir zu viel."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Verstanden. Wollen wir einen neuen Rhythmus oder spontane Grüße ausprobieren?",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Rückmeldung ernst und öffnest mehrere Möglichkeiten. Eine neue Vereinbarung kann später erneut angepasst werden.",
+      "intent": "Ich möchte ein Ritual finden, das für uns beide passt.",
+      "may_land_as": "Ich darf sagen, wenn sich unsere Gewohnheit ändern soll."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Wir haben das so vereinbart, also gehört das jetzt eben zu deinem Tagesablauf.",
+      "quality": "unhelpful",
+      "feedback": "Du behandelst ein Kontaktritual als unveränderliche Pflicht. Eine frühere Vereinbarung darf überprüft werden, wenn sie nicht mehr passt.",
+      "intent": "Ich möchte Verlässlichkeit erhalten.",
+      "may_land_as": "Ich kann nicht mehr sagen, dass es mir zu viel ist."
+    },
+    {
+      "id": "partial",
+      "text": "Dann telefonieren wir nur noch jeden zweiten Abend, das müsste doch reichen.",
+      "quality": "partial",
+      "feedback": "Du reduzierst die Häufigkeit, legst den neuen Rhythmus aber allein fest. Vielleicht passt eine ganz andere Kontaktform besser.",
+      "intent": "Ich möchte eine praktikable Lösung finden.",
+      "may_land_as": "Papa bestimmt weiterhin, wann ich Zeit haben muss."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind schlägt einen kurzen gemeinsamen Spieleabend am Wochenende vor. Reagiere ohne zusätzlich tägliche Anrufe zu verlangen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klingt gut, probieren wir das aus."
+      },
+      {
+        "style": "direkt",
+        "text": "Dann schauen wir am Wochenende, ob es für uns beide passt."
+      },
+      {
+        "style": "empathisch",
+        "text": "Die Idee gefällt mir. Wir können sie testen und ändern, wenn sie nicht mehr passt."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Verhandelt ein veränderbares Kontaktritual ohne Zwang.",
+        "levels": {
+          "0": "Besteht auf dem alten Rhythmus oder macht Schuldgefühle.",
+          "1": "Ändert die Frequenz einseitig.",
+          "2": "Sucht gemeinsam eine passende Form und erlaubt spätere Änderungen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein vereinbarter kurzer Sonntagsanruf passt wegen eines Ausflugs nicht.",
+    "prompt": "Wie bleibst du verlässlich und flexibel?",
+    "model_answer": "Viel Spaß beim Ausflug. Wir können heute aussetzen oder später sprechen, wenn es passt."
+  },
+  "mission": {
+    "text": "Entwirf eine flexible Kontaktidee und eine Ausweichmöglichkeit. Frage nur bei einer passenden Gelegenheit nach Interesse.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was bedeutet Verlässlichkeit für mich? Wie kann sie ohne starre Kontaktpflicht aussehen?"
+  },
+  "recall": [
+    {
+      "prompt": "Woran erkennst du ein freiwilliges Ritual?",
+      "answer": "Beide können die Form mitbestimmen, aussetzen und sie später verändern."
+    },
+    {
+      "prompt": "Was tust du, wenn ein Kontaktrhythmus nicht mehr passt?",
+      "answer": "Nimm die Rückmeldung an und besprecht andere Möglichkeiten."
+    },
+    {
+      "prompt": "Ist ein täglicher Anruf notwendig für Verlässlichkeit?",
+      "answer": "Nein, Verlässlichkeit heißt vor allem, Zusagen einzuhalten und Änderungen ehrlich mitzuteilen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

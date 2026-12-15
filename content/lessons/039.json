@@ -1,0 +1,109 @@
+{
+  "id": 39,
+  "version": 2,
+  "world": 4,
+  "title": "Das schöne Gesprächsende",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact"
+  ],
+  "objectives": [
+    "Kontakt mit einer kurzen freundlichen Verabschiedung ohne Schuld oder Ersatzverpflichtung abschließen."
+  ],
+  "scenario": {
+    "context": "Das Gespräch war ruhig. Das Kind möchte auflegen.",
+    "child_line": "Ich leg jetzt auf."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Schon wieder? Wir haben kaum gesprochen, du kannst doch noch kurz bleiben.",
+      "quality": "unhelpful",
+      "feedback": "Du stellst das Gesprächsende infrage und machst die bisherige Dauer zum Problem. Das Kind könnte sich für deinen Wunsch nach mehr Zeit verantwortlich fühlen.",
+      "intent": "Ich möchte noch etwas länger verbunden bleiben.",
+      "may_land_as": "Ich muss bleiben, damit Papa nicht enttäuscht ist."
+    },
+    {
+      "id": "helpful",
+      "text": "Alles klar. Schön, dass wir gesprochen haben. Hab einen guten Abend!",
+      "quality": "helpful",
+      "feedback": "Du würdigst den Kontakt und respektierst das geäußerte Ende. Eine neue Frage oder Zusage ist nicht nötig.",
+      "intent": "Ich möchte den Moment freundlich abschließen.",
+      "may_land_as": "Ich darf das Gespräch beenden, ohne etwas nachholen zu müssen."
+    },
+    {
+      "id": "partial",
+      "text": "Okay, dann erwarte ich aber, dass du dich morgen von dir aus meldest.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst das Auflegen, verlangst aber eine Gegenleistung. Der freundliche Abschluss sollte nicht an einen neuen Kontaktauftrag geknüpft sein.",
+      "intent": "Ich möchte nicht immer derjenige sein, der anruft.",
+      "may_land_as": "Ich schulde Papa jetzt den nächsten Anruf."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt nur noch „Tschüss“. Antworte in einem Satz ohne neue Frage.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Tschüss, mach's gut!"
+      },
+      {
+        "style": "direkt",
+        "text": "Schön, dich gehört zu haben. Bis dann!"
+      },
+      {
+        "style": "empathisch",
+        "text": "Hab noch einen schönen Abend."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Beendet freundlich ohne Auskunfts- oder Ersatzpflicht.",
+        "levels": {
+          "0": "Drängt auf längeres Gespräch oder macht einen Vorwurf.",
+          "1": "Beendet, fordert aber einen späteren Anruf.",
+          "2": "Akzeptiert das Ende und verabschiedet sich zugewandt."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Anruf endet wegen eines niedrigen Akkustands nach einer Minute.",
+    "prompt": "Wie verabschiedest du dich ohne Diskussion?",
+    "model_answer": "Alles klar, lade dein Handy in Ruhe. Bis ein anderes Mal!"
+  },
+  "mission": {
+    "text": "Übe einen kurzen Abschlusssatz, der nichts einfordert. Nutze ihn bei einer passenden Gelegenheit oder sprich ihn fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was löst ein abruptes Ende bei mir aus? Welchen Satz möchte ich stattdessen nutzen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was gehört nicht in eine freundliche Verabschiedung?",
+      "answer": "Vorwurf, zusätzliche Frage oder Forderung nach einem Ersatzanruf."
+    },
+    {
+      "prompt": "Wie drückst du Freude über einen kurzen Kontakt aus?",
+      "answer": "Schön, dass wir uns kurz gehört haben."
+    },
+    {
+      "prompt": "Warum ist ein freies Gesprächsende wichtig?",
+      "answer": "Es lässt dem Kind Kontrolle über seine aktuelle Kontaktbereitschaft."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
