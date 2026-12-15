@@ -1,0 +1,109 @@
+{
+  "id": 63,
+  "version": 2,
+  "world": 7,
+  "title": "Anstrengung und Ergebnis",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Unterscheidet Aufwand, Strategie und Ergebnis."
+  ],
+  "scenario": {
+    "context": "Das Kind hat gelernt, aber eine schlechtere Note als erwartet erhalten.",
+    "child_line": "Ich hab viel gelernt und trotzdem nur eine Vier."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Dann hast du wohl nicht richtig gelernt, sonst wäre die Note besser.",
+      "quality": "unhelpful",
+      "feedback": "Du schließt aus dem Ergebnis unbelegt auf eine falsche Vorbereitung.",
+      "intent": "Ich möchte wirksames Lernen fördern.",
+      "may_land_as": "Papa glaubt mir nicht, dass ich gelernt habe."
+    },
+    {
+      "id": "helpful",
+      "text": "Das ist frustrierend. Was hat dir beim Lernen geholfen?",
+      "quality": "helpful",
+      "feedback": "Du erkennst Enttäuschung an und erkundest die Strategie.",
+      "intent": "Ich möchte Aufwand und Strategie verstehen.",
+      "may_land_as": "Meine Anstrengung wird ernst genommen."
+    },
+    {
+      "id": "partial",
+      "text": "Immerhin hast du dich bemüht, beim nächsten Mal wird es bestimmt besser.",
+      "quality": "partial",
+      "feedback": "Du würdigst Aufwand, versprichst aber einen ungewissen Erfolg.",
+      "intent": "Ich möchte Hoffnung geben.",
+      "may_land_as": "Ich soll beim nächsten Mal besser sein."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind hat viel gelesen, konnte aber Aufgaben nicht selbst lösen. Biete einen kleinen nächsten Schritt an.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Wollen wir eine Aufgabe ohne Vorlage ausprobieren?"
+      },
+      {
+        "style": "direkt",
+        "text": "Lesen und selbst lösen sind verschieden. Möchtest du eine Aufgabe üben?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Du hast Zeit investiert. Vielleicht hilft dir ein anderer Übungsweg; wollen wir einen testen?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Unterscheidet Aufwand, Strategie und Ergebnis.",
+        "levels": {
+          "0": "Unterstellt fehlenden Fleiß oder verspricht Erfolg.",
+          "1": "Lobt Aufwand ohne Bezug zur Strategie.",
+          "2": "Erkennt Aufwand an und bietet passend zur Schwierigkeit Hilfe an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind trainiert einen Sportwurf häufig, trifft aber selten.",
+    "prompt": "Wie erkundest du die Strategie ohne Vorwurf?",
+    "model_answer": "Was hast du beim Üben ausprobiert? Möchtest du eine andere Technik testen?"
+  },
+  "mission": {
+    "text": "Übe, Aufwand anzuerkennen, ohne Erfolg zu versprechen; real nur bei erwünschtem Gespräch.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann schließe ich von Ergebnissen auf Fleiß?"
+  },
+  "recall": [
+    {
+      "prompt": "Garantiert Anstrengung eine gute Note?",
+      "answer": "Nein, auch Strategie, Aufgaben und Bedingungen zählen."
+    },
+    {
+      "prompt": "Was ist bei einem unpassenden Lernweg hilfreich?",
+      "answer": "Einen anderen Weg konkret ausprobieren."
+    },
+    {
+      "prompt": "Warum ist ein Vorwurf nach schlechter Note problematisch?",
+      "answer": "Er unterstellt eine Ursache, bevor sie bekannt ist."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
