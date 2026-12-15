@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Ja, aber da liegen noch Sachen, das nenne ich nicht richtig aufgeräumt.",
       "quality": "unhelpful",
-      "feedback": "Du entwertest die gesamte Arbeit wegen eines Rests.",
+      "feedback": "Du erklärst die gesamte Aufräumarbeit wegen verbliebener Dinge für unzureichend. Nenne zunächst, was erledigt wurde, und beschreibe anschließend nur die notwendige Restaufgabe.",
       "intent": "Ich möchte den Rest erledigt wissen.",
       "may_land_as": "Was ich gemacht habe, zählt nicht."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Gut gemacht, aber den Boden machst du auch noch, dann ist es wirklich schön.",
       "quality": "partial",
-      "feedback": "Du relativierst Anerkennung direkt mit weiterer Arbeit.",
+      "feedback": "Du beginnst mit Lob, machst dessen Gültigkeit aber sofort von weiterer Arbeit abhängig. Trenne den Dank für das Aufräumen von der Bitte, den Durchgang freizumachen.",
       "intent": "Ich möchte Lob und Korrektur verbinden.",
       "may_land_as": "Es ist erst gut, wenn ich mehr mache."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Du hast die Bücher und Spiele weggeräumt. Danke dafür.",
       "quality": "helpful",
-      "feedback": "Du lässt die Anerkennung stehen. Eine notwendige Bitte kann separat folgen.",
+      "feedback": "Du benennst die weggeräumten Bücher und Spiele, ohne die Anerkennung durch ein Aber zu entwerten. Falls der Durchgang frei sein muss, formuliere anschließend eine getrennte sachliche Bitte mit Grund.",
       "intent": "Ich möchte die erledigte Arbeit würdigen.",
       "may_land_as": "Papa sieht, was schon geschafft ist."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Trennt Anerkennung und notwendige Korrektur.",
+        "criterion": "Trennt konkrete Anerkennung der erledigten Arbeit von einer sachlich notwendigen, klar begründeten Restaufgabe.",
         "levels": {
-          "0": "Entwertet erledigte Arbeit.",
-          "1": "Lobt und relativiert sofort.",
-          "2": "Würdigt konkret und benennt die notwendige Restaufgabe sachlich."
+          "0": "Entwertet die gesamte Arbeit wegen eines verbliebenen Details oder greift das Kind persönlich an.",
+          "1": "Lobt allgemein, relativiert das Lob jedoch unmittelbar durch eine weitere Forderung oder lässt die notwendige Sicherheitsaufgabe unklar.",
+          "2": "Benennt das bereits Erledigte konkret und formuliert die notwendige Bitte zum freien Durchgang getrennt und ohne Abwertung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }
