@@ -1,0 +1,109 @@
+{
+  "id": 98,
+  "version": 2,
+  "world": 10,
+  "title": "Feedback annehmen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Akzeptiert konkretes Feedback und ändert beobachtbares Verhalten."
+  ],
+  "scenario": {
+    "context": "Das Kind hat dir schon einmal gesagt, dass es einen bestimmten Kosenamen nicht mehr mag.",
+    "child_line": "Ich mag es nicht, wenn du mich Kleiner nennst."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Ach komm, für mich bleibst du immer mein Kleiner, gewöhn dich daran.",
+      "quality": "unhelpful",
+      "feedback": "Du stellst deine Gewohnheit über die ausdrücklich geäußerte Grenze.",
+      "intent": "Ich möchte Zuneigung ausdrücken.",
+      "may_land_as": "Meine Grenze zählt nicht."
+    },
+    {
+      "id": "helpful",
+      "text": "Okay, danke fürs Sagen. Dann nenne ich dich nicht mehr so.",
+      "quality": "helpful",
+      "feedback": "Du nimmst das Feedback ohne Diskussion an und benennst die Änderung.",
+      "intent": "Ich möchte deine Anrede respektieren.",
+      "may_land_as": "Ich darf entscheiden, wie ich angesprochen werden möchte."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, dann sage ich das vor deinen Freunden künftig einfach nicht mehr.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst die Grenze nur vor anderen Menschen, nicht grundsätzlich.",
+      "intent": "Ich möchte Peinlichkeit vor anderen vermeiden.",
+      "may_land_as": "Ich darf es nur vor Freunden nicht mögen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du nutzt den Namen versehentlich noch einmal und bemerkst es selbst. Korrigiere dich kurz.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Sorry, ich meinte deinen Namen."
+      },
+      {
+        "style": "direkt",
+        "text": "Entschuldige, das war die alte Gewohnheit. Ich ändere das."
+      },
+      {
+        "style": "empathisch",
+        "text": "Da ist mir der Name wieder rausgerutscht. Ich verwende deinen richtigen Namen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Akzeptiert konkretes Feedback und ändert beobachtbares Verhalten.",
+        "levels": {
+          "0": "Diskutiert die Grenze weg oder verspottet sie.",
+          "1": "Akzeptiert die Grenze nur teilweise.",
+          "2": "Nimmt Rückmeldung an und korrigiert die konkrete Anrede."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind sagt, dass es deine Schulfragen am Abend nerven.",
+    "prompt": "Wie nimmst du das Feedback an?",
+    "model_answer": "Danke, dass du es sagst. Ich lasse die Schulfragen heute weg."
+  },
+  "mission": {
+    "text": "Übe, auf fiktives Feedback mit einem Dank und einer konkreten Änderung zu antworten.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Bei welchem Feedback werde ich schnell defensiv?"
+  },
+  "recall": [
+    {
+      "prompt": "Muss das Kind die Grenze einer Anrede erklären?",
+      "answer": "Nein, eine klare harmlose persönliche Grenze reicht."
+    },
+    {
+      "prompt": "Was gehört nach einer angenommenen Rückmeldung dazu?",
+      "answer": "Eine konkrete Verhaltensänderung."
+    },
+    {
+      "prompt": "Wie reagierst du auf einen versehentlichen Rückfall?",
+      "answer": "Kurz korrigieren, ohne erneute Diskussion oder Vergebungsforderung."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

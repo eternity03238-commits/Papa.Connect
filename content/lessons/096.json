@@ -1,0 +1,109 @@
+{
+  "id": 96,
+  "version": 2,
+  "world": 10,
+  "title": "Unaufgeforderte Wertschätzung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact"
+  ],
+  "objectives": [
+    "Lässt Wertschätzung ohne Gegenleistung stehen."
+  ],
+  "scenario": {
+    "context": "Du hast ein Foto von einem gemeinsamen Ausflug geschickt. Das Kind fragt nach dem Anlass.",
+    "child_line": "Warum schickst du mir das Foto?"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Damit du mal wieder daran denkst, wie schön du es bei mir hast.",
+      "quality": "unhelpful",
+      "feedback": "Du nutzt die Erinnerung als Argument für die Qualität des Besuchs.",
+      "intent": "Ich möchte an gemeinsame Erlebnisse erinnern.",
+      "may_land_as": "Ich soll zeigen, dass ich es bei Papa schön finde."
+    },
+    {
+      "id": "partial",
+      "text": "Ich dachte, du schickst mir dann vielleicht auch mal ein Foto von dir.",
+      "quality": "partial",
+      "feedback": "Du machst aus dem Gruß eine verdeckte Bitte um Gegenleistung.",
+      "intent": "Ich wünsche mir ebenfalls Nachrichten.",
+      "may_land_as": "Ich schulde Papa jetzt ein Foto."
+    },
+    {
+      "id": "helpful",
+      "text": "Ich musste an unseren Ausflug denken. Wollte dir einfach einen Gruß schicken.",
+      "quality": "helpful",
+      "feedback": "Du erklärst die Freude an der Erinnerung ohne Antworterwartung.",
+      "intent": "Ich möchte einen freundlichen Moment teilen.",
+      "may_land_as": "Der Gruß ist einfach ein Gruß."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind antwortet nicht auf deine Nachricht. Formuliere für dich eine Reaktion, die keine weitere Nachricht erfordert.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich lasse den Gruß stehen."
+      },
+      {
+        "style": "direkt",
+        "text": "Es war kein Auftrag, also brauche ich keine Antwort."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich habe etwas Schönes geteilt und kann jetzt einfach mit meinem Tag weitermachen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Lässt Wertschätzung ohne Gegenleistung stehen.",
+        "levels": {
+          "0": "Fordert Antwort, Foto oder Kontakt.",
+          "1": "Sendet freundlichen Gruß mit versteckter Erwartung.",
+          "2": "Teilt Zuneigung ohne Antwortpflicht und akzeptiert Schweigen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du möchtest ein lustiges Bild zu einem gemeinsamen Hobby schicken.",
+    "prompt": "Wie formulierst du einen druckarmen Gruß?",
+    "model_answer": "Das hätte dir gefallen können. Hab einen schönen Nachmittag!"
+  },
+  "mission": {
+    "text": "Entwirf einen kurzen Gruß ohne Frage oder Erwartung. Versende ihn nur bei passender Gelegenheit.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Gegenleistung erwarte ich manchmal insgeheim?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist unaufgeforderte Wertschätzung?",
+      "answer": "Ein freundlicher Ausdruck von Zuneigung oder Anerkennung ohne erwartete Gegenleistung."
+    },
+    {
+      "prompt": "Was bedeutet ausbleibende Antwort?",
+      "answer": "Sie erlaubt keinen sicheren Schluss über die Beziehung."
+    },
+    {
+      "prompt": "Was vermeidest du bei einem spontanen Gruß?",
+      "answer": "Nachfragen aus Ungeduld, Vergleiche und Kontaktforderungen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

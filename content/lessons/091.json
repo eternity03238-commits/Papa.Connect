@@ -1,0 +1,109 @@
+{
+  "id": 91,
+  "version": 2,
+  "world": 10,
+  "title": "Mein Vater-Leitbild",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Beschreibt Werte als eigene beobachtbare Handlungen."
+  ],
+  "scenario": {
+    "context": "Das Kind fragt nach deinen Werten, nachdem ihr über Regeln gesprochen habt.",
+    "child_line": "Was ist dir eigentlich wichtig, Papa?"
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Mir ist wichtig, dir zuzuhören, fair zu bleiben und dich zu unterstützen.",
+      "quality": "helpful",
+      "feedback": "Du beschreibst Werte anhand eigener beeinflussbarer Verhaltensweisen.",
+      "intent": "Ich möchte meine eigene Haltung beschreiben.",
+      "may_land_as": "Papa übernimmt Verantwortung für seinen Umgang."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Mir ist wichtig, dass du erfolgreich bist und später auf mich hören kannst.",
+      "quality": "unhelpful",
+      "feedback": "Du beschreibst gewünschte Leistungen und Gehorsam des Kindes statt eigener Verantwortung.",
+      "intent": "Ich möchte meinem Kind eine Richtung geben.",
+      "may_land_as": "Ich muss erfolgreich sein und gehorchen."
+    },
+    {
+      "id": "partial",
+      "text": "Mir ist wichtig, dass wir uns gut verstehen und du mir möglichst viel erzählst.",
+      "quality": "partial",
+      "feedback": "Du benennst Verbindung, knüpfst sie aber an die Offenheit des Kindes.",
+      "intent": "Ich wünsche mir eine enge Beziehung.",
+      "may_land_as": "Ich muss viel erzählen, damit es gut zwischen uns ist."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt, was du machst, wenn du selbst einen Fehler machst. Antworte mit einem konkreten eigenen Grundsatz.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich versuche, den Fehler zuzugeben."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich entschuldige mich und versuche es beim nächsten Mal anders."
+      },
+      {
+        "style": "empathisch",
+        "text": "Mir ist wichtig, Verantwortung zu übernehmen, auch wenn mir das manchmal schwerfällt."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Beschreibt Werte als eigene beobachtbare Handlungen.",
+        "levels": {
+          "0": "Macht Leistung oder Gehorsam des Kindes zum Leitbild.",
+          "1": "Benennt Beziehung, verlangt aber eine Reaktion des Kindes.",
+          "2": "Formuliert eigenes respektvolles und verlässliches Verhalten."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du möchtest ein persönliches Leitbild für schwierige Notengespräche entwickeln.",
+    "prompt": "Welche eigene Handlung nimmst du dir vor?",
+    "model_answer": "Ich frage erst nach der Sicht des Kindes, bevor ich meine Erwartungen anspreche."
+  },
+  "mission": {
+    "text": "Schreibe drei Grundsätze auf, die nur dein eigenes Verhalten betreffen.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welcher Wert soll mein nächstes Gespräch leiten?"
+  },
+  "recall": [
+    {
+      "prompt": "Was gehört in ein Vater-Leitbild?",
+      "answer": "Eigene Werte und konkrete Handlungen, keine Forderungen an das Kind."
+    },
+    {
+      "prompt": "Wie wird Respekt beobachtbar?",
+      "answer": "Zum Beispiel zuhören, nicht abwerten und Korrekturen annehmen."
+    },
+    {
+      "prompt": "Was ist kein persönliches Lernziel?",
+      "answer": "Dass das Kind künftig mehr erzählt oder häufiger anruft."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

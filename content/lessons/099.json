@@ -1,0 +1,109 @@
+{
+  "id": 99,
+  "version": 2,
+  "world": 10,
+  "title": "Mein 30-Tage-Plan",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact"
+  ],
+  "objectives": [
+    "Formuliert eine Gewohnheit, die ausschließlich den Erwachsenen betrifft."
+  ],
+  "scenario": {
+    "context": "Du möchtest regelmäßigen Kontakt und hast dir tägliche Anrufe vorgenommen.",
+    "child_line": "Du musst nicht jeden Tag anrufen, Papa."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Aber jeden Tag fünf Minuten sind wirklich das Mindeste für unsere Beziehung.",
+      "quality": "unhelpful",
+      "feedback": "Du machst eine Kontaktfrequenz zur Bedingung für die Beziehung.",
+      "intent": "Ich möchte Verbindung aufrechterhalten.",
+      "may_land_as": "Ich muss täglich reden, damit die Beziehung stimmt."
+    },
+    {
+      "id": "partial",
+      "text": "Dann rufe ich nur noch zweimal die Woche an, das solltest du schaffen.",
+      "quality": "partial",
+      "feedback": "Du passt die Frequenz an, behältst aber eine einseitige Pflicht bei.",
+      "intent": "Ich möchte einen geringeren Aufwand vereinbaren.",
+      "may_land_as": "Ich muss wenigstens zweimal wöchentlich Zeit haben."
+    },
+    {
+      "id": "helpful",
+      "text": "Verstanden. Ich übe, Kontakt anzubieten, ohne tägliche Anrufe einzuplanen.",
+      "quality": "helpful",
+      "feedback": "Du änderst das eigene Verhalten und lässt die Kontaktform gemeinsam gestaltbar.",
+      "intent": "Ich möchte eine druckarme Gewohnheit entwickeln.",
+      "may_land_as": "Papa übt an sich selbst, nicht an meiner Verfügbarkeit."
+    }
+  ],
+  "free_task": {
+    "prompt": "Formuliere ein 30-Tage-Ziel, das allein von deinem Verhalten abhängt.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich prüfe vor Anrufen, ob der Zeitpunkt passt."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich unterbreche bei freiwilligen Gesprächen andere Tätigkeiten."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich reflektiere regelmäßig, ob meine Grüße ohne Erwartung bleiben."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Formuliert eine Gewohnheit, die ausschließlich den Erwachsenen betrifft.",
+        "levels": {
+          "0": "Setzt Kontaktzahl oder Offenheit des Kindes als Ziel.",
+          "1": "Nennt ein eigenes Ziel mit versteckter Erwartung an das Kind.",
+          "2": "Nennt eine überprüfbare eigene Handlung ohne Reaktionsvorgabe."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du möchtest weniger Notendruck erzeugen.",
+    "prompt": "Welches eigene Verhalten kannst du 30 Tage lang üben?",
+    "model_answer": "Ich frage bei einer freiwillig mitgeteilten Note zuerst nach der Sicht des Kindes und verzichte auf Unterstellungen."
+  },
+  "mission": {
+    "text": "Wähle eine kleine eigene Gewohnheit, reflektiere sie regelmäßig und passe sie bei Bedarf an. Kein zusätzlicher Kontakt nötig.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche eigene Handlung kann ich verlässlich üben?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist ein gutes 30-Tage-Ziel?",
+      "answer": "Eine kleine beobachtbare Handlung, die du selbst beeinflussen kannst."
+    },
+    {
+      "prompt": "Was gehört nicht in eine Zielmessung?",
+      "answer": "Wie oft das Kind anruft, wie viel es erzählt oder welche Note es erhält."
+    },
+    {
+      "prompt": "Wie gehst du mit einem ausgelassenen Tag um?",
+      "answer": "Ohne Strafe zurückkehren, bei Bedarf das Ziel vereinfachen und weiterüben."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
