@@ -21,7 +21,7 @@
   "options": [
     {
       "id": "helpful",
-      "text": "Verstanden. Wollen wir einen anderen Rhythmus oder lieber spontane kurze Grüße ausprobieren?",
+      "text": "Verstanden. Wollen wir einen neuen Rhythmus oder spontane Grüße ausprobieren?",
       "quality": "helpful",
       "feedback": "Du nimmst die Rückmeldung ernst und öffnest mehrere Möglichkeiten. Eine neue Vereinbarung kann später erneut angepasst werden.",
       "intent": "Ich möchte ein Ritual finden, das für uns beide passt.",
