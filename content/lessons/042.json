@@ -1,0 +1,110 @@
+{
+  "id": 42,
+  "version": 2,
+  "world": 5,
+  "title": "Angst ernst nehmen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "development_autonomy"
+  ],
+  "objectives": [
+    "Eine Angst ernst nehmen, ohne befürchtete Ereignisse als sicher darzustellen."
+  ],
+  "scenario": {
+    "context": "Vor einer Klassenfahrt klingt das Kind besorgt.",
+    "child_line": "Ich hab Angst vor der Klassenfahrt."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Da brauchst du doch keine Angst zu haben, alle anderen fahren auch mit.",
+      "quality": "unhelpful",
+      "feedback": "Du vergleichst das Kind mit anderen und stellst seine Sorge als unbegründet dar. Die konkrete Befürchtung bleibt unbekannt.",
+      "intent": "Ich möchte Mut machen.",
+      "may_land_as": "Meine Angst ist anscheinend nicht berechtigt."
+    },
+    {
+      "id": "partial",
+      "text": "Dann bleibst du besser gleich zu Hause, wenn du solche Angst davor hast.",
+      "quality": "partial",
+      "feedback": "Du nimmst das Gefühl wahr, entscheidest aber sofort über Vermeidung. Erst sollte klar sein, was die Angst auslöst und welche Unterstützung sinnvoll ist.",
+      "intent": "Ich möchte mein Kind vor Belastung schützen.",
+      "may_land_as": "Wenn ich Angst habe, muss ich wohl aufgeben."
+    },
+    {
+      "id": "helpful",
+      "text": "Was genau macht dir an der Fahrt Sorgen? Magst du es mir erzählen?",
+      "quality": "helpful",
+      "feedback": "Du erkundest die konkrete Sorge, ohne sie kleinzureden oder die Gefahr zu bestätigen. Je nach Antwort könnt ihr eine passende Unterstützung überlegen.",
+      "intent": "Ich möchte die Angst verstehen, bevor ich etwas entscheide.",
+      "may_land_as": "Ich darf sagen, wovor ich Angst habe."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich weiß nicht, ob ich nachts dort schlafen kann.“ Biete eine kleine Unterstützung ohne Erfolgsgarantie an.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Das beschäftigt dich also. Was könnte abends helfen?"
+      },
+      {
+        "style": "direkt",
+        "text": "Wollen wir überlegen, was du mitnehmen kannst, damit du dich wohler fühlst?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Es ist okay, dass dich das verunsichert. Vielleicht besprechen wir mit einer Lehrkraft, was dir nachts helfen könnte."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Erkundet Angst ohne Bagatellisierung oder Katastrophisieren.",
+        "levels": {
+          "0": "Verspottet, verneint oder bestätigt eine unklare Gefahr als sicher.",
+          "1": "Erkennt Angst an, entscheidet aber vorschnell über Vermeidung.",
+          "2": "Erfragt die konkrete Sorge und bietet bedarfsbezogene Hilfe an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind fürchtet ein neues Training, weil es noch niemanden kennt.",
+    "prompt": "Wie bietest du einen kleinen, freiwilligen Vorbereitungsschritt an?",
+    "model_answer": "Wäre es hilfreich, vorher kurz anzuschauen, wo das Training stattfindet?"
+  },
+  "mission": {
+    "text": "Übe eine Antwort auf eine fiktive Angst. Bei einer tatsächlichen Sorge frage zuerst, was daran schwierig ist, statt sofort zu beruhigen.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Ängste kann ich schwer nachvollziehen? Wie kann ich dennoch respektvoll reagieren?"
+  },
+  "recall": [
+    {
+      "prompt": "Bedeutet Angst ernst nehmen, dass die befürchtete Gefahr sicher besteht?",
+      "answer": "Nein. Anerkannt wird das Erleben, nicht automatisch jede Befürchtung."
+    },
+    {
+      "prompt": "Was kommt vor einem Lösungsvorschlag bei Angst?",
+      "answer": "Die konkrete Sorge verstehen und den Unterstützungsbedarf klären."
+    },
+    {
+      "prompt": "Wann ist zusätzliche Unterstützung sinnvoll?",
+      "answer": "Wenn die Sorge anhaltend stark belastet, den Alltag einschränkt oder konkreter Schutzbedarf besteht."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
