@@ -1,0 +1,109 @@
+{
+  "id": 22,
+  "version": 2,
+  "world": 3,
+  "title": "Offene und geschlossene Fragen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation"
+  ],
+  "objectives": [
+    "Offene Fragen für Erlebnisse und geschlossene Fragen für konkrete Absprachen nutzen."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt von einem neuen Spiel, das du nicht kennst.",
+    "child_line": "Ich habe ein neues Spiel ausprobiert."
+  },
+  "options": [
+    {
+      "id": "rapid",
+      "text": "War es gut? Hast du gewonnen? Spielst du es morgen wieder?",
+      "quality": "unhelpful",
+      "feedback": "Drei Ja-Nein-Fragen nacheinander können wie ein Interview wirken. Sie lassen kaum Raum für das Detail, das das Kind selbst spannend findet.",
+      "intent": "Ich möchte schnell etwas über das Spiel erfahren.",
+      "may_land_as": "Ich muss bloß drei Antworten abliefern."
+    },
+    {
+      "id": "open",
+      "text": "Was fandest du daran interessant oder überraschend?",
+      "quality": "helpful",
+      "feedback": "Du bietest zwei konkrete Anknüpfungspunkte, ohne eine Antwort vorzugeben. Geschlossene Fragen bleiben für Absprachen sinnvoll, etwa ob ein bestimmter Zeitpunkt passt.",
+      "intent": "Ich möchte erfahren, was du daran spannend fandest.",
+      "may_land_as": "Ich kann auswählen, was ich erzählen möchte."
+    },
+    {
+      "id": "yesno",
+      "text": "Hat dir das Spiel denn insgesamt richtig gut gefallen?",
+      "quality": "partial",
+      "feedback": "Eine einzelne geschlossene Frage ist überschaubar und kann einen Einstieg erleichtern. Sie öffnet allerdings noch wenig Raum für die besondere Erfahrung.",
+      "intent": "Ich möchte wissen, ob das Spiel Spaß gemacht hat.",
+      "may_land_as": "Ich kann einfach Ja oder Nein sagen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Die Regeln sind anders als beim alten Spiel.“ Stelle eine einzelne Frage, die zum Erklären einlädt.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Was ist an den Regeln anders?"
+      },
+      {
+        "style": "direkt",
+        "text": "Welche neue Regel hat dich überrascht?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Das klingt interessant. Was musste man diesmal anders machen?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Wählt eine zur Gesprächsabsicht passende Frage.",
+        "levels": {
+          "0": "Stellt eine Fragenkette oder legt die Antwort nahe.",
+          "1": "Stellt eine einzelne geschlossene Frage ohne weiteren Raum.",
+          "2": "Stellt einen konkreten, offenen Impuls mit freiwilliger Antwort."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du möchtest erfahren, ob ein geplanter Anruf um 18 Uhr passt.",
+    "prompt": "Formuliere eine passende geschlossene Frage.",
+    "model_answer": "Passt dir heute ein kurzer Anruf um sechs?"
+  },
+  "mission": {
+    "text": "Nutze bei einem freiwilligen Gespräch eine offene Frage und bei einer nötigen Absprache eine kurze geschlossene. Alternativ: übe beide fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Fragen nutze ich aus Gewohnheit? Welche Absicht steckt dahinter?"
+  },
+  "recall": [
+    {
+      "prompt": "Wann ist eine geschlossene Frage sinnvoll?",
+      "answer": "Wenn eine konkrete Information oder Zustimmung für eine Absprache gebraucht wird."
+    },
+    {
+      "prompt": "Was zeichnet eine offene Frage aus?",
+      "answer": "Sie ermöglicht mehr als Ja oder Nein und gibt Raum für eine eigene Antwort."
+    },
+    {
+      "prompt": "Warum sind viele Fragen hintereinander ungünstig?",
+      "answer": "Sie können einen Berichtsdruck erzeugen und lassen wenig Raum für eigene Themen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

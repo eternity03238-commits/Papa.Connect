@@ -1,0 +1,119 @@
+{
+  "id": 25,
+  "version": 2,
+  "world": 3,
+  "title": "Die Warum-Falle",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation",
+    "learning_support"
+  ],
+  "objectives": [
+    "Vorwurfsvolle Ursachenfragen in neutrale Fragen nach Ablauf und Unterstützung umformulieren."
+  ],
+  "scenario": {
+    "context": "Das Kind hat die Hausaufgabe vergessen. Du möchtest wissen, was passiert ist.",
+    "child_line": "Ich hab die Hausaufgabe vergessen."
+  },
+  "options": [
+    {
+      "id": "neutral",
+      "text": "Okay. Wie ist es dazu gekommen? Hast du die Aufgabe nicht notiert?",
+      "quality": "helpful",
+      "feedback": "Du fragst nach dem Ablauf statt nach einem vermeintlichen Charakterfehler. Die zweite Frage bietet eine konkrete Möglichkeit, die das Kind korrigieren kann.",
+      "intent": "Ich möchte verstehen, an welcher Stelle etwas schiefging.",
+      "may_land_as": "Ich kann erklären, was passiert ist, ohne beschuldigt zu werden."
+    },
+    {
+      "id": "accuse",
+      "text": "Warum vergisst du sowas immer? Du weißt doch genau, dass das wichtig ist.",
+      "quality": "unhelpful",
+      "feedback": "Das „immer“ und die rhetorische Warum-Frage machen aus einem einzelnen Ereignis ein Charakterurteil. Eine neutrale Frage kann den tatsächlichen Ablauf klären.",
+      "intent": "Ich möchte, dass Aufgaben zuverlässig erledigt werden.",
+      "may_land_as": "Ich bin offenbar grundsätzlich unzuverlässig."
+    },
+    {
+      "id": "solve",
+      "text": "Dann musst du ab heute jeden Tag sofort nach der Schule alles aufschreiben.",
+      "quality": "partial",
+      "feedback": "Ein fester Zeitpunkt kann nützlich sein, doch du legst die Lösung fest, bevor du weißt, woran es lag. Der nächste Schritt sollte zur konkreten Schwierigkeit passen.",
+      "intent": "Ich möchte das nächste Vergessen vermeiden.",
+      "may_land_as": "Ich bekomme eine neue Regel, ohne dass Papa weiß, was passiert ist."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind antwortet: „Ich hab sie aufgeschrieben, aber mein Heft war in der Schule.“ Frage nach dem nächsten machbaren Schritt, ohne Faulheit zu unterstellen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Wie kommst du jetzt an die Aufgabe?"
+      },
+      {
+        "style": "direkt",
+        "text": "Okay, das Heft war noch dort. Was wäre eine gute Lösung für heute?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Du hattest sie notiert. Möchtest du überlegen, wie du sie trotzdem erledigen kannst?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Fragt nach konkretem Ablauf ohne Charakterurteil.",
+        "levels": {
+          "0": "Nutze Vorwurfsfragen, Verallgemeinerungen oder Unterstellungen.",
+          "1": "Fragt nach der Ursache mit einer bereits festgelegten Erklärung.",
+          "2": "Erkundet den Ablauf neutral und akzeptiert Korrekturen."
+        }
+      },
+      {
+        "dimension": "learning_support",
+        "criterion": "Bietet einen machbaren nächsten Schritt statt Strafandrohung.",
+        "levels": {
+          "0": "Fordert Leistung oder bestraft ohne Ursachenklärung.",
+          "1": "Gibt eine Lösung vor, ohne Wahlmöglichkeit.",
+          "2": "Erfragt oder bietet passende Unterstützung an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind hat den Termin für die Sporttasche verwechselt.",
+    "prompt": "Wie fragst du nach der Ursache, ohne Unzuverlässigkeit zu unterstellen?",
+    "model_answer": "Was hattest du dir für den Termin gemerkt?"
+  },
+  "mission": {
+    "text": "Ersetze eine vorwurfsvolle Warum-Frage durch eine neutrale Frage nach dem Ablauf. Ohne Anlass: übe an einem fiktiven Beispiel.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Warum-Frage stelle ich im Ärger? Wie kann ich sie ohne Vorwurf formulieren?"
+  },
+  "recall": [
+    {
+      "prompt": "Sind Warum-Fragen grundsätzlich schlecht?",
+      "answer": "Nein. Problematisch sind vorwurfsvolle Fragen, die eine Schuld oder einen Charakterfehler voraussetzen."
+    },
+    {
+      "prompt": "Wie fragst du neutral nach einer vergessenen Aufgabe?",
+      "answer": "Wie ist es dazu gekommen? Was ist dabei schiefgelaufen?"
+    },
+    {
+      "prompt": "Warum sollte die Lösung erst nach dem Verstehen folgen?",
+      "answer": "Weil unterschiedliche Ursachen unterschiedliche Unterstützung brauchen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

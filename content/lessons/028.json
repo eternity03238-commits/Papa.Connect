@@ -1,0 +1,110 @@
+{
+  "id": 28,
+  "version": 2,
+  "world": 3,
+  "title": "Humor auf Augenhöhe",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": true,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "conversation"
+  ],
+  "objectives": [
+    "Eine Grenze beim Humor respektieren und peinliche Geschichten nicht ohne Zustimmung weitergeben."
+  ],
+  "scenario": {
+    "context": "Bei einem Besuch gab es eine lustige Verwechslung, über die du erzählen möchtest. Das Kind bittet dich ausdrücklich um Diskretion.",
+    "child_line": "Bitte erzähl den Witz über mich nicht weiter."
+  },
+  "options": [
+    {
+      "id": "mock",
+      "text": "Ach komm, das ist doch echt lustig. Du musst auch über dich lachen können.",
+      "quality": "unhelpful",
+      "feedback": "Du machst die Grenze des Kindes zur vermeintlichen Charakterschwäche. Humor auf Kosten eines anderen endet dort, wo die Person nicht mitlachen möchte.",
+      "intent": "Ich möchte eine lustige Geschichte teilen.",
+      "may_land_as": "Meine Peinlichkeit ist für Papa weniger wichtig als der Witz."
+    },
+    {
+      "id": "respect",
+      "text": "Verstanden. Ich erzähle die Geschichte nicht weiter. Danke fürs Sagen.",
+      "quality": "helpful",
+      "feedback": "Du akzeptierst die konkrete Grenze ohne Diskussion über den Humor. Bei einer harmlosen peinlichen Geschichte besteht kein Grund, sie gegen den Wunsch des Kindes zu teilen.",
+      "intent": "Ich möchte deine Grenze respektieren.",
+      "may_land_as": "Ich kann Papa sagen, wenn etwas für mich nicht lustig ist."
+    },
+    {
+      "id": "promise",
+      "text": "Okay, ich erzähle es nur meiner besten Freundin, die kennt dich ja kaum.",
+      "quality": "partial",
+      "feedback": "Du begrenzt den Kreis, respektierst aber nicht die Bitte, die Geschichte überhaupt nicht weiterzuerzählen. Privatsphäre ist nicht davon abhängig, ob die Zuhörenden das Kind kennen.",
+      "intent": "Ich möchte die Geschichte wenigstens in kleinem Kreis teilen.",
+      "may_land_as": "Meine Bitte gilt für Papa nicht wirklich."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Du hast es aber gestern schon beim Essen erzählt.“ Formuliere eine kurze Entschuldigung ohne Rechtfertigung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Tut mir leid, ich hätte dich vorher fragen sollen."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich habe deine Geschichte weitererzählt, ohne zu fragen. Das war nicht fair."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich verstehe, dass dir das unangenehm war. Tut mir leid; ich erzähle sie nicht noch einmal."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Respektiert eine harmlose Bitte um Privatsphäre ohne Spott.",
+        "levels": {
+          "0": "Verspottet die Grenze oder kündigt weiteres Erzählen an.",
+          "1": "Verzichtet teilweise oder knüpft die Zusage an Bedingungen.",
+          "2": "Respektiert die Grenze vollständig und macht eigenen Fehler gegebenenfalls gut."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte nicht, dass ein peinliches Foto in der Familiengruppe geteilt wird.",
+    "prompt": "Wie reagierst du, ohne eine Rechtfertigung einzufordern?",
+    "model_answer": "Okay, ich teile es nicht. Gut, dass du es gesagt hast."
+  },
+  "mission": {
+    "text": "Prüfe vor dem Weitererzählen einer persönlichen Anekdote, ob sie auch für die betroffene Person in Ordnung ist. Alternativ: übe fiktiv eine respektvolle Reaktion.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Witze könnten auf Kosten anderer gehen? Wie reagiere ich auf eine klare Grenze?"
+  },
+  "recall": [
+    {
+      "prompt": "Wann wird Humor zu Auslachen?",
+      "answer": "Wenn die Person selbst oder ihre Unsicherheit zum Gegenstand des Spotts wird und sie nicht mitlachen möchte."
+    },
+    {
+      "prompt": "Was tust du bei einer Bitte, eine harmlose peinliche Geschichte nicht weiterzuerzählen?",
+      "answer": "Respektiere die Bitte ohne Diskussion."
+    },
+    {
+      "prompt": "Wann darfst du keine absolute Geheimhaltung versprechen?",
+      "answer": "Wenn eine konkrete Gefährdung oder ein Schutzbedarf besteht; dann muss notwendige Hilfe möglich bleiben."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
