@@ -1,0 +1,109 @@
+{
+  "id": 57,
+  "version": 2,
+  "world": 6,
+  "title": "Das zerstörerische Aber",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Trennt Anerkennung und notwendige Korrektur."
+  ],
+  "scenario": {
+    "context": "Das Zimmer wurde freiwillig aufgeräumt; der Durchgang ist noch voll.",
+    "child_line": "Ich hab mein Zimmer aufgeräumt."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Ja, aber da liegen noch Sachen, das nenne ich nicht richtig aufgeräumt.",
+      "quality": "unhelpful",
+      "feedback": "Du entwertest die gesamte Arbeit wegen eines Rests.",
+      "intent": "Ich möchte den Rest erledigt wissen.",
+      "may_land_as": "Was ich gemacht habe, zählt nicht."
+    },
+    {
+      "id": "partial",
+      "text": "Gut gemacht, aber den Boden machst du auch noch, dann ist es wirklich schön.",
+      "quality": "partial",
+      "feedback": "Du relativierst Anerkennung direkt mit weiterer Arbeit.",
+      "intent": "Ich möchte Lob und Korrektur verbinden.",
+      "may_land_as": "Es ist erst gut, wenn ich mehr mache."
+    },
+    {
+      "id": "helpful",
+      "text": "Du hast die Bücher und Spiele weggeräumt. Danke dafür.",
+      "quality": "helpful",
+      "feedback": "Du lässt die Anerkennung stehen. Eine notwendige Bitte kann separat folgen.",
+      "intent": "Ich möchte die erledigte Arbeit würdigen.",
+      "may_land_as": "Papa sieht, was schon geschafft ist."
+    }
+  ],
+  "free_task": {
+    "prompt": "Der Durchgang muss aus Sicherheitsgründen frei sein. Formuliere eine getrennte Bitte.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Danke fürs Aufräumen. Bitte räum noch den Weg zur Tür frei."
+      },
+      {
+        "style": "direkt",
+        "text": "Die Bücher sind weg, danke. Auf dem Weg liegen noch Sachen; kannst du sie zur Seite legen?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich sehe, was du geschafft hast. Damit niemand stolpert, brauchen wir den Durchgang frei."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Trennt Anerkennung und notwendige Korrektur.",
+        "levels": {
+          "0": "Entwertet erledigte Arbeit.",
+          "1": "Lobt und relativiert sofort.",
+          "2": "Würdigt konkret und benennt die notwendige Restaufgabe sachlich."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Eine Hausarbeit ist fertig, das Quellenverzeichnis fehlt.",
+    "prompt": "Wie formulierst du Anerkennung und Ergänzung?",
+    "model_answer": "Du hast den Text fertiggeschrieben. Für die Abgabe fehlt noch das Quellenverzeichnis."
+  },
+  "mission": {
+    "text": "Lass eine Anerkennung ohne unnötigen Verbesserungsvorschlag stehen; alternativ fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann sage ich direkt nach Lob „aber“?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum kann ein Aber Anerkennung relativieren?",
+      "answer": "Es macht sie zum Auftakt der Kritik."
+    },
+    {
+      "prompt": "Ist jede Korrektur nach Lob verboten?",
+      "answer": "Nein, notwendige Anliegen können getrennt formuliert werden."
+    },
+    {
+      "prompt": "Wie trennst du Anerkennung und Bitte?",
+      "answer": "Benenne Gelungenes und anschließend die konkrete notwendige Handlung."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
