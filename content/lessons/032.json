@@ -21,7 +21,7 @@
   "options": [
     {
       "id": "helpful",
-      "text": "Hey, schön dich zu hören! Passt es dir gerade für einen kurzen Anruf?",
+      "text": "Hey, schön dich zu hören! Passt es dir gerade für einen Anruf?",
       "quality": "helpful",
       "feedback": "Du drückst Freude am Kontakt aus und klärst die aktuelle Bereitschaft. Das Kind muss weder eine Leistung noch eine Geschichte vorweisen.",
       "intent": "Ich freue mich über den Kontakt.",
