@@ -1,0 +1,111 @@
+{
+  "id": 20,
+  "version": 2,
+  "world": 2,
+  "title": "Zuhör-Labor – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "listening",
+    "contact",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Ablenkung erkennen, verpasste Informationen korrigieren und einen verlässlichen Gesprächsrahmen anbieten."
+  ],
+  "scenario": {
+    "context": "Du beantwortest am Smartphone eine Arbeitsnachricht, während das Kind über sein Turnier erzählen möchte.",
+    "child_line": "Ich wollte dir noch vom Turnier erzählen, aber du bist beschäftigt."
+  },
+  "options": [
+    {
+      "id": "deny",
+      "text": "Ich bin doch da und höre zu. Erzähl einfach, ich kann beides gleichzeitig.",
+      "quality": "unhelpful",
+      "feedback": "Du weist die wahrgenommene Ablenkung zurück, obwohl du tatsächlich beschäftigt bist. Das Kind müsste seine Geschichte unter unklarer Aufmerksamkeit weitererzählen.",
+      "intent": "Ich möchte den Kontakt trotz Arbeit fortsetzen.",
+      "may_land_as": "Papa will nicht zugeben, dass er gerade nicht richtig zuhört."
+    },
+    {
+      "id": "wait",
+      "text": "Warte noch kurz, ich habe ein paar Nachrichten, dann können wir reden.",
+      "quality": "partial",
+      "feedback": "Du benennst deine Beschäftigung, lässt aber Dauer und Aufmerksamkeit offen. Eine klare, freiwillige Alternative vermeidet das unbestimmte Warten.",
+      "intent": "Ich möchte die Arbeit beenden und dann verfügbar sein.",
+      "may_land_as": "Ich soll warten, bis Papa mit allem fertig ist."
+    },
+    {
+      "id": "choose",
+      "text": "Du hast recht. Ich lege das weg. Hast du noch Lust zu erzählen?",
+      "quality": "helpful",
+      "feedback": "Du erkennst die Ablenkung an und beendest sie. Die Nachfrage respektiert, dass das Kind vielleicht nicht mehr erzählen möchte; bei fehlender Zeit wäre ein konkretes späteres Angebot fair.",
+      "intent": "Ich möchte wieder ungeteilt zuhören.",
+      "may_land_as": "Papa nimmt seine Ablenkung ernst und lässt mir die Wahl."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Nee, jetzt nicht mehr.“ Antworte mit Verantwortung und ohne Ersatzpflicht.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, tut mir leid, dass ich abgelenkt war."
+      },
+      {
+        "style": "direkt",
+        "text": "Verstanden. Wir können ein anderes Mal darüber reden, wenn du möchtest."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich war nicht richtig bei dir, das tut mir leid. Du musst es jetzt nicht erzählen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Respektiert nach einer Störung den aktuellen Kontaktwunsch.",
+        "levels": {
+          "0": "Drängt auf Wiederholung oder Ersatztermin.",
+          "1": "Akzeptiert das Ende, setzt aber eine spätere Pflicht.",
+          "2": "Lässt das Ende und eine freiwillige spätere Möglichkeit offen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du hast einen Teil einer Geschichte verpasst, einen Namen falsch erinnert und das Kind muss gleich gehen.",
+    "prompt": "Formuliere eine kurze Reaktion, die den Fehler korrigiert und das Ende respektiert.",
+    "model_answer": "Entschuldige, ich war abgelenkt und habe den Namen verwechselt. Wir müssen es jetzt nicht klären. Viel Spaß noch!"
+  },
+  "mission": {
+    "text": "Wähle eine Zuhörgewohnheit: Ablenkung vermeiden, Korrektur annehmen oder Pause zulassen. Übe sie bei Gelegenheit oder fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Zuhörgewohnheit möchte ich zuerst verändern? Woran kann ich mein eigenes Verhalten erkennen?"
+  },
+  "recall": [
+    {
+      "prompt": "Wie reparierst du Ablenkung während eines Gesprächs?",
+      "answer": "Benennen, Ablenkung beenden und bei Bedarf konkret nachfragen."
+    },
+    {
+      "prompt": "Was tust du, wenn ein Kind nach einer Unterbrechung nicht weiterreden möchte?",
+      "answer": "Respektiere das, entschuldige dich gegebenenfalls und fordere keine Wiederholung."
+    },
+    {
+      "prompt": "Welche Alternative ist fair, wenn du jetzt nicht aufmerksam zuhören kannst?",
+      "answer": "Einen konkreten späteren Zeitpunkt freiwillig anbieten, statt unaufmerksam weiterzureden."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen."
+    }
+  ]
+}
