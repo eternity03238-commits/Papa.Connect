@@ -22,7 +22,7 @@
   "options": [
     {
       "id": "interest",
-      "text": "Automatisch? Wie funktioniert das? Ich kenne mich damit noch nicht aus.",
+      "text": "Automatisch? Wie funktioniert das? Ich kenne das Spiel kaum.",
       "quality": "helpful",
       "feedback": "Du greifst ein konkretes Wort auf und zeigst echte Neugier, ohne Wissen vorzutäuschen. Das Kind kann erklären, muss dich aber nicht unterrichten, wenn es gerade keine Lust hat.",
       "intent": "Ich möchte etwas über deine Welt erfahren.",
