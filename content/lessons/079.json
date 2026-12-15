@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Verstehe. Du musst mir das nicht gleich glauben. Ich zeige es dir durch mein Verhalten.",
       "quality": "helpful",
-      "feedback": "Du akzeptierst fehlendes Vertrauen und setzt auf eine konkrete beobachtbare Veränderung.",
+      "feedback": "Du akzeptierst fehlendes Vertrauen und setzt auf eine konkrete beobachtbare Veränderung. Wähle eine überprüfbare Änderung, etwa andere Apps während des Anrufs zu schließen, und halte sie ein.",
       "intent": "Ich möchte Veränderung durch Taten zeigen.",
       "may_land_as": "Ich darf abwarten, ob es wirklich anders wird."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Jetzt glaub mir doch endlich, ich kann mich genauso ändern wie jeder andere.",
       "quality": "unhelpful",
-      "feedback": "Du verlangst Vertrauen, statt die bisherigen Erfahrungen anzuerkennen.",
+      "feedback": "Du verlangst Vertrauen, statt die bisherigen Erfahrungen anzuerkennen. Akzeptiere, dass Vertrauen nicht eingefordert werden kann, und zeige Veränderung durch eine konkrete Handlung.",
       "intent": "Ich möchte wieder als verlässlich gelten.",
       "may_land_as": "Ich soll Papa jetzt vertrauen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Tut mir leid, ich verspreche dir, dass mir das garantiert nie wieder passiert.",
       "quality": "partial",
-      "feedback": "Du entschuldigst dich, gibst aber eine absolute Zusage, die schwer überprüfbar ist.",
+      "feedback": "Du entschuldigst dich, gibst aber eine absolute Zusage, die schwer überprüfbar ist. Ersetze das absolute Versprechen durch eine kleine realistische Zusage für künftige freiwillige Anrufe.",
       "intent": "Ich möchte Sicherheit geben.",
       "may_land_as": "Papa macht wieder ein großes Versprechen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Benennt eine realistische Veränderung ohne Vergebungsforderung.",
+        "criterion": "Benennt eine beobachtbare realistische Verhaltensänderung, ohne Vertrauen oder Vergebung einzufordern.",
         "levels": {
-          "0": "Verlangt sofortiges Vertrauen.",
-          "1": "Verspricht absolute Fehlerfreiheit.",
-          "2": "Benennt überprüfbares Verhalten und akzeptiert Zeitbedarf."
+          "0": "Verlangt sofortiges Vertrauen oder macht das Kind für die eigene Veränderung verantwortlich.",
+          "1": "Entschuldigt sich, verspricht aber absolute Fehlerfreiheit oder bleibt ohne konkrete Handlung.",
+          "2": "Nennt beispielsweise einen ablenkungsfreien Anrufrahmen und akzeptiert, dass Vertrauen Zeit braucht."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
