@@ -1,0 +1,109 @@
+{
+  "id": 53,
+  "version": 2,
+  "world": 6,
+  "title": "Lob oder Bewertung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Benennt eine beobachtete hilfreiche Handlung."
+  ],
+  "scenario": {
+    "context": "Das Kind hat einem Mitschüler eine Aufgabe erklärt.",
+    "child_line": "Ich hab meinem Freund beim Lernen geholfen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du bist eben viel intelligenter als die anderen Kinder in deiner Klasse.",
+      "quality": "unhelpful",
+      "feedback": "Du machst Überlegenheit zum Maßstab statt die Hilfe zu würdigen.",
+      "intent": "Ich möchte Stolz zeigen.",
+      "may_land_as": "Ich muss besser als andere sein."
+    },
+    {
+      "id": "helpful",
+      "text": "Du hast dir Zeit zum Erklären genommen. Das finde ich aufmerksam.",
+      "quality": "helpful",
+      "feedback": "Du erkennst die konkrete Handlung an, ohne einen Menschen zu bewerten.",
+      "intent": "Ich möchte deine Handlung wahrnehmen.",
+      "may_land_as": "Papa sieht, was ich getan habe."
+    },
+    {
+      "id": "partial",
+      "text": "Toll, du bist ein richtig guter Mensch, wenn du anderen immer hilfst.",
+      "quality": "partial",
+      "feedback": "Du verknüpfst ein positives Etikett mit ständiger Hilfsbereitschaft.",
+      "intent": "Ich möchte Hilfsbereitschaft fördern.",
+      "may_land_as": "Ich muss immer helfen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind erklärt, dass es ein Bild zur Erklärung genutzt hat. Würdige den Weg.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du hast einen anderen Erklärweg gefunden."
+      },
+      {
+        "style": "direkt",
+        "text": "Das Bild hat ihm beim Verstehen geholfen. Gute Idee."
+      },
+      {
+        "style": "empathisch",
+        "text": "Du hast geschaut, wie er es besser verstehen könnte."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Benennt eine beobachtete hilfreiche Handlung.",
+        "levels": {
+          "0": "Vergleicht oder etikettiert.",
+          "1": "Lobt pauschal.",
+          "2": "Würdigt die tatsächliche Handlung ohne Bedingung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind trägt freiwillig eine Kiste mit.",
+    "prompt": "Wie erkennst du die Hilfe konkret an?",
+    "model_answer": "Du hast die Kiste mitgetragen. Danke dafür."
+  },
+  "mission": {
+    "text": "Würdige eine konkrete hilfreiche Handlung oder übe fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welches Lobwort nutze ich häufig?"
+  },
+  "recall": [
+    {
+      "prompt": "Was macht Anerkennung konkret?",
+      "answer": "Eine tatsächlich beobachtete Handlung benennen."
+    },
+    {
+      "prompt": "Warum ist ein Vergleich unnötig?",
+      "answer": "Er verschiebt den Fokus auf eine Rangordnung."
+    },
+    {
+      "prompt": "Muss ein Kind immer helfen, um wertvoll zu sein?",
+      "answer": "Nein, Zuneigung ist unabhängig von Hilfsbereitschaft."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

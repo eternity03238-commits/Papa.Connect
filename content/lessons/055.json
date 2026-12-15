@@ -1,0 +1,109 @@
+{
+  "id": 55,
+  "version": 2,
+  "world": 6,
+  "title": "Intelligenz und Lernstrategien",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Würdigt einen hilfreichen Strategiewechsel."
+  ],
+  "scenario": {
+    "context": "Eine schwierige Matheaufgabe gelang mithilfe einer Zeichnung.",
+    "child_line": "Ich konnte die Aufgabe erst nach dem Zeichnen lösen."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Die Zeichnung hat dir beim Verstehen geholfen. Gute Strategie.",
+      "quality": "helpful",
+      "feedback": "Du würdigst den passenden Strategiewechsel.",
+      "intent": "Ich möchte einen nützlichen Lernweg anerkennen.",
+      "may_land_as": "Ich darf unterschiedliche Lösungswege nutzen."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Du bist gut in Mathe, eigentlich müsstest du so etwas im Kopf lösen können.",
+      "quality": "unhelpful",
+      "feedback": "Du wertest das tatsächlich hilfreiche Hilfsmittel ab.",
+      "intent": "Ich möchte Fähigkeiten fördern.",
+      "may_land_as": "Hilfsmittel sind ein Zeichen von Schwäche."
+    },
+    {
+      "id": "partial",
+      "text": "Immerhin hast du sie geschafft, nächstes Mal geht es bestimmt schneller.",
+      "quality": "partial",
+      "feedback": "Du erkennst das Ergebnis an, machst aber Tempo zum Ziel.",
+      "intent": "Ich möchte Fortschritt motivieren.",
+      "may_land_as": "Ich soll schneller sein."
+    }
+  ],
+  "free_task": {
+    "prompt": "Zwei andere Wege hatten nicht funktioniert. Würdige die Anpassung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du hast mehrere Wege ausprobiert."
+      },
+      {
+        "style": "direkt",
+        "text": "Als die ersten Wege nicht klappten, hast du etwas anderes versucht."
+      },
+      {
+        "style": "empathisch",
+        "text": "Du hast erkannt, dass eine andere Darstellung dir hilft."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Würdigt einen hilfreichen Strategiewechsel.",
+        "levels": {
+          "0": "Wertet Hilfsmittel ab oder verlangt Tempo.",
+          "1": "Lobt nur Ergebnis oder Aufwand.",
+          "2": "Benennt die hilfreiche Vorgehensweise."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Vokabeln bleiben mit Beispielsätzen besser im Gedächtnis.",
+    "prompt": "Welche Rückmeldung stärkt den Lernweg?",
+    "model_answer": "Du hast gemerkt, dass Beispielsätze dir helfen. Das kannst du gezielt nutzen."
+  },
+  "mission": {
+    "text": "Würdige bei Gelegenheit einen konkreten Strategiewechsel oder übe fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welchen Lernweg halte ich vorschnell für besser?"
+  },
+  "recall": [
+    {
+      "prompt": "Sind Hilfsmittel Zeichen mangelnder Intelligenz?",
+      "answer": "Nein, sie können Verständnis unterstützen."
+    },
+    {
+      "prompt": "Was würdigst du bei einem Strategiewechsel?",
+      "answer": "Das Prüfen und Anpassen des bisherigen Wegs."
+    },
+    {
+      "prompt": "Garantiert Anstrengung Erfolg?",
+      "answer": "Nein, auch Strategie und Bedingungen spielen eine Rolle."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": 54,
+  "version": 2,
+  "world": 6,
+  "title": "Beobachten statt etikettieren",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Benennt eine beobachtbare Strategie."
+  ],
+  "scenario": {
+    "context": "Das Kind hat mit einem Plan einen Treffpunkt gefunden.",
+    "child_line": "Ich habe allein den Weg gefunden."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du bist ein richtiges Naturtalent und wirst dich bestimmt immer zurechtfinden.",
+      "quality": "unhelpful",
+      "feedback": "Du leitest eine feste Eigenschaft und Zukunftserwartung aus einem Erlebnis ab.",
+      "intent": "Ich möchte Begeisterung ausdrücken.",
+      "may_land_as": "Ich muss immer alleine zurechtkommen."
+    },
+    {
+      "id": "partial",
+      "text": "Super, beim nächsten Ausflug kannst du dann gleich uns alle führen.",
+      "quality": "partial",
+      "feedback": "Du machst aus Anerkennung sofort eine neue Aufgabe.",
+      "intent": "Ich möchte Selbstständigkeit fördern.",
+      "may_land_as": "Ich muss beim nächsten Mal führen."
+    },
+    {
+      "id": "helpful",
+      "text": "Du hast den Lageplan genutzt und die Abzweigung selbst gefunden.",
+      "quality": "helpful",
+      "feedback": "Du beschreibst eine wiederholbare Strategie statt eines Etiketts.",
+      "intent": "Ich möchte deinen Weg anerkennen.",
+      "may_land_as": "Papa hat meine Strategie gesehen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind hat sich zuerst verlaufen und dann nachgeschaut. Würdige die Korrektur.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du hast nachgeschaut und dich neu orientiert."
+      },
+      {
+        "style": "direkt",
+        "text": "Du hast deine Richtung selbst korrigiert."
+      },
+      {
+        "style": "empathisch",
+        "text": "Gut, dass du den Plan noch einmal geprüft hast."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Benennt eine beobachtbare Strategie.",
+        "levels": {
+          "0": "Vergibt starre Etiketten.",
+          "1": "Lobt nur das Ergebnis.",
+          "2": "Benennt die Handlung einschließlich sinnvoller Korrektur."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind findet durch Vergleichen die passende Batterie.",
+    "prompt": "Welche Handlung kannst du anerkennen?",
+    "model_answer": "Du hast die Größen verglichen und die passende Batterie gefunden."
+  },
+  "mission": {
+    "text": "Ersetze ein pauschales Etikett durch eine konkrete Beobachtung, auch fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Eigenschaft schreibe ich schnell zu?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist ein Etikett?",
+      "answer": "Eine pauschale Zuschreibung zur Person statt einer Beschreibung ihres Verhaltens."
+    },
+    {
+      "prompt": "Warum ist Selbstkorrektur wertvoll?",
+      "answer": "Sie zeigt eine nutzbare Strategie: prüfen und anpassen."
+    },
+    {
+      "prompt": "Wie vermeidest du eine neue Pflicht nach Lob?",
+      "answer": "Lass die Anerkennung stehen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

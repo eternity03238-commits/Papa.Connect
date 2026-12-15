@@ -1,0 +1,109 @@
+{
+  "id": 60,
+  "version": 2,
+  "world": 6,
+  "title": "Stärken-Labor – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Würdigt konkrete Tests und wahrt Eigenständigkeit."
+  ],
+  "scenario": {
+    "context": "Ein Roboter fährt noch nicht; drei technische Ansätze wurden getestet.",
+    "child_line": "Mein Roboter fährt nicht, aber ich hab schon drei Sachen getestet."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Dann gib ihn mal her, ich zeige dir, wie man das richtig macht und fertig wird.",
+      "quality": "unhelpful",
+      "feedback": "Du übernimmst das Projekt und entwertest bisherige Versuche.",
+      "intent": "Ich möchte das Problem schnell lösen.",
+      "may_land_as": "Papa traut mir die Lösung nicht zu."
+    },
+    {
+      "id": "partial",
+      "text": "Super, dass du so fleißig bist. Dann probier weiter, irgendwann klappt das.",
+      "quality": "partial",
+      "feedback": "Du würdigst Fleiß, gehst aber nicht auf konkrete Tests ein.",
+      "intent": "Ich möchte zum Dranbleiben ermutigen.",
+      "may_land_as": "Ich soll einfach mehr versuchen."
+    },
+    {
+      "id": "helpful",
+      "text": "Ärgerlich, dass er noch nicht fährt. Was hast du schon getestet?",
+      "quality": "helpful",
+      "feedback": "Du erkennst Frust an und interessierst dich für die tatsächlichen Strategien.",
+      "intent": "Ich möchte deine Versuche verstehen.",
+      "may_land_as": "Papa sieht meine Arbeit auch ohne fertiges Ergebnis."
+    }
+  ],
+  "free_task": {
+    "prompt": "Akku, Kabel und Räder wurden geprüft. Würdige die Tests und biete freiwillig Hilfe an.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du hast drei Ursachen geprüft. Soll ich mitdenken?"
+      },
+      {
+        "style": "direkt",
+        "text": "Du hast Akku, Kabel und Räder einzeln getestet. Möchtest du allein weitermachen?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Das war systematisch. Wenn du eine zweite Idee brauchst, helfe ich gerne; das Projekt bleibt deins."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Würdigt konkrete Tests und wahrt Eigenständigkeit.",
+        "levels": {
+          "0": "Wertet Versuche ab oder übernimmt.",
+          "1": "Lobt pauschal oder gibt ungefragt eine Lösung.",
+          "2": "Benennt Tests und bietet freiwillig Unterstützung an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Bild ist misslungen, zwei Techniken wurden erprobt.",
+    "prompt": "Wie verbindest du Anerkennung und Selbstständigkeit?",
+    "model_answer": "Schade, dass es noch nicht so aussieht wie gewünscht. Du hast zwei Techniken ausprobiert. Wenn du Ideen brauchst, sag Bescheid."
+  },
+  "mission": {
+    "text": "Wähle eine beobachtbare Stärke und eine Formulierung ohne Vergleich oder Aber; übe fiktiv oder freiwillig.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Stärken erkenne ich inzwischen leichter?"
+  },
+  "recall": [
+    {
+      "prompt": "Welche Schritte helfen bei einem misslungenen Projekt?",
+      "answer": "Frust ernst nehmen, Versuche wahrnehmen und bei Bedarf Hilfe anbieten."
+    },
+    {
+      "prompt": "Ist ein Fehler automatisch eine Stärke?",
+      "answer": "Nein, erst beobachtbares Prüfen oder Anpassen lässt sich würdigen."
+    },
+    {
+      "prompt": "Was belegt ein abgeschlossenes Stärken-Training?",
+      "answer": "Bearbeitete Aufgaben, nicht die tatsächliche Qualität einer Beziehung."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
