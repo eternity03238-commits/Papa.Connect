@@ -1,0 +1,109 @@
+{
+  "id": 73,
+  "version": 2,
+  "world": 8,
+  "title": "Recht haben oder Beziehung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Unterscheidet unwichtige Differenzen von sachlich nötiger Klärung."
+  ],
+  "scenario": {
+    "context": "Du erinnerst dich anders an einen unwichtigen Wochentag als das Kind.",
+    "child_line": "Das war Dienstag, nicht Mittwoch."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Nein, ich weiß ganz genau, dass du mir Mittwoch gesagt hast. Denk noch mal nach.",
+      "quality": "unhelpful",
+      "feedback": "Du machst ein nebensächliches Detail zu einem Beweisstreit.",
+      "intent": "Ich möchte meine Erinnerung verteidigen.",
+      "may_land_as": "Ich muss beweisen, was ich gesagt habe."
+    },
+    {
+      "id": "partial",
+      "text": "Ist doch völlig egal, welchen Tag du meinst, erzähl einfach weiter.",
+      "quality": "partial",
+      "feedback": "Du lässt den Streit los, wertest aber das korrigierte Detail ab.",
+      "intent": "Ich möchte den Streit beenden.",
+      "may_land_as": "Papa hört nicht richtig hin."
+    },
+    {
+      "id": "helpful",
+      "text": "Ah, Dienstag. Dann habe ich das anders im Kopf. Erzähl weiter.",
+      "quality": "helpful",
+      "feedback": "Du akzeptierst die Korrektur und hältst den Gesprächsfaden offen.",
+      "intent": "Ich möchte das Gespräch verstehen.",
+      "may_land_as": "Ich darf korrigieren, ohne zu streiten."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Datum ist tatsächlich für eine Abholung wichtig. Kläre es ohne Beweisstreit.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Lass uns kurz im Kalender nachsehen."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich bin nicht sicher. Wir prüfen den Termin gemeinsam."
+      },
+      {
+        "style": "empathisch",
+        "text": "Damit die Abholung klappt, schaue ich nach dem vereinbarten Datum, statt zu streiten."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Unterscheidet unwichtige Differenzen von sachlich nötiger Klärung.",
+        "levels": {
+          "0": "Beharrt auf eigener Erinnerung.",
+          "1": "Beendet die Diskussion, ignoriert aber einen relevanten Sachverhalt.",
+          "2": "Akzeptiert nebensächliche Korrektur oder prüft notwendige Fakten neutral."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du und das Kind erinnern unterschiedliche Spielstände.",
+    "prompt": "Wie lässt du die nebensächliche Differenz stehen?",
+    "model_answer": "Kann sein, dass ich mich verwechsle. Erzähl, wie das Spiel weiterging."
+  },
+  "mission": {
+    "text": "Wähle bei einer kleinen Differenz bewusst Gespräch statt Beweisführung; alternativ fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Details verteidige ich unnötig?"
+  },
+  "recall": [
+    {
+      "prompt": "Muss jede abweichende Erinnerung geklärt werden?",
+      "answer": "Nein, nur sachlich relevante Unterschiede brauchen Klärung."
+    },
+    {
+      "prompt": "Wie klärst du einen wichtigen Termin?",
+      "answer": "Neutral anhand einer verlässlichen Quelle, ohne Schuldfrage."
+    },
+    {
+      "prompt": "Was sagst du bei einer unwichtigen Korrektur?",
+      "answer": "Danke, dann hatte ich es anders im Kopf."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

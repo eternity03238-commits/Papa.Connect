@@ -1,0 +1,109 @@
+{
+  "id": 72,
+  "version": 2,
+  "world": 8,
+  "title": "Die Pause vor der Antwort",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Unterbricht den eigenen Impuls ohne strafenden Rückzug."
+  ],
+  "scenario": {
+    "context": "Das Kind hat wieder eine vereinbarte Sache vergessen. Du spürst den Impuls zu kritisieren.",
+    "child_line": "Ich hab das schon wieder vergessen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Das gibt es doch nicht, wie oft muss ich dich eigentlich noch daran erinnern?",
+      "quality": "unhelpful",
+      "feedback": "Du reagierst unmittelbar mit einem Vorwurf, der die Ursachenklärung erschwert.",
+      "intent": "Ich möchte Wiederholungen verhindern.",
+      "may_land_as": "Papa findet mich hoffnungslos."
+    },
+    {
+      "id": "helpful",
+      "text": "Moment, ich möchte kurz nachdenken. Was ist diesmal passiert?",
+      "quality": "helpful",
+      "feedback": "Du nimmst dir Zeit und kehrst anschließend zur konkreten Situation zurück.",
+      "intent": "Ich möchte ruhig und sachlich bleiben.",
+      "may_land_as": "Ich kann erzählen, was passiert ist."
+    },
+    {
+      "id": "partial",
+      "text": "Ich sage jetzt lieber gar nichts, weil mich das gerade wirklich sehr aufregt.",
+      "quality": "partial",
+      "feedback": "Du verhinderst zunächst einen Ausbruch, kündigst aber womöglich strafendes Schweigen an.",
+      "intent": "Ich möchte Ärger nicht ausleben.",
+      "may_land_as": "Papa ist jetzt sauer auf mich."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du brauchst eine längere Pause. Formuliere sie mit einem verlässlichen Wiederaufnahmeangebot.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich brauche kurz Zeit. Wir reden später weiter."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich bin gerade aufgebracht. Lass uns in zehn Minuten ruhig darüber sprechen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich möchte nicht unfair reagieren. Ich mache kurz Pause und komme danach wieder auf dich zu."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Unterbricht den eigenen Impuls ohne strafenden Rückzug.",
+        "levels": {
+          "0": "Reagiert impulsiv mit Vorwurf.",
+          "1": "Zieht sich ohne klare Rückkehr zurück.",
+          "2": "Benennt die Pause und nimmt das Gespräch verlässlich wieder auf."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind widerspricht einer Regel und du wirst laut.",
+    "prompt": "Wie kannst du die Eskalation unterbrechen?",
+    "model_answer": "Ich werde gerade zu laut. Ich mache kurz Pause, dann sprechen wir ruhig weiter."
+  },
+  "mission": {
+    "text": "Übe eine bewusste Pause bei einem fiktiven Auslöser; provoziere keinen Konflikt.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Woran erkenne ich körperlich, dass ich eine Pause brauche?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist der Zweck einer Reaktionspause?",
+      "answer": "Automatische Abwertung unterbrechen und eine ruhigere Antwort ermöglichen."
+    },
+    {
+      "prompt": "Wann wird eine Pause zum strafenden Rückzug?",
+      "answer": "Wenn Schweigen oder Unklarheit als Druckmittel eingesetzt werden."
+    },
+    {
+      "prompt": "Was gehört zu einer längeren Pause?",
+      "answer": "Ein realistisches Angebot, die Angelegenheit später wieder aufzunehmen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
