@@ -37,7 +37,7 @@
     },
     {
       "id": "helpful",
-      "text": "Klar, Ton reicht völlig. Wir können auch schreiben, wenn dir das lieber ist.",
+      "text": "Klar, Ton reicht völlig. Wir können auch schreiben, wenn du magst.",
       "quality": "helpful",
       "feedback": "Du respektierst die Grenze und bietest eine passende Alternative an. Das Kind muss seine Entscheidung nicht begründen.",
       "intent": "Ich möchte Kontakt in einer angenehmen Form ermöglichen.",
