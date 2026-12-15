@@ -1,0 +1,109 @@
+{
+  "id": 77,
+  "version": 2,
+  "world": 8,
+  "title": "Wenn mein Kind widerspricht",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Hört Widerspruch als Perspektive, ohne nötige Verantwortung abzugeben."
+  ],
+  "scenario": {
+    "context": "Du hast eine Regel erklärt. Das Kind hält sie für unfair.",
+    "child_line": "Ich finde deine Regel unfair."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du hast hier nicht zu diskutieren, ich bin der Erwachsene und entscheide das.",
+      "quality": "unhelpful",
+      "feedback": "Du behandelst Widerspruch als Angriff auf deine Autorität.",
+      "intent": "Ich möchte meine Verantwortung behalten.",
+      "may_land_as": "Ich darf meine Meinung nicht sagen."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, dann machen wir es eben so, wie du es haben willst.",
+      "quality": "partial",
+      "feedback": "Du vermeidest den Konflikt, ohne zu prüfen, ob die Regel notwendig ist.",
+      "intent": "Ich möchte den Streit beenden.",
+      "may_land_as": "Wenn ich widerspreche, entscheidet Papa nicht mehr."
+    },
+    {
+      "id": "helpful",
+      "text": "Du findest sie unfair. Was daran passt für dich nicht?",
+      "quality": "helpful",
+      "feedback": "Du lässt die eigene Perspektive zu und kannst die Regel danach sachlich erklären.",
+      "intent": "Ich möchte die Sicht des Kindes hören.",
+      "may_land_as": "Ich darf anders denken, auch wenn Papa entscheidet."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind erklärt, dass die Regel für Geschwister anders gilt. Frage nach dem konkreten Unterschied.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Welche Regel meinst du genau?"
+      },
+      {
+        "style": "direkt",
+        "text": "Was ist bei euch unterschiedlich?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich möchte verstehen, was dir daran unfair vorkommt. Erklär mir den Unterschied."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Hört Widerspruch als Perspektive, ohne nötige Verantwortung abzugeben.",
+        "levels": {
+          "0": "Unterdrückt Widerspruch oder wertet das Kind ab.",
+          "1": "Gibt die Regel ungeprüft auf.",
+          "2": "Erkundet die Sicht und klärt die Regel sachlich."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind widerspricht deiner Einschätzung einer Freizeitaktivität.",
+    "prompt": "Wie reagierst du ohne Autoritätsstreit?",
+    "model_answer": "Du siehst das anders. Was gefällt dir daran?"
+  },
+  "mission": {
+    "text": "Übe, eine abweichende Meinung stehen zu lassen, bevor du deine erklärst; alternativ fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann empfinde ich Widerspruch als Respektlosigkeit?"
+  },
+  "recall": [
+    {
+      "prompt": "Ist Widerspruch automatisch Respektlosigkeit?",
+      "answer": "Nein, er kann eine legitime eigene Perspektive ausdrücken."
+    },
+    {
+      "prompt": "Was bedeutet Zuhören bei einer notwendigen Grenze?",
+      "answer": "Die Sicht verstehen, ohne die Grenze automatisch aufzugeben."
+    },
+    {
+      "prompt": "Wie fragst du nach einer als unfair empfundenen Regel?",
+      "answer": "Was genau findest du daran unfair?"
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
