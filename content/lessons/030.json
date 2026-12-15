@@ -38,7 +38,7 @@
     },
     {
       "id": "choice",
-      "text": "Macht nichts. Soll ich kurz was erzählen, oder möchtest du gerade lieber Ruhe?",
+      "text": "Macht nichts. Soll ich was erzählen, oder möchtest du gerade Ruhe?",
       "quality": "helpful",
       "feedback": "Du akzeptierst den fehlenden Erzählwunsch und bietest zwei gleichwertige Möglichkeiten. Dadurch wird der Gesprächsverlauf nicht an eine Leistung des Kindes gebunden.",
       "intent": "Ich möchte einen freiwilligen Austausch ermöglichen.",
