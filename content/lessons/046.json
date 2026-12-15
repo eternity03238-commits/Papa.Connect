@@ -1,0 +1,110 @@
+{
+  "id": 46,
+  "version": 2,
+  "world": 5,
+  "title": "Trost ohne Floskeln",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "listening"
+  ],
+  "objectives": [
+    "Eine enttäuschende Erfahrung konkret anerkennen, bevor Trost oder Rat folgt."
+  ],
+  "scenario": {
+    "context": "Das Kind hat lange für ein Sportfinale trainiert. Das Team hat verloren.",
+    "child_line": "Ich hab das Finale verloren."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Ist doch nur ein Spiel, es gibt wirklich Wichtigeres als so ein Finale.",
+      "quality": "unhelpful",
+      "feedback": "Du stellst die Bedeutung des Ereignisses aus deiner Sicht infrage. Das kann die Enttäuschung abwerten, bevor du weißt, was das Finale für das Kind bedeutet.",
+      "intent": "Ich möchte die Enttäuschung relativieren.",
+      "may_land_as": "Papa findet das, was mir wichtig ist, unwichtig."
+    },
+    {
+      "id": "partial",
+      "text": "Kopf hoch, beim nächsten Mal gewinnt ihr bestimmt wieder, wirst schon sehen.",
+      "quality": "partial",
+      "feedback": "Du drückst Zuversicht aus, versprichst aber einen ungewissen Erfolg und überspringst den aktuellen Verlust. Trost muss nicht sofort optimistisch sein.",
+      "intent": "Ich möchte Hoffnung geben.",
+      "may_land_as": "Ich soll schon ans nächste Mal denken, statt traurig sein zu dürfen."
+    },
+    {
+      "id": "helpful",
+      "text": "Mist, das war euch wichtig. Wie geht es dir gerade damit?",
+      "quality": "helpful",
+      "feedback": "Du erkennst die mögliche Bedeutung an und fragst nach dem aktuellen Erleben. Das Kind darf enttäuscht sein, ohne gleich nach vorne schauen zu müssen.",
+      "intent": "Ich möchte da sein, wenn der Verlust weh tut.",
+      "may_land_as": "Ich darf enttäuscht sein, ohne sofort wieder positiv sein zu müssen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich hab im letzten Moment den Ball verloren.“ Antworte ohne Schuldzuweisung oder Analyse.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Oh, das tut bestimmt weh."
+      },
+      {
+        "style": "direkt",
+        "text": "Das klingt nach einem richtig bitteren Moment. Magst du erzählen, wie es war?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Du machst dir deswegen Gedanken. Ich höre dir gerne zu, wenn du darüber sprechen möchtest."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Erkennt die konkrete Enttäuschung an, ohne sie kleinzureden.",
+        "levels": {
+          "0": "Bagatellisiert, beschuldigt oder fordert sofort Optimismus.",
+          "1": "Beruhigt freundlich, geht aber am konkreten Ereignis vorbei.",
+          "2": "Würdigt die Bedeutung und lässt Gefühle oder Gesprächswunsch offen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind verliert ein selbst erstelltes Projekt durch einen technischen Fehler.",
+    "prompt": "Wie tröstest du, ohne sofort Ersatz oder Lösung anzubieten?",
+    "model_answer": "Oh nein, da steckt so viel Arbeit drin. Das ist ärgerlich."
+  },
+  "mission": {
+    "text": "Bei freiwillig erzählter Enttäuschung benenne zuerst das konkrete Ereignis. Ohne Anlass: übe einen Trostsatz fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Trostfloskel nutze ich automatisch? Welche konkrete Beobachtung könnte sie ersetzen?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum kann „Ist doch nicht schlimm“ unpassend sein?",
+      "answer": "Es bewertet die Bedeutung aus Erwachsenensicht und kann das kindliche Erleben übergehen."
+    },
+    {
+      "prompt": "Was ist eine Alternative zu einer Erfolgsgarantie?",
+      "answer": "Die aktuelle Enttäuschung ernst nehmen und bei Bedarf Unterstützung anbieten."
+    },
+    {
+      "prompt": "Muss Trost sofort die Stimmung verbessern?",
+      "answer": "Nein, Trost kann auch bedeuten, ein schwieriges Gefühl gemeinsam auszuhalten."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
