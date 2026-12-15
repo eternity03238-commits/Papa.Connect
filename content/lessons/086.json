@@ -1,0 +1,109 @@
+{
+  "id": 86,
+  "version": 2,
+  "world": 9,
+  "title": "Besuchswochenenden gestalten",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Plant gemeinsamen Kontakt und eigenen Freiraum ohne Tauschgeschäft."
+  ],
+  "scenario": {
+    "context": "Für das nächste Wochenende sind mehrere gemeinsame Aktivitäten geplant. Das Kind wünscht Freizeit.",
+    "child_line": "Ich will am Samstag auch mal einfach zocken."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Wir sehen uns so selten, da verschwenden wir doch nicht den Samstag mit Zocken.",
+      "quality": "unhelpful",
+      "feedback": "Du entwertest das Hobby und machst die seltene Zeit zum Druckmittel.",
+      "intent": "Ich möchte Besuchszeit nutzen.",
+      "may_land_as": "Meine Interessen verschwenden Papas Zeit."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, aber dann machen wir am Sonntag alles, was ich geplant habe.",
+      "quality": "partial",
+      "feedback": "Du räumst Freizeit ein, verlangst aber eine Gegenleistung.",
+      "intent": "Ich möchte meine Pläne behalten.",
+      "may_land_as": "Ich schulde Papa den Sonntag."
+    },
+    {
+      "id": "helpful",
+      "text": "Klar, lass uns freie Zeit und etwas Gemeinsames für das Wochenende einplanen.",
+      "quality": "helpful",
+      "feedback": "Du behandelst gemeinsame Zeit und eigenen Freiraum als vereinbare Bedürfnisse.",
+      "intent": "Ich möchte einen passenden gemeinsamen Rhythmus finden.",
+      "may_land_as": "Ich darf Freizeit haben und trotzdem mit Papa etwas machen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind schlägt zwei Stunden freie Zeit am Samstag vor. Reagiere mit einer fairen Absprache.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klingt gut, lass uns das einplanen."
+      },
+      {
+        "style": "direkt",
+        "text": "Zwei Stunden passen. Danach können wir schauen, was wir zusammen machen möchten."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich möchte auch gemeinsame Zeit. Lass uns beides so planen, dass es für uns passt."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Plant gemeinsamen Kontakt und eigenen Freiraum ohne Tauschgeschäft.",
+        "levels": {
+          "0": "Drängt auf vollständige gemeinsame Zeit oder wertet Hobby ab.",
+          "1": "Erlaubt Freiraum nur gegen Gegenleistung.",
+          "2": "Stimmt realistische Zeitfenster gemeinsam ab."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte beim Besuch auch lesen und allein sein.",
+    "prompt": "Wie integrierst du das in einen Tagesplan?",
+    "model_answer": "Wir lassen nach dem Essen Zeit für uns selbst und planen später etwas Gemeinsames."
+  },
+  "mission": {
+    "text": "Skizziere einen Besuchstag mit einem freiwilligen gemeinsamen Angebot und freier Zeit.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie viel Programm plane ich aus Angst vor zu wenig Nähe?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum ist freie Zeit bei Besuchswochenenden wichtig?",
+      "answer": "Das Kind braucht auch Erholung und eigene Interessen."
+    },
+    {
+      "prompt": "Wie planst du gemeinsame Zeit ohne Druck?",
+      "answer": "Biete passende Optionen an und lasse Freiraum."
+    },
+    {
+      "prompt": "Muss jede Besuchsstunde ein Erlebnis sein?",
+      "answer": "Nein, gewöhnlicher Alltag und Ruhe gehören ebenfalls dazu."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

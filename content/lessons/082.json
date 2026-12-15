@@ -1,0 +1,109 @@
+{
+  "id": 82,
+  "version": 2,
+  "world": 9,
+  "title": "Papa auf Distanz",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Gibt Orientierung durch verlässliche, realistische Information."
+  ],
+  "scenario": {
+    "context": "Das Kind weiß nicht, wann das nächste gemeinsame Wochenende stattfindet.",
+    "child_line": "Ich weiß nicht, wann wir uns wiedersehen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Das weiß ich auch nicht, Mama macht es mir gerade wieder ziemlich schwer.",
+      "quality": "unhelpful",
+      "feedback": "Du gibst einen Erwachsenenkonflikt an das Kind weiter.",
+      "intent": "Ich möchte meine Schwierigkeit erklären.",
+      "may_land_as": "Ich muss wissen, wer schuld ist."
+    },
+    {
+      "id": "helpful",
+      "text": "Ich kläre den Termin mit den Erwachsenen und sage dir Bescheid.",
+      "quality": "helpful",
+      "feedback": "Du übernimmst die Klärung und versprichst nur eine realistische Information.",
+      "intent": "Ich möchte Orientierung geben.",
+      "may_land_as": "Papa kümmert sich um den Termin."
+    },
+    {
+      "id": "partial",
+      "text": "Wir sehen uns bestimmt ganz bald, ich verspreche es dir einfach.",
+      "quality": "partial",
+      "feedback": "Du möchtest beruhigen, versprichst aber einen ungesicherten Termin.",
+      "intent": "Ich möchte Zuversicht vermitteln.",
+      "may_land_as": "Vielleicht wird ein Versprechen wieder gebrochen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Der Termin steht noch nicht fest. Nenne einen realistischen Zeitpunkt für eine Rückmeldung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich sage dir spätestens Freitag, was ich weiß."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich frage nach und gebe dir morgen eine Rückmeldung, auch wenn noch nichts feststeht."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich kann den Besuch noch nicht bestätigen. Bis Freitag sage ich dir, wie der Stand ist."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Gibt Orientierung durch verlässliche, realistische Information.",
+        "levels": {
+          "0": "Beschuldigt andere oder verspricht Ungewisses.",
+          "1": "Beruhigt allgemein ohne konkreten nächsten Schritt.",
+          "2": "Übernimmt Klärung und nennt einen realistischen Rückmeldezeitpunkt."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Ausflug kann wegen einer ungeklärten Fahrt nicht bestätigt werden.",
+    "prompt": "Wie vermeidest du ein leeres Versprechen?",
+    "model_answer": "Ich prüfe, ob die Fahrt klappt, und sage dir morgen Bescheid."
+  },
+  "mission": {
+    "text": "Prüfe eine eigene Zusage auf Realisierbarkeit; informiere bei Änderungen rechtzeitig.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Zusagen mache ich, um Unsicherheit schnell zu beenden?"
+  },
+  "recall": [
+    {
+      "prompt": "Was schafft Orientierung auf Distanz?",
+      "answer": "Konkrete, realistische Informationen und verlässliche Rückmeldungen."
+    },
+    {
+      "prompt": "Wer klärt strittige Besuchstermine?",
+      "answer": "Die zuständigen Erwachsenen, nicht das Kind."
+    },
+    {
+      "prompt": "Was sagst du bei einem ungeklärten Termin?",
+      "answer": "Ich kläre es und melde mich zu einem realistischen Zeitpunkt zurück."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

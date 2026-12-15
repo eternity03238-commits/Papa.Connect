@@ -1,0 +1,109 @@
+{
+  "id": 88,
+  "version": 2,
+  "world": 9,
+  "title": "Schwierige Abschiede",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Gestaltet Abschied ohne Schuld oder erzwungene körperliche Nähe."
+  ],
+  "scenario": {
+    "context": "Das Besuchswochenende endet. Das Kind möchte nach Hause fahren.",
+    "child_line": "Ich will jetzt los, Papa."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du willst ja offenbar immer möglichst schnell wieder weg von mir.",
+      "quality": "unhelpful",
+      "feedback": "Du deutest den Aufbruch als Ablehnung und erzeugst Schuldgefühle.",
+      "intent": "Ich möchte wissen, ob ich wichtig bin.",
+      "may_land_as": "Ich darf nicht gerne nach Hause fahren."
+    },
+    {
+      "id": "helpful",
+      "text": "Alles klar. War schön mit dir. Komm gut an, wir hören uns wieder.",
+      "quality": "helpful",
+      "feedback": "Du verabschiedest dich warm und respektierst den Übergang sowie körperliche Grenzen.",
+      "intent": "Ich möchte den Übergang freundlich begleiten.",
+      "may_land_as": "Ich darf aufbrechen und Papa bleibt freundlich."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, aber wenigstens eine lange Umarmung solltest du mir noch geben.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst den Aufbruch, verlangst aber körperliche Nähe als Gegenleistung.",
+      "intent": "Ich möchte Nähe beim Abschied erleben.",
+      "may_land_as": "Ich muss Papa körperliche Nähe geben."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind möchte keine Umarmung. Verabschiede dich ohne Druck.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, bis bald!"
+      },
+      {
+        "style": "direkt",
+        "text": "Alles gut, komm gut an."
+      },
+      {
+        "style": "empathisch",
+        "text": "Dann winken wir uns einfach zu. Ich wünsche dir eine gute Fahrt."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Gestaltet Abschied ohne Schuld oder erzwungene körperliche Nähe.",
+        "levels": {
+          "0": "Deutet Aufbruch als Ablehnung oder verlangt Zuneigung.",
+          "1": "Akzeptiert Aufbruch mit Gegenforderung.",
+          "2": "Verabschiedet sich warm und respektiert die körperliche Grenze."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind ist beim Abschied traurig und schweigt.",
+    "prompt": "Wie reagierst du ohne eine bestimmte Emotion zu verlangen?",
+    "model_answer": "Du musst nichts sagen. Ich bin noch kurz da, wenn du möchtest."
+  },
+  "mission": {
+    "text": "Übe einen Abschiedssatz ohne Frage, Vorwurf oder Pflicht zur Umarmung.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was brauche ich selbst bei Abschieden?"
+  },
+  "recall": [
+    {
+      "prompt": "Dürfen Abschiede unterschiedlich erlebt werden?",
+      "answer": "Ja, ein Kind darf traurig, erleichtert, still oder auch fröhlich sein."
+    },
+    {
+      "prompt": "Wer entscheidet über eine freiwillige Umarmung?",
+      "answer": "Beide Beteiligten; ein Nein wird respektiert."
+    },
+    {
+      "prompt": "Was macht einen Abschied verlässlich?",
+      "answer": "Ein warmer Abschluss und gegebenenfalls klare Information zum nächsten Kontakt."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
