@@ -1,0 +1,120 @@
+{
+  "id": 6,
+  "version": 2,
+  "world": 1,
+  "title": "Warum das Kind wenig erzählt",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation",
+    "contact"
+  ],
+  "objectives": [
+    "Knappe Antworten nicht als persönliche Ablehnung interpretieren.",
+    "Einen druckarmen Kontakt ermöglichen und Schweigen akzeptieren."
+  ],
+  "scenario": {
+    "context": "Das Kind beantwortet deine Fragen nach dem Tag knapp. Du weißt nicht, ob es müde, beschäftigt oder einfach wenig gesprächig ist.",
+    "child_line": "War okay. Mehr weiß ich nicht."
+  },
+  "options": [
+    {
+      "id": "probe",
+      "text": "Dann denk noch mal nach, irgendwas muss doch heute passiert sein.",
+      "quality": "partial",
+      "feedback": "Du versuchst, einen Gesprächsfaden zu finden, bleibst aber bei der Aufforderung zum Berichten. Eine kurze Antwort darf genügen; du kannst stattdessen selbst etwas beitragen.",
+      "intent": "Ich möchte den Einstieg erleichtern.",
+      "may_land_as": "Meine Antwort reicht Papa noch nicht."
+    },
+    {
+      "id": "allow",
+      "text": "Okay, muss nichts Besonderes sein. Ich kann dir kurz von mir erzählen.",
+      "quality": "helpful",
+      "feedback": "Du akzeptierst die Antwort und bietest einen wechselseitigen Kontakt an, ohne eine weitere Auskunft zu verlangen. Wenn das Kind auch dafür keine Zeit hat, respektiere das Ende.",
+      "intent": "Ich möchte Kontakt ohne Erzählpflicht ermöglichen.",
+      "may_land_as": "Ich muss nicht erst etwas Interessantes liefern."
+    },
+    {
+      "id": "accuse",
+      "text": "Du erzählst mir wirklich gar nichts mehr, was soll das eigentlich?",
+      "quality": "unhelpful",
+      "feedback": "Du machst aus einer kurzen Antwort einen Vorwurf und unterstellst Distanz. Die tatsächliche Ursache ist unbekannt; ein Kind darf auch wenig erzählen.",
+      "intent": "Ich möchte mehr über deinen Alltag wissen.",
+      "may_land_as": "Ich muss mich rechtfertigen, weil ich gerade nichts erzählen will."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind bleibt still. Formuliere eine kurze Einladung, die Schweigen oder Auflegen erlaubt.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Wir müssen nicht dauernd reden."
+      },
+      {
+        "style": "direkt",
+        "text": "Wenn du gerade Ruhe brauchst, können wir auch auflegen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich erzähle dir gern kurz etwas, wenn du magst. Sonst hören wir uns ein anderes Mal."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Akzeptiert eine kurze Antwort ohne Auskunftsdruck.",
+        "levels": {
+          "0": "Fordert mehr Informationen oder unterstellt Desinteresse.",
+          "1": "Bleibt freundlich, fordert aber erneut einen Bericht.",
+          "2": "Akzeptiert die Antwort und bietet höchstens einen freiwilligen Impuls."
+        }
+      },
+      {
+        "dimension": "contact",
+        "criterion": "Respektiert fehlende Gesprächsbereitschaft.",
+        "levels": {
+          "0": "Verlängert den Kontakt gegen erkennbare Grenzen.",
+          "1": "Bietet Alternativen, erwartet aber eine Reaktion.",
+          "2": "Ermöglicht Ruhe oder einen freundlichen Abschluss."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind antwortet auf eine Nachricht nur mit einem Daumen-hoch-Emoji.",
+    "prompt": "Wie reagierst du, ohne eine ausführlichere Antwort einzufordern?",
+    "model_answer": "Du musst nicht noch mal antworten. Wollte dir nur kurz einen schönen Nachmittag wünschen."
+  },
+  "mission": {
+    "text": "Akzeptiere bei einem ohnehin stattfindenden Kontakt eine kurze Antwort. Ohne Kontakt: übe einen freundlichen Abschlusssatz.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was vermute ich spontan bei kurzen Antworten? Welche anderen Erklärungen sind möglich?"
+  },
+  "recall": [
+    {
+      "prompt": "Was kann hinter einer knappen Antwort stehen?",
+      "answer": "Zum Beispiel Müdigkeit, Ablenkung, Gewohnheit oder kein aktueller Erzählwunsch; die Ursache ist nicht sicher bekannt."
+    },
+    {
+      "prompt": "Warum ist ein Schweigen nicht automatisch Ablehnung?",
+      "answer": "Gesprächsbereitschaft hängt von vielen Faktoren ab, die nichts mit der Beziehung zu tun haben müssen."
+    },
+    {
+      "prompt": "Was kannst du statt einer weiteren Frage tun?",
+      "answer": "Selbst kurz etwas erzählen, eine Pause zulassen oder freundlich abschließen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen. Titel neutralisiert."
+    }
+  ]
+}
