@@ -1,0 +1,111 @@
+{
+  "id": 40,
+  "version": 2,
+  "world": 4,
+  "title": "Telefontraining – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "contact",
+    "development_autonomy",
+    "conversation"
+  ],
+  "objectives": [
+    "Zeit, Medium und Gesprächsende in einer kombinierten Kontaktsituation respektvoll abstimmen."
+  ],
+  "scenario": {
+    "context": "Du hattest einen längeren Videoanruf geplant. Das Kind ist müde und schlägt eine andere Zeit vor.",
+    "child_line": "Ich bin müde und will keine Kamera. Vielleicht morgen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Mach wenigstens kurz die Kamera an, dann weiß ich, dass bei dir alles in Ordnung ist.",
+      "quality": "unhelpful",
+      "feedback": "Du machst das Bild zur Bedingung, obwohl kein konkreter Schutzanlass genannt wird. Müdigkeit und die Mediengrenze bleiben unberücksichtigt.",
+      "intent": "Ich möchte mich vergewissern, dass es meinem Kind gut geht.",
+      "may_land_as": "Ich muss mich zeigen, damit Papa beruhigt ist."
+    },
+    {
+      "id": "partial",
+      "text": "Gut, heute ohne Kamera. Dann telefonieren wir morgen dafür aber etwas länger.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst einen Teil der Grenze, ignorierst aber den Wunsch nach Ruhe und machst morgen zur Pflicht. Ein späterer Kontakt sollte wirklich offenbleiben.",
+      "intent": "Ich möchte einen Ausgleich für heute vereinbaren.",
+      "may_land_as": "Wenn ich heute müde bin, schulde ich Papa morgen mehr Zeit."
+    },
+    {
+      "id": "helpful",
+      "text": "Klar, ruh dich aus. Morgen können wir schauen, ob und wie es passt.",
+      "quality": "helpful",
+      "feedback": "Du respektierst Müdigkeit, Medium und den unverbindlichen Vorschlag. Das Kind muss nicht jetzt einen neuen Termin versprechen.",
+      "intent": "Ich möchte verlässlich erreichbar bleiben, ohne Druck.",
+      "may_land_as": "Ich darf heute ausruhen und morgen neu entscheiden."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt: „Kannst du mir einfach ein Foto von dem Modell schicken?“ Antworte mit einem realistischen, freiwilligen Kontaktangebot.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, ich schicke es dir später."
+      },
+      {
+        "style": "direkt",
+        "text": "Gerne. Du musst darauf nicht antworten."
+      },
+      {
+        "style": "empathisch",
+        "text": "Mach ich, sobald ich zu Hause bin. Schau es dir an, wann du möchtest."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Kombiniert flexible Kontaktform, Zeitpunkt und Grenze.",
+        "levels": {
+          "0": "Fordert Kamera, Gespräch oder Ersatzverpflichtung.",
+          "1": "Akzeptiert nur einen Teil der Grenze.",
+          "2": "Akzeptiert alle aktuellen Grenzen und bietet eine realistische freiwillige Alternative."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte während eines geplanten Anrufs lieber kurz per Chat schreiben und danach schlafen.",
+    "prompt": "Formuliere eine freundliche Reaktion, die beide Wünsche respektiert.",
+    "model_answer": "Klar, schreiben reicht. Danach ruh dich aus; ich wünsche dir eine gute Nacht."
+  },
+  "mission": {
+    "text": "Wähle eine Kontaktgewohnheit aus Welt 4 und übe sie fiktiv oder bei einer freiwilligen Gelegenheit. Kein zusätzlicher Kontakt nötig.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Kontaktform habe ich bisher bevorzugt? Wie kann ich eine andere Wahl respektieren?"
+  },
+  "recall": [
+    {
+      "prompt": "Welche drei Dinge kannst du vor einem freiwilligen Kontakt abstimmen?",
+      "answer": "Zeitpunkt, Medium und ungefähre Dauer."
+    },
+    {
+      "prompt": "Was bedeutet Verlässlichkeit, wenn ein Anruf ausfällt?",
+      "answer": "Freundlich reagieren, mögliche Änderungen transparent machen und keine Ersatzpflicht erzeugen."
+    },
+    {
+      "prompt": "Woran misst du die Challenge?",
+      "answer": "Am eigenen respektvollen Kontaktverhalten, nicht an Gesprächsdauer oder Antwortmenge."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
