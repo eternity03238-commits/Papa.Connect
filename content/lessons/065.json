@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Du brauchst eine Pause. Wann passt die vereinbarte Übung heute besser?",
       "quality": "helpful",
-      "feedback": "Du erkennst das Bedürfnis an und vereinbarst einen realistischen Zeitpunkt.",
+      "feedback": "Du erkennst das Bedürfnis an und vereinbarst einen realistischen Zeitpunkt. Vereinbart gemeinsam einen überschaubaren Zeitpunkt nach der gewünschten Pause.",
       "intent": "Ich möchte Struktur und Wahl verbinden.",
       "may_land_as": "Ich habe Einfluss darauf, wann ich lerne."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Wenn du jetzt nicht lernst, kannst du das Spielen heute ganz vergessen.",
       "quality": "unhelpful",
-      "feedback": "Du drohst mit Verlust, statt den konkreten Lernrahmen zu klären.",
+      "feedback": "Du drohst mit Verlust, statt den konkreten Lernrahmen zu klären. Biete eine Wahl zwischen machbaren Lernzeitpunkten an, statt Freizeitverlust anzudrohen.",
       "intent": "Ich möchte die Übung sicherstellen.",
       "may_land_as": "Ich muss lernen, damit mir nichts weggenommen wird."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Dann lassen wir Mathe einfach sein, wenn du gerade keine Lust hast.",
       "quality": "partial",
-      "feedback": "Du respektierst die Stimmung, lässt die notwendige Absprache aber offen.",
+      "feedback": "Du respektierst die Stimmung, lässt die notwendige Absprache aber offen. Kläre, wann ein kleiner Lernabschnitt nach der Pause heute passen könnte.",
       "intent": "Ich möchte Streit vermeiden.",
       "may_land_as": "Die Absprache ist wohl unwichtig."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Verbindet Wahlmöglichkeit und realistische Lernstruktur.",
+        "criterion": "Verbindet Pausenbedarf mit einem gemeinsam vereinbarten, begrenzten Lernschritt.",
         "levels": {
-          "0": "Droht oder setzt Druckmittel ein.",
-          "1": "Lässt die notwendige Absprache ungeklärt.",
-          "2": "Vereinbart einen klaren, gemeinsam tragbaren nächsten Schritt."
+          "0": "Droht mit Freizeitverlust oder erzwingt sofortiges Lernen.",
+          "1": "Erlaubt eine Pause, lässt die notwendige Vereinbarung aber offen.",
+          "2": "Akzeptiert die Pause und vereinbart einen konkreten kurzen Lernabschnitt ohne Drohung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

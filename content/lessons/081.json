@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Das kann gut sein. Hier machen wir es heute so, weil wir früh losmüssen.",
       "quality": "helpful",
-      "feedback": "Du respektierst Unterschiede und erklärst den sachlichen Grund der eigenen Regel.",
+      "feedback": "Du respektierst Unterschiede und erklärst den sachlichen Grund der eigenen Regel. Erkläre die eigene Abendroutine anhand des frühen Aufbruchs, ohne die Regeln bei Mama zu kommentieren.",
       "intent": "Ich möchte Unterschiede ohne Abwertung erklären.",
       "may_land_as": "Beide Zuhause dürfen unterschiedlich sein."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Bei mir gelten vernünftige Regeln, bei Mama ist das eben anders.",
       "quality": "unhelpful",
-      "feedback": "Du wertest den anderen Haushalt indirekt ab und bringst das Kind in einen Loyalitätskonflikt.",
+      "feedback": "Du wertest den anderen Haushalt indirekt ab und bringst das Kind in einen Loyalitätskonflikt. Benenne den konkreten Grund für deine Regel, statt die andere Bezugsperson abzuwerten.",
       "intent": "Ich möchte meine Regel durchsetzen.",
       "may_land_as": "Ich muss mich zwischen beiden Zuhause entscheiden."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, dann machen wir es ausnahmsweise genauso wie bei Mama.",
       "quality": "partial",
-      "feedback": "Du vermeidest Abwertung, übernimmst aber eine Regel ohne Prüfung des eigenen Rahmens.",
+      "feedback": "Du vermeidest Abwertung, übernimmst aber eine Regel ohne Prüfung des eigenen Rahmens. Prüfe, welche Regel hier sachlich nötig ist, und erkläre Unterschiede ohne Rangfolge.",
       "intent": "Ich möchte einen Konflikt vermeiden.",
       "may_land_as": "Papa ist wohl nur zufrieden, wenn alles gleich ist."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Erklärt Unterschiede sachlich ohne Abwertung des anderen Haushalts.",
+        "criterion": "Erklärt unterschiedliche Haushaltsregeln anhand des konkreten eigenen Rahmens ohne Abwertung.",
         "levels": {
-          "0": "Bewertet andere Bezugspersonen negativ.",
-          "1": "Übernimmt Regeln ungeprüft oder rechtfertigt sich über Vergleiche.",
-          "2": "Respektiert unterschiedliche Abläufe und erklärt den eigenen sachlichen Rahmen."
+          "0": "Stellt Regeln des anderen Haushalts als minderwertig dar oder verlangt Parteinahme.",
+          "1": "Vermeidet Abwertung, übernimmt aber eine Regel ungeprüft oder erklärt den Rahmen nicht.",
+          "2": "Nennt beispielsweise die frühe Abfahrt als Grund und respektiert ausdrücklich unterschiedliche Routinen."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

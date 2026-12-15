@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Nein, ich weiß ganz genau, dass du mir Mittwoch gesagt hast. Denk noch mal nach.",
       "quality": "unhelpful",
-      "feedback": "Du machst ein nebensächliches Detail zu einem Beweisstreit.",
+      "feedback": "Du machst ein nebensächliches Detail zu einem Beweisstreit. Akzeptiere bei nebensächlichen Details die Korrektur; prüfe wichtige Termine anhand einer verlässlichen Quelle.",
       "intent": "Ich möchte meine Erinnerung verteidigen.",
       "may_land_as": "Ich muss beweisen, was ich gesagt habe."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Ist doch völlig egal, welchen Tag du meinst, erzähl einfach weiter.",
       "quality": "partial",
-      "feedback": "Du lässt den Streit los, wertest aber das korrigierte Detail ab.",
+      "feedback": "Du lässt den Streit los, wertest aber das korrigierte Detail ab. Übernimm den korrigierten Wochentag, statt die Bedeutung der Information pauschal abzuwerten.",
       "intent": "Ich möchte den Streit beenden.",
       "may_land_as": "Papa hört nicht richtig hin."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Ah, Dienstag. Dann habe ich das anders im Kopf. Erzähl weiter.",
       "quality": "helpful",
-      "feedback": "Du akzeptierst die Korrektur und hältst den Gesprächsfaden offen.",
+      "feedback": "Du akzeptierst die Korrektur und hältst den Gesprächsfaden offen. Bei einem wichtigen Abholtermin prüft ihr anschließend den Kalender, ohne über die Glaubwürdigkeit zu streiten.",
       "intent": "Ich möchte das Gespräch verstehen.",
       "may_land_as": "Ich darf korrigieren, ohne zu streiten."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Unterscheidet unwichtige Differenzen von sachlich nötiger Klärung.",
+        "criterion": "Unterscheidet nebensächliche Erinnerungsdifferenzen von sachlich nötiger Faktenklärung.",
         "levels": {
-          "0": "Beharrt auf eigener Erinnerung.",
-          "1": "Beendet die Diskussion, ignoriert aber einen relevanten Sachverhalt.",
-          "2": "Akzeptiert nebensächliche Korrektur oder prüft notwendige Fakten neutral."
+          "0": "Beharrt ohne Beleg auf der eigenen Erinnerung oder fordert das Kind zum Beweis auf.",
+          "1": "Beendet den Streit, ignoriert aber die Korrektur oder eine notwendige Terminprüfung.",
+          "2": "Akzeptiert die nebensächliche Korrektur oder schlägt bei wichtigen Terminen eine neutrale Kalenderprüfung vor."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

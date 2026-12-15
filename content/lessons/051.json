@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Du hast das ganze Modell gebaut! Wie funktioniert es?",
       "quality": "helpful",
-      "feedback": "Du würdigst die Arbeit und zeigst Interesse, ohne unnötige Reparatur aufzudrängen.",
+      "feedback": "Du würdigst das fertige Modell und öffnest Raum für die Erklärung seiner Funktion. Greife danach ein konkretes gelungenes Detail auf, etwa die rollenden Räder, statt das schiefe Teil ungefragt zu korrigieren.",
       "intent": "Ich möchte das ganze Werk wahrnehmen.",
       "may_land_as": "Meine Arbeit interessiert Papa."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Ja, das Teil musst du noch gerade machen, sonst sieht es komisch aus.",
       "quality": "unhelpful",
-      "feedback": "Du beginnst mit dem Fehler und übergehst die fertige Arbeit.",
+      "feedback": "Dein Blick fällt sofort auf das schiefe Teil; die übrige Arbeit bleibt unerwähnt. Benenne zunächst etwas tatsächlich Gelungenes und frage nur bei Bedarf, ob eine Korrektur gewünscht ist.",
       "intent": "Ich möchte ein gutes Ergebnis.",
       "may_land_as": "Papa sieht nur den Fehler."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Gut gemacht, aber das schiefe Teil könntest du noch korrigieren.",
       "quality": "partial",
-      "feedback": "Du erkennst das Ergebnis kurz an, relativierst es aber sofort durch eine Korrektur.",
+      "feedback": "Du erkennst das fertige Modell an, leitest aber unmittelbar zur Reparatur über. Lass die Anerkennung zunächst stehen und trenne eine tatsächlich notwendige Korrektur davon.",
       "intent": "Ich möchte loben und verbessern.",
       "may_land_as": "Das Lob gilt erst, wenn alles stimmt."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Benennt Gelungenes vor einer möglichen Korrektur.",
+        "criterion": "Benennt eine beobachtete gelungene Funktion oder Handlung und lässt die Anerkennung zunächst ohne Optimierungsforderung stehen.",
         "levels": {
-          "0": "Beginnt mit Fehler oder Abwertung.",
-          "1": "Lobt pauschal und korrigiert sofort.",
-          "2": "Würdigt konkret und bietet Korrektur nur bei Bedarf an."
+          "0": "Richtet den Blick ausschließlich auf einen Fehler, wertet das Modell ab oder verlangt ungefragt eine Reparatur.",
+          "1": "Lobt das Modell allgemein, ohne eine konkrete Funktion zu benennen, oder verbindet das Lob direkt mit einer unnötigen Korrektur.",
+          "2": "Benennt eine tatsächlich beschriebene Funktion, etwa die rollenden Räder, und bietet eine Korrektur nur bei erkennbarem Bedarf an."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

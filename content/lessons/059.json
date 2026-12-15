@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Dann schau, dass du morgen wieder etwas Sinnvolles machst, worauf du stolz bist.",
       "quality": "unhelpful",
-      "feedback": "Du machst besondere Aktivität zur Erwartung für einen gewöhnlichen Tag.",
+      "feedback": "Du machst besondere Produktivität zur Erwartung für einen gewöhnlichen Tag. Zeige stattdessen, dass du dich auch über einen kurzen Gruß ohne Neuigkeiten freust.",
       "intent": "Ich möchte Antrieb geben.",
       "may_land_as": "Ich muss etwas erreichen, bevor ich erzähle."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Muss auch nicht. Ich freue mich einfach, dass wir uns gerade hören.",
       "quality": "helpful",
-      "feedback": "Du drückst Freude am Kontakt unabhängig von Leistung aus.",
+      "feedback": "Du drückst Freude am Kontakt aus, obwohl nichts Besonderes passiert ist. Lass diesen Satz stehen, ohne anschließend nach einer versteckten Leistung des Tages zu suchen.",
       "intent": "Ich möchte Zuneigung zeigen.",
       "may_land_as": "Papa freut sich auch ohne besondere Leistung."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Ach, du hast bestimmt trotzdem irgendetwas richtig gut gemacht, überleg mal.",
       "quality": "partial",
-      "feedback": "Du suchst weiter nach Leistung als Anlass für Anerkennung.",
+      "feedback": "Du suchst weiter nach etwas Gelungenem, obwohl das Kind gerade keinen Leistungsanlass nennt. Erlaube dem Tag, gewöhnlich zu bleiben, und drücke Freude am Kontakt direkt aus.",
       "intent": "Ich möchte etwas Positives entdecken.",
       "may_land_as": "Ich muss noch eine gute Leistung finden."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Drückt Freude ohne Leistungsbedingung aus.",
+        "criterion": "Drückt Freude am Zusammensein oder Kontakt unabhängig von besonderen Aktivitäten, Erfolgen oder Berichten aus.",
         "levels": {
-          "0": "Bindet Freude an Leistung.",
-          "1": "Sucht weiterhin eine Leistung als Anlass.",
-          "2": "Drückt Zuneigung unabhängig von Ergebnissen aus."
+          "0": "Verknüpft Zuwendung mit Produktivität oder fordert eine vorzeigbare Leistung für den nächsten Tag.",
+          "1": "Reagiert freundlich, sucht aber weiterhin nach einer Leistung als Anlass für Anerkennung.",
+          "2": "Macht ausdrücklich deutlich, dass keine besonderen Erlebnisse oder Leistungen nötig sind, um sich über den Kontakt zu freuen."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

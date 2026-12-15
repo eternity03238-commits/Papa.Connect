@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Dann brauchst du dich über die Fünf nicht wundern, das ist ganz allein deine Schuld.",
       "quality": "unhelpful",
-      "feedback": "Du beschämst die Person, statt Verantwortung für einen konkreten nächsten Schritt zu fördern.",
+      "feedback": "Du beschämst die Person, statt Verantwortung für einen konkreten nächsten Schritt zu fördern. Greife die ehrliche Information auf und besprich, was beim nächsten Mal anders laufen kann.",
       "intent": "Ich möchte Verantwortung einfordern.",
       "may_land_as": "Ich werde für die Note verurteilt."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Na gut, dann lernst du ab morgen jeden Tag eine Stunde mit mir, ohne Ausnahmen.",
       "quality": "partial",
-      "feedback": "Du bietest Struktur, bestimmst aber Umfang und Vorgehen ungefragt.",
+      "feedback": "Du bietest Struktur, bestimmst aber Umfang und Vorgehen ungefragt. Kläre den Grund für den späten Start und vereinbare einen realistischen Umfang mit Mitsprache.",
       "intent": "Ich möchte eine verbindliche Verbesserung erreichen.",
       "may_land_as": "Papa übernimmt jetzt mein Lernen."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Danke für deine Ehrlichkeit. Was möchtest du beim nächsten Mal anders machen?",
       "quality": "helpful",
-      "feedback": "Du würdigst Ehrlichkeit und ermöglichst eine eigene Strategie ohne Liebesentzug.",
+      "feedback": "Du würdigst Ehrlichkeit und ermöglichst eine eigene Strategie ohne Liebesentzug. Vereinbart anschließend einen kleinen überprüfbaren Planungsschritt, falls Unterstützung erwünscht oder nötig ist.",
       "intent": "Ich möchte gemeinsam einen machbaren Schritt finden.",
       "may_land_as": "Ich kann ehrlich sein und etwas verändern."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Verbindet Verantwortung, Lernhilfe und respektvolle Sprache.",
+        "criterion": "Verbindet ehrliche Auskunft mit konkreter Verantwortung und einer gemeinsam tragbaren Änderung des Lernplans.",
         "levels": {
-          "0": "Beschämt oder droht mit Strafe oder Liebesentzug.",
-          "1": "Gibt eine starre Lösung ohne Mitsprache.",
-          "2": "Erkennt Ehrlichkeit an und klärt einen konkreten machbaren Schritt."
+          "0": "Beschämt wegen der Note, droht mit Strafe oder bindet Zuneigung an Leistung.",
+          "1": "Bietet Struktur, bestimmt aber Umfang oder Methode ohne Bezug zur Planungsschwierigkeit.",
+          "2": "Greift den späten Start auf und vereinbart eine eigene Erinnerung oder einen realistischen früheren Beginn."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

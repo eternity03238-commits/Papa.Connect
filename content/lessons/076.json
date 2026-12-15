@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Spinnst du eigentlich? Du bist noch viel zu klein für solche dummen Ideen.",
       "quality": "unhelpful",
-      "feedback": "Du beschämst den Wunsch und greifst das Kind an.",
+      "feedback": "Du beschämst den Wunsch und greifst das Kind an. Erkläre die Schlafenszeit mit dem frühen Schulmorgen, statt den Wunsch nach längerem Spielen lächerlich zu machen.",
       "intent": "Ich möchte ausreichend Schlaf sicherstellen.",
       "may_land_as": "Mein Wunsch ist lächerlich."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Du würdest gern weiterspielen. Heute ist wegen morgen um neun Schluss.",
       "quality": "helpful",
-      "feedback": "Du erkennst den Wunsch an und hältst die sachliche Grenze vorhersehbar.",
+      "feedback": "Du erkennst den Wunsch an und hältst die sachliche Grenze vorhersehbar. Halte die vereinbarte Uhrzeit ein und lass dem Kind Raum, darüber enttäuscht zu sein.",
       "intent": "Ich möchte klar und respektvoll bleiben.",
       "may_land_as": "Ich darf den Wunsch haben, die Grenze bleibt klar."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, heute eben ausnahmsweise, aber morgen darfst du dich nicht beschweren.",
       "quality": "partial",
-      "feedback": "Du vermeidest den Konflikt, gibst aber die begründete Grenze ohne Absprache auf.",
+      "feedback": "Du vermeidest den Konflikt, gibst aber die begründete Grenze ohne Absprache auf. Prüfe eine Ausnahme sachlich und unabhängig vom Protest; halte andernfalls den vereinbarten Rahmen ein.",
       "intent": "Ich möchte Streit verhindern.",
       "may_land_as": "Regeln ändern sich, wenn ich genug dränge."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Setzt eine konkrete notwendige Grenze ohne Beschämung.",
+        "criterion": "Setzt eine nachvollziehbare Grenze zur Spielzeit und respektiert den abweichenden Wunsch.",
         "levels": {
-          "0": "Droht, beleidigt oder demütigt.",
-          "1": "Gibt eine nötige Grenze ohne Prüfung auf.",
-          "2": "Erklärt den Rahmen respektvoll und hält ihn ein."
+          "0": "Beleidigt oder demütigt das Kind oder setzt die Grenze mittels Drohung durch.",
+          "1": "Vermeidet Streit durch eine ungeprüfte Ausnahme oder lässt den Grund der Grenze unklar.",
+          "2": "Erkennt den Spielwunsch an, nennt den frühen Schulmorgen und hält die konkrete Uhrzeit respektvoll ein."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

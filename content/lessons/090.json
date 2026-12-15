@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Ich verstehe, dass dir das wichtig ist. Ich kläre, was möglich ist.",
       "quality": "helpful",
-      "feedback": "Du hörst das Bedürfnis an, übernimmst die Klärung und versprichst nichts Ungewisses.",
+      "feedback": "Du hörst das Bedürfnis an, übernimmst die Klärung und versprichst nichts Ungewisses. Kläre den Geburtstag direkt mit den zuständigen Erwachsenen und nenne einen realistischen Zeitpunkt für eine Rückmeldung.",
       "intent": "Ich möchte eine realistische Lösung finden.",
       "may_land_as": "Papa hört mich und kümmert sich um die Absprache."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Das geht nicht, du bist an dem Wochenende bei mir und das weißt du ganz genau.",
       "quality": "unhelpful",
-      "feedback": "Du machst den Besuchstermin zum Konkurrenzargument gegen die Freundschaft.",
+      "feedback": "Du machst den Besuchstermin zum Konkurrenzargument gegen die Freundschaft. Erkenne an, dass die Freundschaft wichtig ist, und prüfe sachlich, welche Terminlösung möglich ist.",
       "intent": "Ich möchte die Besuchszeit schützen.",
       "may_land_as": "Ich muss mich zwischen Freund und Papa entscheiden."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Klar, ich verspreche dir, dass du auf jeden Fall zum Geburtstag gehen kannst.",
       "quality": "partial",
-      "feedback": "Du zeigst Verständnis, versprichst aber eine noch ungeklärte Lösung.",
+      "feedback": "Du zeigst Verständnis, versprichst aber eine noch ungeklärte Lösung. Ersetze das ungesicherte Versprechen durch eine Zusage, die notwendigen Absprachen selbst zu klären.",
       "intent": "Ich möchte Enttäuschung vermeiden.",
       "may_land_as": "Vielleicht klappt ein Versprechen wieder nicht."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Verbindet Bedürfnis, realistische Zusage und Erwachsenenkoordination.",
+        "criterion": "Verbindet den Wunsch nach Teilnahme am Geburtstag mit realistischer Erwachsenenkoordination ohne Loyalitätsdruck.",
         "levels": {
-          "0": "Erzeugt Loyalitätsdruck oder überträgt Konflikt.",
-          "1": "Verspricht eine ungeklärte Lösung.",
-          "2": "Erkennt Wunsch an, klärt selbst und informiert verlässlich."
+          "0": "Stellt Besuchszeit gegen Freundschaft oder überträgt die Klärung an das Kind.",
+          "1": "Zeigt Verständnis, verspricht aber eine noch ungeklärte Lösung.",
+          "2": "Erkennt den Wunsch an, übernimmt die Absprache selbst und informiert verlässlich über deren Ergebnis."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
