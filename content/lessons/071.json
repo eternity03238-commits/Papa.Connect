@@ -1,0 +1,109 @@
+{
+  "id": 71,
+  "version": 2,
+  "world": 8,
+  "title": "Meine Trigger",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Benennt eigene Anspannung ohne Schuldzuweisung."
+  ],
+  "scenario": {
+    "context": "Eine kurze Absprache über Schulaufgaben wird angespannt. Das Kind bemerkt deinen Stress.",
+    "child_line": "Du machst dir immer so einen Stress, Papa."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Stimmt, ich bin angespannt. Ich kümmere mich darum und spreche ruhiger.",
+      "quality": "helpful",
+      "feedback": "Du bemerkst deinen Zustand und übernimmst die Verantwortung für deine Reaktion.",
+      "intent": "Ich möchte meinen Stress selbst regulieren.",
+      "may_land_as": "Papa kümmert sich selbst um seine Stimmung."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Wenn du zuverlässiger wärst, müsste ich mir nicht ständig solche Sorgen machen.",
+      "quality": "unhelpful",
+      "feedback": "Du machst das Kind zum Auslöser und Verantwortlichen deiner Stimmung.",
+      "intent": "Ich möchte Zuverlässigkeit.",
+      "may_land_as": "Ich bin schuld an Papas Stress."
+    },
+    {
+      "id": "partial",
+      "text": "Ja, ich bin gestresst, aber du weißt ja auch, wie wichtig mir das alles ist.",
+      "quality": "partial",
+      "feedback": "Du erkennst Stress an, rechtfertigst ihn aber gegenüber dem Kind.",
+      "intent": "Ich möchte verstanden werden.",
+      "may_land_as": "Ich soll verstehen, warum Papa Druck macht."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du merkst, dass du wegen einer Note besonders gereizt bist. Formuliere eine kurze Unterbrechung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich merke, dass ich gerade angespannt bin."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich brauche einen Moment, damit ich ruhig antworten kann."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich bin gerade gestresst; das liegt bei mir. Lass uns kurz später in Ruhe reden."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Benennt eigene Anspannung ohne Schuldzuweisung.",
+        "levels": {
+          "0": "Macht das Kind für die Stimmung verantwortlich.",
+          "1": "Erkennt Stress, rechtfertigt damit aber Druck.",
+          "2": "Übernimmt Verantwortung und reguliert die eigene Reaktion."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein vergessenes Heft löst bei dir unerwartet Ärger aus.",
+    "prompt": "Wie unterbrichst du den automatischen Vorwurf?",
+    "model_answer": "Ich merke, dass mich das gerade ärgert. Ich überlege kurz, bevor ich antworte."
+  },
+  "mission": {
+    "text": "Notiere für dich einen typischen Auslöser und einen alternativen Satz. Keine Kinderdetails nötig.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was löst bei mir besonders schnell Druck aus?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist ein persönlicher Trigger im Gespräch?",
+      "answer": "Ein Auslöser, auf den du besonders schnell oder stark reagierst."
+    },
+    {
+      "prompt": "Wer trägt die Verantwortung für deine Reaktion?",
+      "answer": "Du selbst als erwachsene Person."
+    },
+    {
+      "prompt": "Wie kannst du einen automatischen Vorwurf unterbrechen?",
+      "answer": "Eigene Anspannung wahrnehmen und kurz warten."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
