@@ -1,0 +1,110 @@
+{
+  "id": 5,
+  "version": 2,
+  "world": 1,
+  "title": "Freiheit und Unterstützung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "development_autonomy"
+  ],
+  "objectives": [
+    "Eine altersangemessene Wahl innerhalb konkreter Grenzen zulassen.",
+    "Eine Grenze mit sachlichem Grund statt persönlicher Abwertung erklären."
+  ],
+  "scenario": {
+    "context": "Das Kind wählt Kleidung für einen kalten Ausflug. Du möchtest sicherstellen, dass es warm genug angezogen ist.",
+    "child_line": "Ich will selbst entscheiden, was ich anziehe."
+  },
+  "options": [
+    {
+      "id": "dictate",
+      "text": "Nein, du ziehst die Sachen an, die ich dir hingelegt habe.",
+      "quality": "unhelpful",
+      "feedback": "Du übernimmst die gesamte Entscheidung, obwohl nur die Wärme eine relevante Anforderung ist. Benenne diese Grenze und lasse die restliche Wahl beim Kind.",
+      "intent": "Ich möchte verhindern, dass mein Kind friert.",
+      "may_land_as": "Ich darf gar nichts selbst entscheiden."
+    },
+    {
+      "id": "hands-off",
+      "text": "Na gut, mach, was du willst, mir ist das völlig egal.",
+      "quality": "partial",
+      "feedback": "Du gibst Freiheit, ziehst dich aber zugleich aus der notwendigen Verantwortung zurück. Autonomie bedeutet nicht, dass der Erwachsene bei einer konkreten Anforderung aufhört, Unterstützung zu geben.",
+      "intent": "Ich möchte nicht alles kontrollieren.",
+      "may_land_as": "Papa lässt mich machen, interessiert sich aber nicht dafür."
+    },
+    {
+      "id": "boundary",
+      "text": "Such dir etwas aus. Es ist kalt, eine warme Jacke brauchen wir.",
+      "quality": "helpful",
+      "feedback": "Du lässt die Wahl beim Kind und benennst die sachliche Grenze. So bleiben Eigenständigkeit und deine Verantwortung für den Ausflug miteinander vereinbar.",
+      "intent": "Ich möchte Freiheit in einem sicheren Rahmen ermöglichen.",
+      "may_land_as": "Ich darf meinen Stil wählen, die Jacke hat einen nachvollziehbaren Grund."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind will die dünne Lieblingsjacke anziehen. Nenne den konkreten Rahmen und biete eine Wahl.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Die ist heute zu dünn. Welche wärmere gefällt dir?"
+      },
+      {
+        "style": "direkt",
+        "text": "Wir sind lange draußen. Nimm eine warme Jacke; die Farbe entscheidest du."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich sehe, dass du diese Jacke magst. Heute brauchen wir etwas Wärmeres. Such dir gern eine aus."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Setzt eine konkrete notwendige Grenze und erhält Wahlmöglichkeiten.",
+        "levels": {
+          "0": "Kontrolliert die ganze Entscheidung oder lässt eine notwendige Grenze fallen.",
+          "1": "Benennt die Grenze, lässt aber keine mögliche Wahl.",
+          "2": "Erklärt den sachlichen Rahmen und überlässt die verbleibende Wahl."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte selbst entscheiden, wann es seine Aufgaben erledigt, muss aber zu einer festen Zeit los.",
+    "prompt": "Wie vereinbarst du den Zeitrahmen, ohne den ganzen Ablauf zu bestimmen?",
+    "model_answer": "Um vier müssen wir los. Ob du vorher erst eine Pause machst oder gleich anfängst, kannst du entscheiden."
+  },
+  "mission": {
+    "text": "Lass eine ungefährliche Entscheidung beim Kind und erkläre nur notwendige Grenzen. Ohne Anlass: übe an einem fiktiven Beispiel.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wo setze ich Grenzen, die eigentlich nur Vorlieben sind? Welche Wahl könnte ich offenlassen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was unterscheidet eine notwendige Grenze von einer elterlichen Vorliebe?",
+      "answer": "Eine notwendige Grenze hat einen sachlichen Grund, etwa Sicherheit oder verbindliche Absprachen."
+    },
+    {
+      "prompt": "Wie kann Freiheit und Verantwortung zusammenpassen?",
+      "answer": "Der Erwachsene setzt den notwendigen Rahmen; das Kind entscheidet innerhalb dieses Rahmens."
+    },
+    {
+      "prompt": "Wie klingt eine respektvolle Kleidergrenze bei Kälte?",
+      "answer": "Wir brauchen etwas Warmes. Welche warme Jacke möchtest du anziehen?"
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen."
+    }
+  ]
+}
