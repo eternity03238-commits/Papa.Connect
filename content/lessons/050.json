@@ -1,0 +1,111 @@
+{
+  "id": 50,
+  "version": 2,
+  "world": 5,
+  "title": "Vertrauensgespräch – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "emotional_safety",
+    "listening",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Eine belastende Mitteilung ernst nehmen, unmittelbare Sicherheit klären und notwendige Hilfe ohne Geheimhaltungsversprechen einleiten."
+  ],
+  "scenario": {
+    "context": "Das Kind berichtet beim Telefonat von wiederholtem Spott durch andere Kinder. Du weißt noch nicht, wie ernst die Lage ist.",
+    "child_line": "Ein paar Kinder machen sich über mich lustig. Sag bloß nichts."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du musst dich einfach wehren, dann lassen sie dich auch endlich in Ruhe.",
+      "quality": "unhelpful",
+      "feedback": "Du gibst einen Ratschlag, ohne die Situation oder mögliche Gefährdung zu kennen. Verantwortung für den Schutz darf nicht allein beim Kind liegen.",
+      "intent": "Ich möchte meinem Kind Mut machen.",
+      "may_land_as": "Ich muss das alleine in den Griff bekommen."
+    },
+    {
+      "id": "helpful",
+      "text": "Danke fürs Erzählen. Bist du gerade sicher? Wir schauen, welche Hilfe du brauchst.",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Mitteilung ernst und klärst zuerst aktuelle Sicherheit. Du versprichst kein Schweigen bei Gefährdung und kannst bei Bedarf gemeinsam geeignete Erwachsene einbeziehen.",
+      "intent": "Ich möchte dich schützen und deine Sicht hören.",
+      "may_land_as": "Papa nimmt mich ernst und will mich nicht alleinlassen."
+    },
+    {
+      "id": "partial",
+      "text": "Ich rufe sofort alle Eltern an, damit die wissen, was ihre Kinder getan haben.",
+      "quality": "partial",
+      "feedback": "Du willst handeln, überspringst aber die Sicherheitsklärung und mögliche Auswirkungen einer unkoordinierten Konfrontation. Bei Bedarf ist abgestimmte Hilfe sinnvoll.",
+      "intent": "Ich möchte sofort etwas gegen das Problem tun.",
+      "may_land_as": "Jetzt erfahren es alle, auch wenn ich Angst davor habe."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Morgen wollen die mich wieder abfangen.“ Formuliere eine kurze Schutzreaktion ohne Befragung nach allen Details.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Das ist ernst. Wir sorgen dafür, dass du morgen nicht allein damit bist."
+      },
+      {
+        "style": "direkt",
+        "text": "Danke, dass du es sagst. Wir klären jetzt, welche erwachsene Person dich schützen kann."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich nehme die Drohung ernst. Bist du gerade sicher? Ich werde passende Hilfe organisieren und dir erklären, was ich tue."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Nimmt eine mögliche Gefährdung ernst und übernimmt Schutzverantwortung.",
+        "levels": {
+          "0": "Bagatellisiert, verspricht Geheimhaltung oder überlässt Schutz dem Kind.",
+          "1": "Erkennt die Lage an, entscheidet aber vorschnell ohne Sicherheitsklärung.",
+          "2": "Klärt Sicherheit, bietet Schutz und notwendige Hilfe ohne Geheimhaltungszusage an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind erhält wiederholt bedrohliche Nachrichten und fürchtet eine Begegnung am nächsten Tag.",
+    "prompt": "Wie beginnst du ein Schutzgespräch?",
+    "model_answer": "Danke, dass du mir das sagst. Bist du jetzt sicher? Wir holen geeignete Hilfe, damit du damit nicht allein bist. Bei akuter Gefahr rufe ich den Notruf."
+  },
+  "mission": {
+    "text": "Übe diese Schutzreaktion fiktiv. Bei einer realen Gefährdung unterbrich das Training und kümmere dich um passende Hilfe.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Reflexe habe ich bei belastenden Mitteilungen? Wie kann ich zuerst Sicherheit und Zuhören verbinden?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist bei wiederholtem Spott mit möglicher Drohung der erste Schritt?",
+      "answer": "Ernst nehmen, aktuelle Sicherheit klären und erforderliche Unterstützung organisieren."
+    },
+    {
+      "prompt": "Warum sollte ein Kind nicht selbst eine Konfrontation lösen müssen?",
+      "answer": "Die Verantwortung für Schutz und angemessene Hilfe liegt bei Erwachsenen."
+    },
+    {
+      "prompt": "Was ist das Ziel eines Vertrauensgesprächs?",
+      "answer": "Respektvoll zuhören und bei Bedarf schützen, nicht möglichst viele Informationen aus dem Kind herausbekommen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

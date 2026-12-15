@@ -1,0 +1,110 @@
+{
+  "id": 45,
+  "version": 2,
+  "world": 5,
+  "title": "Emotionale Validierung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "development_autonomy"
+  ],
+  "objectives": [
+    "Ein Gefühl anerkennen und gleichzeitig eine sachlich notwendige Grenze aufrechterhalten."
+  ],
+  "scenario": {
+    "context": "Ein vereinbarter Abholtermin steht fest. Das Kind möchte länger bei einem Freund bleiben.",
+    "child_line": "Es ist so unfair, dass ich früher heim muss."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Das ist überhaupt nicht unfair, du hast einfach keine Ahnung von Planung.",
+      "quality": "unhelpful",
+      "feedback": "Du bestreitest das Erleben und greifst die Person an. Der Termin kann auch dann gelten, wenn das Kind darüber enttäuscht ist.",
+      "intent": "Ich möchte erklären, warum der Termin gilt.",
+      "may_land_as": "Ich darf die Regel nicht einmal unfair finden."
+    },
+    {
+      "id": "helpful",
+      "text": "Du wärst gern länger geblieben. Wir müssen trotzdem um sechs los.",
+      "quality": "helpful",
+      "feedback": "Du erkennst den Wunsch an, ohne über das Gefühl zu streiten. Gleichzeitig bleibt die vereinbarte Grenze verständlich und klar.",
+      "intent": "Ich möchte Verständnis zeigen und die Absprache einhalten.",
+      "may_land_as": "Papa versteht meinen Wunsch, auch wenn ich früher gehen muss."
+    },
+    {
+      "id": "partial",
+      "text": "Okay, dann bleib eben länger, wenn dich das so sehr ärgert.",
+      "quality": "partial",
+      "feedback": "Du gibst dem Gefühl Raum, lässt aber die notwendige Absprache ungeprüft fallen. Gefühle anzuerkennen bedeutet nicht, jede Grenze aufzugeben.",
+      "intent": "Ich möchte die Enttäuschung vermeiden.",
+      "may_land_as": "Papa ändert Regeln, wenn ich mich genug ärgere."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Aber alle anderen dürfen bleiben!“ Antworte respektvoll und halte die konkrete Abfahrtszeit ein.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Das ist ärgerlich. Wir müssen trotzdem los."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich verstehe, dass du gern bei den anderen wärst. Um sechs fahren wir heute."
+      },
+      {
+        "style": "empathisch",
+        "text": "Du hättest gern dieselbe Zeit wie die anderen. Heute klappt das nicht, wir können für ein anderes Mal anders planen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Erkennt Enttäuschung an, ohne über ihre Berechtigung zu streiten.",
+        "levels": {
+          "0": "Wertet das Gefühl ab oder greift das Kind an.",
+          "1": "Benennt das Gefühl, lässt aber die notwendige Grenze fallen.",
+          "2": "Erkennt den Wunsch an und hält den sachlichen Rahmen ein."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind ist verärgert, weil es vor einem frühen Schulmorgen nicht länger spielen kann.",
+    "prompt": "Wie akzeptierst du das Gefühl und hältst die Schlafenszeit?",
+    "model_answer": "Ich verstehe, dass du weiterspielen möchtest. Heute ist trotzdem um neun Schluss."
+  },
+  "mission": {
+    "text": "Übe einen Satz mit Anerkennung und klarer Grenze. Nutze ihn nur bei einer tatsächlichen nötigen Absprache oder fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Gefühle fallen mir schwer, wenn ich eine Grenze setze? Wie kann beides nebeneinanderstehen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was bedeutet ein Gefühl validieren?",
+      "answer": "Das Erleben ernst nehmen, ohne zwingend jeder Bewertung oder Forderung zuzustimmen."
+    },
+    {
+      "prompt": "Musst du eine notwendige Grenze aufheben, um Verständnis zu zeigen?",
+      "answer": "Nein. Verständnis und eine sachliche Grenze sind vereinbar."
+    },
+    {
+      "prompt": "Wie klingt eine respektvolle Grenze bei Enttäuschung?",
+      "answer": "Ich sehe, dass du gern länger bleiben würdest. Heute müssen wir trotzdem gehen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
