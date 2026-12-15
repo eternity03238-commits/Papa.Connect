@@ -22,7 +22,7 @@
   "options": [
     {
       "id": "respect",
-      "text": "Vor der Klasse zu stehen kann echt unangenehm sein. Was macht dir am meisten Sorgen?",
+      "text": "Das klingt unangenehm. Was macht dir am meisten Sorgen?",
       "quality": "helpful",
       "feedback": "Du nimmst die Situation ernst, ohne zu behaupten, genau zu wissen, wie es dem Kind geht. Du lädst es ein, die Sorge zu beschreiben, und kannst anschließend fragen, ob Hilfe gewünscht ist.",
       "intent": "Ich möchte verstehen, was daran schwierig ist.",
@@ -30,7 +30,7 @@
     },
     {
       "id": "mock",
-      "text": "Haha, deswegen? Du bist doch kein Baby mehr.",
+      "text": "Haha, deswegen hast du Angst? Du bist doch kein Baby mehr.",
       "quality": "unhelpful",
       "feedback": "Du machst die Unsicherheit lächerlich und verknüpfst sie mit Unreife. Das ist abwertend; selbst wenn du Mut machen wolltest, braucht das Kind eine ernsthafte Reaktion.",
       "intent": "Ich möchte die Angst mit Humor kleiner machen.",
@@ -38,7 +38,7 @@
     },
     {
       "id": "reassure",
-      "text": "Ach, das klappt bestimmt. Mach dir keinen Kopf.",
+      "text": "Ach, das klappt bestimmt. Mach dir darüber keinen Kopf.",
       "quality": "partial",
       "feedback": "Du möchtest beruhigen und verspotten nicht. Die Zusicherung überspringt aber die konkrete Sorge und kann das Gefühl unbeabsichtigt kleinmachen.",
       "intent": "Ich möchte Zuversicht vermitteln.",
@@ -115,6 +115,11 @@
       "version": 2,
       "date": "2026-12-14",
       "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review PR #22: Sicherheitsbezug, Formulierung oder Längenbalance redaktionell korrigiert; Fachprüfung offen."
     }
   ]
 }
