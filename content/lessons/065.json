@@ -1,0 +1,109 @@
+{
+  "id": 65,
+  "version": 2,
+  "world": 7,
+  "title": "Motivation statt Druck",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Verbindet Wahlmöglichkeit und realistische Lernstruktur."
+  ],
+  "scenario": {
+    "context": "Eine kurze Matheübung war geplant; das Kind möchte jetzt eine Pause.",
+    "child_line": "Ich will jetzt nicht Mathe üben."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Du brauchst eine Pause. Wann passt die vereinbarte Übung heute besser?",
+      "quality": "helpful",
+      "feedback": "Du erkennst das Bedürfnis an und vereinbarst einen realistischen Zeitpunkt.",
+      "intent": "Ich möchte Struktur und Wahl verbinden.",
+      "may_land_as": "Ich habe Einfluss darauf, wann ich lerne."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Wenn du jetzt nicht lernst, kannst du das Spielen heute ganz vergessen.",
+      "quality": "unhelpful",
+      "feedback": "Du drohst mit Verlust, statt den konkreten Lernrahmen zu klären.",
+      "intent": "Ich möchte die Übung sicherstellen.",
+      "may_land_as": "Ich muss lernen, damit mir nichts weggenommen wird."
+    },
+    {
+      "id": "partial",
+      "text": "Dann lassen wir Mathe einfach sein, wenn du gerade keine Lust hast.",
+      "quality": "partial",
+      "feedback": "Du respektierst die Stimmung, lässt die notwendige Absprache aber offen.",
+      "intent": "Ich möchte Streit vermeiden.",
+      "may_land_as": "Die Absprache ist wohl unwichtig."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind schlägt nach dem Essen zehn Minuten vor. Antworte mit klarer, begrenzter Absprache.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klingt gut, zehn Minuten nach dem Essen."
+      },
+      {
+        "style": "direkt",
+        "text": "Okay, danach schauen wir, was du brauchst."
+      },
+      {
+        "style": "empathisch",
+        "text": "Wir probieren zehn Minuten nach dem Essen. Wenn es schwierig wird, besprechen wir den nächsten Schritt."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Verbindet Wahlmöglichkeit und realistische Lernstruktur.",
+        "levels": {
+          "0": "Droht oder setzt Druckmittel ein.",
+          "1": "Lässt die notwendige Absprache ungeklärt.",
+          "2": "Vereinbart einen klaren, gemeinsam tragbaren nächsten Schritt."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Eine Vokabelübung steht an, das Kind ist müde.",
+    "prompt": "Wie bietest du einen machbaren Rahmen an?",
+    "model_answer": "Willst du erst kurz Pause machen und danach fünf Wörter üben?"
+  },
+  "mission": {
+    "text": "Plane eine kurze Lernphase mit Wahlmöglichkeit; übe fiktiv, wenn keine Unterstützung gewünscht ist.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie reagiere ich auf fehlende Lernlust?"
+  },
+  "recall": [
+    {
+      "prompt": "Was fördert Eigenständigkeit beim Lernen?",
+      "answer": "Ein klarer Rahmen mit echten Wahlmöglichkeiten."
+    },
+    {
+      "prompt": "Muss eine Pause Lernverweigerung bedeuten?",
+      "answer": "Nein, sie kann ein sinnvoller Teil des Ablaufs sein."
+    },
+    {
+      "prompt": "Was unterscheidet Struktur von Druck?",
+      "answer": "Struktur klärt Erwartungen; Druck droht oder beschämt."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
