@@ -1,0 +1,109 @@
+{
+  "id": 92,
+  "version": 2,
+  "world": 10,
+  "title": "Erinnerungen schaffen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact"
+  ],
+  "objectives": [
+    "Teilt Erinnerungen ohne Leistungsanspruch oder Pflicht."
+  ],
+  "scenario": {
+    "context": "Das Kind erinnert sich lachend an ein gemeinsames Küchenmissgeschick.",
+    "child_line": "Weißt du noch, als unsere Pizza verbrannt ist?"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Ja, das lag daran, dass du damals nicht richtig aufgepasst hast.",
+      "quality": "unhelpful",
+      "feedback": "Du machst aus einer gemeinsamen Erinnerung einen Vorwurf.",
+      "intent": "Ich möchte erklären, was schiefging.",
+      "may_land_as": "Papa sucht auch hier nach meinem Fehler."
+    },
+    {
+      "id": "helpful",
+      "text": "Klar! Weißt du noch, wie wir danach einfach Brot gegessen haben?",
+      "quality": "helpful",
+      "feedback": "Du greifst den gemeinsamen Moment auf, ohne ihn zu bewerten.",
+      "intent": "Ich möchte die Erinnerung gemeinsam genießen.",
+      "may_land_as": "Wir dürfen über unser gemeinsames Missgeschick lachen."
+    },
+    {
+      "id": "partial",
+      "text": "Ja, nächstes Mal machen wir aber eine richtige Pizza ohne solche Fehler.",
+      "quality": "partial",
+      "feedback": "Du erinnerst dich, lenkst aber auf Optimierung und das bessere Ergebnis.",
+      "intent": "Ich möchte nächstes Mal ein besseres Ergebnis.",
+      "may_land_as": "Ich soll es nächstes Mal besser machen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind erzählt ein weiteres lustiges Detail. Reagiere, ohne eine neue Aktivität daraus zu verlangen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Stimmt, das hatte ich fast vergessen!"
+      },
+      {
+        "style": "direkt",
+        "text": "Das war wirklich ein lustiger Abend."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich erinnere mich gern daran. Schön, dass du die Geschichte noch weißt."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Teilt Erinnerungen ohne Leistungsanspruch oder Pflicht.",
+        "levels": {
+          "0": "Verwandelt die Erinnerung in Kritik.",
+          "1": "Erinnert sich, fordert aber ein besseres nächstes Ergebnis.",
+          "2": "Greift den gemeinsamen Moment zugewandt auf."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein gemeinsames Bastelprojekt war nie fertig geworden, ihr hattet trotzdem Spaß.",
+    "prompt": "Wie erinnerst du daran ohne Bewertung?",
+    "model_answer": "Das Basteln hat Spaß gemacht, auch wenn wir das Modell nie fertiggebaut haben."
+  },
+  "mission": {
+    "text": "Notiere für dich einen schönen gemeinsamen Moment; teile ihn nur, wenn er passend ist.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche gewöhnlichen gemeinsamen Momente sind mir wichtig?"
+  },
+  "recall": [
+    {
+      "prompt": "Brauchen gute Erinnerungen ein perfektes Ergebnis?",
+      "answer": "Nein, auch kleine oder misslungene gemeinsame Unternehmungen können schön sein."
+    },
+    {
+      "prompt": "Wie teilst du eine Erinnerung ohne Druck?",
+      "answer": "Erwähne sie freundlich, ohne Wiederholung oder Antwort einzufordern."
+    },
+    {
+      "prompt": "Was ist bei einem peinlichen Erlebnis wichtig?",
+      "answer": "Nur darüber lachen oder es teilen, wenn das Kind sich damit wohlfühlt."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
