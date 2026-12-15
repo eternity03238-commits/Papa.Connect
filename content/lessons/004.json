@@ -22,7 +22,7 @@
   "options": [
     {
       "id": "plan",
-      "text": "Klar. Lass uns schauen, wann wir beide noch etwas zusammen machen wollen.",
+      "text": "Klar. Wann wollen wir beide noch etwas zusammen machen?",
       "quality": "helpful",
       "feedback": "Du respektierst die Freundschaft und bringst deinen Wunsch nach gemeinsamer Zeit ohne Konkurrenz ein. Die Planung bleibt eine Einladung, keine emotionale Schuld.",
       "intent": "Ich möchte Platz für beide Beziehungen schaffen.",
