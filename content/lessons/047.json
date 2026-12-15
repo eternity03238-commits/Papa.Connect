@@ -1,0 +1,110 @@
+{
+  "id": 47,
+  "version": 2,
+  "world": 5,
+  "title": "Wut verstehen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Wut als Gefühl zulassen und konkrete verletzende Handlungen begrenzen."
+  ],
+  "scenario": {
+    "context": "Nach einem Streit kommt das Kind gereizt ins Gespräch und beginnt, andere zu beschimpfen.",
+    "child_line": "Alle nerven mich!"
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Du bist gerade richtig genervt. Erzähl gern, aber bitte ohne Beleidigungen.",
+      "quality": "helpful",
+      "feedback": "Du erkennst den sichtbaren Ärger an und benennst eine konkrete Verhaltensgrenze. Das Kind muss das Gefühl nicht abstellen, um gehört zu werden.",
+      "intent": "Ich möchte zuhören und respektvolle Grenzen halten.",
+      "may_land_as": "Ich darf wütend sein, aber andere nicht beleidigen."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Hör auf, so wütend zu sein. Mit dem Ton brauchst du gar nicht anzukommen.",
+      "quality": "unhelpful",
+      "feedback": "Du verlangst, dass das Gefühl verschwindet, statt die konkrete Handlung zu begrenzen. Wut darf da sein; respektvolle Sprache kann trotzdem eine Grenze sein.",
+      "intent": "Ich möchte einen respektvollen Umgang.",
+      "may_land_as": "Ich darf nicht wütend sein, wenn ich mit Papa rede."
+    },
+    {
+      "id": "partial",
+      "text": "Ja, die sind bestimmt alle blöd. Lass ruhig alles an ihnen aus.",
+      "quality": "partial",
+      "feedback": "Du bestätigst pauschale Abwertungen und unterstellst den anderen Motive. Verständnis für Wut braucht keine Zustimmung zu Beschimpfungen.",
+      "intent": "Ich möchte auf der Seite meines Kindes stehen.",
+      "may_land_as": "Wenn ich wütend bin, darf ich andere fertig machen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Dann red ich eben gar nicht!“ Akzeptiere die Pause und halte die Grenze.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, nimm dir Ruhe. Wir können später reden."
+      },
+      {
+        "style": "direkt",
+        "text": "Du musst jetzt nicht erzählen. Die Beleidigungen lassen wir trotzdem."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich sehe, dass du gerade Abstand brauchst. Wir sprechen später, wenn du möchtest."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Trennt Gefühl von Verhalten und setzt eine konkrete respektvolle Grenze.",
+        "levels": {
+          "0": "Verbietet Wut oder erlaubt verletzendes Verhalten.",
+          "1": "Erkennt Wut an, lässt die Grenze aber unklar.",
+          "2": "Erkennt Wut an und begrenzt die konkrete Handlung, nicht die Person."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind schlägt aus Ärger gegen eine Tür.",
+    "prompt": "Wie reagierst du mit Vorrang für Sicherheit?",
+    "model_answer": "Ich sehe, dass du wütend bist. Hör bitte auf, gegen die Tür zu schlagen; wir gehen erst einmal einen Schritt auseinander."
+  },
+  "mission": {
+    "text": "Übe eine klare Grenze, die ein Verhalten statt das Gefühl benennt. Bei akuter Gefahr hat Sicherheit Vorrang; kein Konflikt muss für eine Mission provoziert werden.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Wutreaktion löst bei mir selbst Ärger aus? Welche Grenze kann ich ruhig benennen?"
+  },
+  "recall": [
+    {
+      "prompt": "Darf Wut da sein, wenn schädliches Verhalten gestoppt wird?",
+      "answer": "Ja. Gefühle und Handlungen sind verschieden."
+    },
+    {
+      "prompt": "Wie formulierst du eine Grenze bei Beleidigungen?",
+      "answer": "Ich höre dir zu, aber bitte ohne Beleidigungen."
+    },
+    {
+      "prompt": "Was hat bei akuter körperlicher Gefahr Vorrang?",
+      "answer": "Sicherheit herstellen und bei Bedarf geeignete Hilfe holen, bevor ein Gespräch weitergeht."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

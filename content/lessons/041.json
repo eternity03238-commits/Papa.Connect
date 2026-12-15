@@ -1,0 +1,109 @@
+{
+  "id": 41,
+  "version": 2,
+  "world": 5,
+  "title": "Gefühle sind keine Schwäche",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety"
+  ],
+  "objectives": [
+    "Eine Gefühlsäußerung ernst nehmen, ohne sie als Zeichen von Schwäche zu bewerten."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt von einer unangenehmen Situation auf dem Schulhof.",
+    "child_line": "Ich war heute kurz vorm Heulen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Da musst du dich zusammenreißen, vor anderen Kindern erst recht.",
+      "quality": "unhelpful",
+      "feedback": "Die Aufforderung verbindet sichtbare Gefühle mit mangelnder Stärke. Das Kind könnte lernen, Gefühle zu verbergen, statt Unterstützung zu suchen.",
+      "intent": "Ich möchte, dass mein Kind sich behaupten kann.",
+      "may_land_as": "Ich darf nicht zeigen, wenn mich etwas trifft."
+    },
+    {
+      "id": "helpful",
+      "text": "Das muss dich ziemlich getroffen haben. Möchtest du erzählen, was war?",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Mitteilung auf und formulierst die mögliche Belastung vorsichtig. Das Kind darf selbst entscheiden, ob es mehr erzählen möchte.",
+      "intent": "Ich möchte verstehen, was dich berührt hat.",
+      "may_land_as": "Ich darf erzählen, dass mir fast die Tränen gekommen sind."
+    },
+    {
+      "id": "partial",
+      "text": "Ach, zum Glück hast du nicht geweint. Dann war es wohl nicht so schlimm.",
+      "quality": "partial",
+      "feedback": "Du versuchst zu beruhigen, bewertest aber das Ausbleiben von Tränen positiv. Ob jemand weint, sagt nicht sicher, wie belastend etwas war.",
+      "intent": "Ich möchte das Erlebnis weniger schlimm erscheinen lassen.",
+      "may_land_as": "Solange ich nicht weine, ist wohl alles in Ordnung."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, es habe sich für seine Tränen geschämt. Antworte ohne Mutprobe oder Lob für das Unterdrücken von Gefühlen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du musst dich für Tränen nicht schämen."
+      },
+      {
+        "style": "direkt",
+        "text": "Weinen ist keine Schwäche. Was passiert ist, darf dich treffen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich verstehe, dass dir das vor anderen unangenehm war. Bei mir musst du dich dafür nicht verstecken."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Nimmt Gefühle an, ohne Ausdruck als Schwäche zu etikettieren.",
+        "levels": {
+          "0": "Beschämt oder fordert Unterdrückung.",
+          "1": "Beruhigt, bewertet aber den Gefühlsausdruck.",
+          "2": "Erkennt die Erfahrung an und lässt Ausdruck oder Ruhe zu."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind wird beim Abschied traurig.",
+    "prompt": "Was sagst du, ohne es zum Tapfersein zu drängen?",
+    "model_answer": "Abschiede können traurig machen. Du darfst traurig sein."
+  },
+  "mission": {
+    "text": "Achte auf eigene Sätze über Tapferkeit und Gefühle. Formuliere bei Gelegenheit oder fiktiv eine nicht wertende Alternative.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Gefühlsäußerungen habe ich als Schwäche eingeordnet? Was kann ich anders vermitteln?"
+  },
+  "recall": [
+    {
+      "prompt": "Sind Tränen ein zuverlässiger Maßstab für Belastung?",
+      "answer": "Nein. Menschen zeigen Gefühle unterschiedlich."
+    },
+    {
+      "prompt": "Was unterscheidet Gefühl und Verhalten?",
+      "answer": "Ein Gefühl darf da sein; schädliches Verhalten kann trotzdem begrenzt werden."
+    },
+    {
+      "prompt": "Wie reagierst du auf Scham über Tränen?",
+      "answer": "Nimm die Scham ernst und mache deutlich, dass das Kind Gefühle nicht verstecken muss."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
