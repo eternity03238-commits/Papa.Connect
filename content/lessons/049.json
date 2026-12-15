@@ -1,0 +1,110 @@
+{
+  "id": 49,
+  "version": 2,
+  "world": 5,
+  "title": "Gefühle als Vater zeigen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "contact"
+  ],
+  "objectives": [
+    "Ein eigenes Gefühl altersgerecht mitteilen, ohne das Kind für seine Regulation verantwortlich zu machen."
+  ],
+  "scenario": {
+    "context": "Du klingst im Telefonat nach einem anstrengenden Tag bedrückt. Das Kind fragt nach.",
+    "child_line": "Warum klingst du so traurig?"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Weil ich dich so selten sehe und du mich auch kaum von dir aus anrufst.",
+      "quality": "unhelpful",
+      "feedback": "Du machst dein Gefühl vom Kontaktverhalten des Kindes abhängig. Das kann es in eine Verantwortung für deine Stimmung bringen, die bei Erwachsenen bleiben sollte.",
+      "intent": "Ich möchte ausdrücken, dass ich mein Kind vermisse.",
+      "may_land_as": "Ich bin schuld daran, dass Papa traurig ist."
+    },
+    {
+      "id": "partial",
+      "text": "Ach, nichts. Erwachsene dürfen vor Kindern nicht traurig sein, vergiss das einfach.",
+      "quality": "partial",
+      "feedback": "Du versuchst, das Kind nicht zu belasten, verleugnest aber das hörbare Gefühl. Eine kurze, altersgerechte Erklärung kann Orientierung geben.",
+      "intent": "Ich möchte das Kind vor meinen Sorgen schützen.",
+      "may_land_as": "Ich merke etwas, aber Papa sagt, ich soll es ignorieren."
+    },
+    {
+      "id": "helpful",
+      "text": "Ich hatte einen anstrengenden Tag. Ich kümmere mich darum, du musst nichts lösen.",
+      "quality": "helpful",
+      "feedback": "Du benennst die Belastung knapp und übernimmst selbst die Verantwortung. Das Kind muss dich weder trösten noch nach Details fragen.",
+      "intent": "Ich möchte ehrlich sein, ohne dich zu belasten.",
+      "may_land_as": "Papa darf traurig sein, und ich bin nicht dafür verantwortlich."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt, ob es dich länger anrufen soll, damit du dich besser fühlst. Entlaste es.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Nein, du musst mich nicht aufmuntern."
+      },
+      {
+        "style": "direkt",
+        "text": "Danke für den Gedanken. Ich kümmere mich selbst um meinen Tag."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das ist lieb von dir. Ich freue mich über Kontakt, aber du musst nicht länger telefonieren, damit es mir besser geht."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Hält Verantwortung für die eigene Stimmung beim Erwachsenen.",
+        "levels": {
+          "0": "Verknüpft Wohlbefinden mit Kontakt oder Trost des Kindes.",
+          "1": "Benennt das Gefühl, lässt die Verantwortung unklar.",
+          "2": "Teilt kurz ein eigenes Gefühl und entlastet ausdrücklich von Verantwortung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du bist nach einem Konflikt mit einer anderen erwachsenen Person gereizt.",
+    "prompt": "Wie erklärst du deine Stimmung, ohne das Kind in den Konflikt einzubeziehen?",
+    "model_answer": "Ich bin gerade gestresst wegen einer Erwachsenensache. Ich kläre das selbst; das hat nichts mit dir zu tun."
+  },
+  "mission": {
+    "text": "Formuliere einen altersgerechten Satz über eine eigene Stimmung, ohne das Kind um Trost zu bitten. Das kann fiktiv bleiben.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann teile ich eigene Gefühle aus einem Bedürfnis nach Trost? Wen kann ich als Erwachsenen stattdessen ansprechen?"
+  },
+  "recall": [
+    {
+      "prompt": "Dürfen Erwachsene vor Kindern eigene Gefühle benennen?",
+      "answer": "Ja, kurz und altersgerecht, ohne dem Kind Verantwortung für ihre Regulation zu geben."
+    },
+    {
+      "prompt": "Was ist ein Warnsignal beim Mitteilen von Sehnsucht?",
+      "answer": "Wenn das Kind für die Stimmung des Erwachsenen verantwortlich gemacht wird."
+    },
+    {
+      "prompt": "Wie entlastest du ein Kind, das dich trösten möchte?",
+      "answer": "Wertschätze den Gedanken und erkläre, dass du dich selbst um deine Belastung kümmerst."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
