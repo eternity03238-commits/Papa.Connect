@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Dafür bist du noch zu jung, ich entscheide solche Dinge weiterhin für dich.",
       "quality": "unhelpful",
-      "feedback": "Du lehnst Selbstständigkeit pauschal ab, ohne die konkrete Fähigkeit zu prüfen.",
+      "feedback": "Du lehnst Selbstständigkeit pauschal ab, ohne die konkrete Fähigkeit zu prüfen. Prüfe, welche Entscheidung bereits selbstständig getroffen werden kann, statt sie aufgrund des Alters pauschal abzulehnen.",
       "intent": "Ich möchte das Kind schützen.",
       "may_land_as": "Papa traut mir nichts zu."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Okay. Was regelst du selbst, und wobei brauchst du noch Unterstützung?",
       "quality": "helpful",
-      "feedback": "Du klärst die konkrete Entscheidung und bleibst bedarfsbezogen verfügbar.",
+      "feedback": "Du klärst die konkrete Entscheidung und bleibst bedarfsbezogen verfügbar. Kläre bei einer Verabredung nur die notwendigen Informationen und überlasse dem Kind die übrige Organisation.",
       "intent": "Ich möchte Verantwortung schrittweise übertragen.",
       "may_land_as": "Ich kann eigenständig handeln und trotzdem Hilfe bekommen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, dann mach alles allein, ich mische mich ab jetzt nicht mehr ein.",
       "quality": "partial",
-      "feedback": "Du gewährst Freiheit, ziehst Unterstützung aber vollständig zurück.",
+      "feedback": "Du gewährst Freiheit, ziehst Unterstützung aber vollständig zurück. Biete bei Bedarf Unterstützung an und behalte notwendige Sicherheitsabsprachen bei.",
       "intent": "Ich möchte nicht kontrollieren.",
       "may_land_as": "Wenn ich selbstständig sein will, bekomme ich keine Hilfe mehr."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "development_autonomy",
-        "criterion": "Überträgt altersangemessene Verantwortung mit einem sicheren Rahmen.",
+        "criterion": "Überträgt altersangemessene Verantwortung innerhalb eines konkret begründeten sicheren Rahmens.",
         "levels": {
-          "0": "Kontrolliert pauschal oder gibt notwendige Verantwortung ab.",
-          "1": "Lässt Freiheit mit unklarem Rahmen.",
-          "2": "Klärt notwendige Grenzen und lässt die eigene Entscheidung beim Kind."
+          "0": "Kontrolliert pauschal jede Entscheidung oder gibt notwendige Schutzverantwortung vollständig ab.",
+          "1": "Lässt Eigenständigkeit zu, klärt aber notwendige Absprachen oder verfügbare Hilfe nicht.",
+          "2": "Vereinbart beispielsweise den notwendigen Zeit- oder Sicherheitsrahmen und überlässt die Organisation im Übrigen dem Kind."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
