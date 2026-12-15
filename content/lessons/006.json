@@ -30,7 +30,7 @@
     },
     {
       "id": "allow",
-      "text": "Okay, muss nichts Besonderes sein. Ich kann dir kurz von mir erzählen.",
+      "text": "Okay, muss nichts Besonderes sein. Soll ich kurz erzählen?",
       "quality": "helpful",
       "feedback": "Du akzeptierst die Antwort und bietest einen wechselseitigen Kontakt an, ohne eine weitere Auskunft zu verlangen. Wenn das Kind auch dafür keine Zeit hat, respektiere das Ende.",
       "intent": "Ich möchte Kontakt ohne Erzählpflicht ermöglichen.",
