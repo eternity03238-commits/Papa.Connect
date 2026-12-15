@@ -36,7 +36,7 @@
     },
     {
       "id": "helpful",
-      "text": "Alles klar. Ich schicke dir später vielleicht einen kleinen Gruß, ohne Antwortpflicht.",
+      "text": "Alles klar. Vielleicht schicke ich dir später einen Gruß, ohne Antwortpflicht.",
       "quality": "helpful",
       "feedback": "Du nutzt eine asynchrone Alternative und lässt Reaktion und Zeitpunkt offen. Auch gar keine Nachricht kann passend sein, wenn das Kind Ruhe möchte.",
       "intent": "Ich möchte Verbindung ohne Verpflichtung ermöglichen.",
