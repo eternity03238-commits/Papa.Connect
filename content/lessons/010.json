@@ -1,0 +1,130 @@
+{
+  "id": 10,
+  "version": 2,
+  "world": 1,
+  "title": "Die Welt mit elf – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "development_autonomy",
+    "listening",
+    "contact"
+  ],
+  "objectives": [
+    "Müdigkeit, Selbstständigkeit und Freundschaften in einer kombinierten Situation berücksichtigen.",
+    "Einen Kontaktwunsch ohne Schuldgefühl oder unnötige Kontrolle formulieren."
+  ],
+  "scenario": {
+    "context": "Das Kind hatte einen anstrengenden Schultag und möchte den Nachmittag selbst gestalten. Du wolltest eigentlich länger telefonieren.",
+    "child_line": "Schule war anstrengend. Ich will lieber mit meinem Freund spielen."
+  },
+  "options": [
+    {
+      "id": "conditional",
+      "text": "Okay, geh spielen, aber später erzählst du mir dann alles ausführlich.",
+      "quality": "partial",
+      "feedback": "Du respektierst den unmittelbaren Wunsch, machst daraus aber eine spätere Berichtspflicht. Eine freiwillige Einladung wäre weniger belastend.",
+      "intent": "Ich möchte die Geschichte später in Ruhe hören.",
+      "may_land_as": "Ich muss das Gespräch später nachholen."
+    },
+    {
+      "id": "combine",
+      "text": "Klingt nach einem langen Tag. Viel Spaß beim Spielen, wir hören uns.",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Belastung auf, ohne Details einzufordern, und respektierst Freundschaft und Gesprächsgrenze. Ein späterer Kontakt bleibt möglich, ohne jetzt eine Verpflichtung zu schaffen.",
+      "intent": "Ich möchte die Lage verstehen und Freiraum geben.",
+      "may_land_as": "Papa hat gehört, dass ich müde bin, und lässt mich spielen."
+    },
+    {
+      "id": "pressure",
+      "text": "Erzähl erst mal genau, was in der Schule war. Dein Freund kann warten.",
+      "quality": "unhelpful",
+      "feedback": "Du übergehst sowohl die Belastung als auch den Wunsch nach eigener Zeit. Das Kind soll erst einen Bericht liefern, bevor es gehen darf.",
+      "intent": "Ich möchte erfahren, was in der Schule passiert ist.",
+      "may_land_as": "Ich muss erst Papa zufriedenstellen, bevor ich spielen darf."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind ergänzt: „Ich packe morgen selbst meine Sachen, okay?“ Antworte in höchstens zwei Sätzen und verbinde Zutrauen mit einem freundlichen Abschluss.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, mach du. Viel Spaß jetzt!"
+      },
+      {
+        "style": "direkt",
+        "text": "Passt, wenn du Hilfe brauchst, sag Bescheid. Schön, dich kurz gehört zu haben."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich traue dir das zu. Wir müssen jetzt nicht weiterreden, viel Spaß mit deinem Freund."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Überlässt altersangemessene Entscheidungen dem Kind.",
+        "levels": {
+          "0": "Übernimmt oder verlangt unnötige Kontrolle.",
+          "1": "Erlaubt die Entscheidung mit unnötiger Gegenleistung.",
+          "2": "Respektiert die Entscheidung und bietet Hilfe bei Bedarf an."
+        }
+      },
+      {
+        "dimension": "listening",
+        "criterion": "Greift die berichtete Belastung ohne unbelegte Deutung auf.",
+        "levels": {
+          "0": "Ignoriert die Mitteilung oder fordert Rechtfertigung.",
+          "1": "Reagiert allgemein freundlich.",
+          "2": "Erkennt den langen Tag an oder greift ein konkret genanntes Detail auf."
+        }
+      },
+      {
+        "dimension": "contact",
+        "criterion": "Respektiert Kontaktende und Freundschaft.",
+        "levels": {
+          "0": "Drängt auf längeres Gespräch oder Abwertung von Freunden.",
+          "1": "Akzeptiert das Ende mit einer Ersatzpflicht.",
+          "2": "Schließt freundlich ohne neue Verpflichtung ab."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind hat einen neuen Stundenplan, möchte ihn selbst organisieren und ist gerade mit Freunden verabredet.",
+    "prompt": "Wie verbindest du Interesse, Zutrauen und Freiraum?",
+    "model_answer": "Ein neuer Plan, okay. Probier aus, wie du ihn organisierst; bei Bedarf helfe ich. Viel Spaß bei deinen Freunden."
+  },
+  "mission": {
+    "text": "Wähle eine Fähigkeit aus Welt 1 und übe sie bei einer freiwilligen Gelegenheit oder fiktiv. Reflektiere nur dein eigenes Verhalten.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Form von Selbstständigkeit möchte ich mehr respektieren? Was kann ich tun, wenn mir das schwerfällt?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist bei einem müden Kind, das Freunde treffen möchte, ein hilfreicher erster Schritt?",
+      "answer": "Belastung anerkennen und den geäußerten Wunsch respektieren, ohne einen Bericht einzufordern."
+    },
+    {
+      "prompt": "Wie kann Unterstützung Autonomie fördern?",
+      "answer": "Indem sie bedarfsbezogen angeboten wird und eine altersangemessene Entscheidung beim Kind bleibt."
+    },
+    {
+      "prompt": "Was belegt der Abschluss einer Lernwelt?",
+      "answer": "Bearbeitete Übungen, nicht die tatsächliche Qualität einer Beziehung."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen."
+    }
+  ]
+}
