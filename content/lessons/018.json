@@ -1,0 +1,110 @@
+{
+  "id": 18,
+  "version": 2,
+  "world": 2,
+  "title": "Erinnern ohne Verdrehen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Unsichere Erinnerungen ausdrücklich als unsicher kennzeichnen und Korrekturen übernehmen."
+  ],
+  "scenario": {
+    "context": "Du verwechselst bei einem Gespräch zwei Freunde. Das Kind korrigiert dich.",
+    "child_line": "Nein, das war nicht Tom, das war Ben."
+  },
+  "options": [
+    {
+      "id": "admit",
+      "text": "Ah, Ben. Danke, ich hatte die Namen wohl verwechselt.",
+      "quality": "helpful",
+      "feedback": "Du übernimmst die korrigierte Information und markierst die eigene Erinnerung als fehlbar. So bleibt der Gesprächsfaden erhalten, ohne das Kind in eine Beweisrolle zu bringen.",
+      "intent": "Ich möchte die richtige Information aufnehmen.",
+      "may_land_as": "Ich darf Papa korrigieren, ohne Streit anzufangen."
+    },
+    {
+      "id": "argue",
+      "text": "Nein, du hast mir gestern ganz eindeutig Tom genannt, das weiß ich.",
+      "quality": "unhelpful",
+      "feedback": "Du behandelst deine Erinnerung als sicherer als die aktuelle Korrektur. Ein unnötiger Beweisstreit verdrängt das Thema, das das Kind eigentlich erzählen wollte.",
+      "intent": "Ich möchte nicht als unaufmerksam gelten.",
+      "may_land_as": "Ich muss erst beweisen, was ich gesagt habe."
+    },
+    {
+      "id": "brush",
+      "text": "Ja, Ben oder Tom, ist doch egal. Was ist denn dann passiert?",
+      "quality": "partial",
+      "feedback": "Du kehrst zur Geschichte zurück, tust das konkrete Detail aber als unwichtig ab. Die Korrektur anzunehmen wäre genauso kurz und zeigt mehr Aufmerksamkeit.",
+      "intent": "Ich möchte mich nicht in Namen verstricken.",
+      "may_land_as": "Papa findet den Namen nicht wichtig."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind erzählt weiter, dass Ben das Fahrrad repariert hat. Knüpfe an, ohne einen weiteren Namen zu raten.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ben hat es repariert?"
+      },
+      {
+        "style": "direkt",
+        "text": "Ah, dann hat Ben das Fahrrad wieder hinbekommen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Jetzt bin ich wieder dabei. Wie hat Ben das Fahrrad repariert?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Übernimmt die Korrektur und knüpft an den richtigen Sachverhalt an.",
+        "levels": {
+          "0": "Beharrt auf der falschen Erinnerung oder rät weitere Details.",
+          "1": "Akzeptiert die Korrektur, greift sie aber nicht auf.",
+          "2": "Nutzt die korrigierte Information und bleibt beim Thema."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du erinnerst dich nicht sicher an den Termin einer Aufführung.",
+    "prompt": "Wie fragst du, ohne einen Termin als Tatsache zu behaupten?",
+    "model_answer": "War die Aufführung am Donnerstag oder verwechsle ich das gerade?"
+  },
+  "mission": {
+    "text": "Kennzeichne eine tatsächliche Erinnerungslücke bei Gelegenheit ausdrücklich als unsicher. Sonst übe eine fiktive Korrektur.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann fällt es mir schwer, eine Verwechslung zuzugeben? Wie kann ich das Gespräch dann fortsetzen?"
+  },
+  "recall": [
+    {
+      "prompt": "Wie klingt eine ehrliche Erinnerungslücke?",
+      "answer": "Ich glaube, es war Donnerstag – stimmt das oder verwechsle ich etwas?"
+    },
+    {
+      "prompt": "Was ist eine gute Antwort auf eine Namenskorrektur?",
+      "answer": "Danke, ich hatte die Namen verwechselt."
+    },
+    {
+      "prompt": "Warum ist die Korrektur wichtiger als ein Beweisstreit?",
+      "answer": "Sie hilft, die aktuelle Geschichte zu verstehen; ein Streit lenkt davon ab."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen."
+    }
+  ]
+}
