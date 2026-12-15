@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Ja, das lag daran, dass du damals nicht richtig aufgepasst hast.",
       "quality": "unhelpful",
-      "feedback": "Du machst aus einer gemeinsamen Erinnerung einen Vorwurf.",
+      "feedback": "Du machst aus einer gemeinsamen Erinnerung einen Vorwurf. Erinnere dich gemeinsam an den Moment, ohne dem Kind im Rückblick einen Fehler vorzuwerfen.",
       "intent": "Ich möchte erklären, was schiefging.",
       "may_land_as": "Papa sucht auch hier nach meinem Fehler."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Klar! Weißt du noch, wie wir danach Brot gegessen haben?",
       "quality": "helpful",
-      "feedback": "Du greifst den gemeinsamen Moment auf, ohne ihn zu bewerten.",
+      "feedback": "Du greifst den gemeinsamen Moment auf, ohne ihn zu bewerten. Greife das lustige Detail auf und lass die Erinnerung für sich stehen, ohne daraus gleich eine neue Verabredung zu machen.",
       "intent": "Ich möchte die Erinnerung gemeinsam genießen.",
       "may_land_as": "Wir dürfen über unser gemeinsames Missgeschick lachen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Ja, nächstes Mal machen wir aber eine richtige Pizza ohne solche Fehler.",
       "quality": "partial",
-      "feedback": "Du erinnerst dich, lenkst aber auf Optimierung und das bessere Ergebnis.",
+      "feedback": "Du erinnerst dich, lenkst aber auf Optimierung und das bessere Ergebnis. Lass die Erwartung eines besseren nächsten Ergebnisses weg und freue dich über das tatsächlich gemeinsam Erlebte.",
       "intent": "Ich möchte nächstes Mal ein besseres Ergebnis.",
       "may_land_as": "Ich soll es nächstes Mal besser machen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "contact",
-        "criterion": "Teilt Erinnerungen ohne Leistungsanspruch oder Pflicht.",
+        "criterion": "Teilt eine konkrete gemeinsame Erinnerung ohne Leistungsanspruch oder neue Kontaktpflicht.",
         "levels": {
-          "0": "Verwandelt die Erinnerung in Kritik.",
-          "1": "Erinnert sich, fordert aber ein besseres nächstes Ergebnis.",
-          "2": "Greift den gemeinsamen Moment zugewandt auf."
+          "0": "Nutzt die Erinnerung für Kritik oder macht sie von einer besseren künftigen Leistung abhängig.",
+          "1": "Greift die Erinnerung auf, fordert aber eine Optimierung oder eine Wiederholung des Erlebnisses.",
+          "2": "Reagiert auf das erzählte Detail zugewandt und lässt den Moment ohne weitere Verpflichtung stehen."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
