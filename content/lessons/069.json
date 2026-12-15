@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Schule ist nun mal wichtig, wir müssen erst noch die Noten und Aufgaben klären.",
       "quality": "unhelpful",
-      "feedback": "Du ignorierst die Gesprächsgrenze und machst Schule zur Pflicht.",
+      "feedback": "Du ignorierst die Gesprächsgrenze und machst Schule zur Pflicht. Kläre notwendige Schulorganisation separat und lass jetzt ein anderes Thema zu.",
       "intent": "Ich möchte schulische Dinge im Blick behalten.",
       "may_land_as": "Papa interessiert sich nur für Schule."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Klar. Was interessiert dich gerade, oder soll ich kurz etwas erzählen?",
       "quality": "helpful",
-      "feedback": "Du respektierst den Themenwechsel und öffnest einen freiwilligen Austausch.",
+      "feedback": "Du respektierst den Themenwechsel und öffnest einen freiwilligen Austausch. Greife das freiwillig genannte Spiel auf, ohne einen späteren Schulbericht einzufordern.",
       "intent": "Ich möchte Raum für andere Interessen schaffen.",
       "may_land_as": "Meine anderen Themen zählen auch."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, aber die Hausaufgaben besprechen wir dann beim nächsten Anruf.",
       "quality": "partial",
-      "feedback": "Du verschiebst die Pflicht lediglich auf den nächsten Kontakt.",
+      "feedback": "Du verschiebst die Pflicht lediglich auf den nächsten Kontakt. Respektiere den Themenwechsel ohne Ersatzpflicht und zeige Interesse am neuen Thema.",
       "intent": "Ich möchte das Thema später klären.",
       "may_land_as": "Ich muss die Schule später nachholen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Respektiert Themenwahl jenseits schulischer Leistung.",
+        "criterion": "Respektiert den Wunsch nach einem schulfreien Gespräch und knüpft an ein freiwillig genanntes Interesse an.",
         "levels": {
-          "0": "Besteht auf Schulgespräch oder Bericht.",
-          "1": "Wechselt mit späterer Schulpflicht.",
-          "2": "Greift ein anderes Thema ohne Ersatzpflicht auf."
+          "0": "Besteht auf Schulabfrage oder macht den Themenwechsel von Auskunft abhängig.",
+          "1": "Wechselt das Thema, kündigt aber einen verpflichtenden späteren Schulbericht an.",
+          "2": "Akzeptiert den Themenwechsel und fragt konkret nach dem genannten Spiel ohne Ersatzpflicht."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }
