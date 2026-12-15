@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Stimmt, ich bin wieder beim alten Muster gelandet. Ich wechsle das Thema.",
       "quality": "helpful",
-      "feedback": "Du erkennst das konkrete Verhalten und korrigierst es unmittelbar.",
+      "feedback": "Du erkennst das konkrete Verhalten und korrigierst es unmittelbar. Wechsle tatsächlich zur Geschichte über das Hobby und verzichte auf weitere Schulfragen in diesem Moment.",
       "intent": "Ich möchte meine Gewohnheit ändern.",
       "may_land_as": "Papa kann aufhören, wenn ich es anspreche."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Na ja, ganz ohne Fragen kann ich mich doch nicht um deine Schule kümmern.",
       "quality": "unhelpful",
-      "feedback": "Du rechtfertigst das alte Muster, statt die Rückmeldung aufzunehmen.",
+      "feedback": "Du rechtfertigst das alte Muster, statt die Rückmeldung aufzunehmen. Nimm die Rückmeldung zum alten Muster auf und ändere die nächste Frage, statt die bisherigen Fragen zu verteidigen.",
       "intent": "Ich möchte notwendige Schulbegleitung erklären.",
       "may_land_as": "Meine Rückmeldung bringt nichts."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Stimmt, ich hab es wieder falsch gemacht. Ich bin einfach schlecht darin.",
       "quality": "partial",
-      "feedback": "Du bemerkst den Rückfall, wertest dich aber selbst ab und verlagerst den Fokus auf deine Person.",
+      "feedback": "Du bemerkst den Rückfall, wertest dich aber selbst ab und verlagerst den Fokus auf deine Person. Benenne die konkrete Gewohnheit ohne Selbstbeschimpfung und probiere unmittelbar eine andere Reaktion aus.",
       "intent": "Ich möchte meinen Fehler eingestehen.",
       "may_land_as": "Ich soll Papa jetzt vielleicht beruhigen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Bemerkt ein altes Muster und korrigiert es ohne Selbstabwertung.",
+        "criterion": "Erkennt ein konkretes altes Gesprächsmuster und korrigiert es unmittelbar ohne Rechtfertigung oder Selbstabwertung.",
         "levels": {
-          "0": "Rechtfertigt das Verhalten oder gibt anderen Schuld.",
-          "1": "Bemerkt es, bleibt aber bei Selbstvorwürfen.",
-          "2": "Benennt das konkrete Muster und probiert unmittelbar eine Alternative."
+          "0": "Verteidigt das alte Muster, weist dem Kind die Schuld zu oder setzt die unerwünschten Fragen fort.",
+          "1": "Bemerkt das Muster, bleibt jedoch bei Selbstvorwürfen oder einer allgemeinen Änderungszusage.",
+          "2": "Benennt die wiederholten Schulfragen und knüpft unmittelbar interessiert am gewünschten Hobbythema an."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
