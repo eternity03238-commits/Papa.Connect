@@ -37,7 +37,7 @@
     },
     {
       "id": "boundary",
-      "text": "Such dir etwas aus. Es ist kalt, eine warme Jacke brauchen wir.",
+      "text": "Such dir etwas aus. Eine warme Jacke brauchen wir heute.",
       "quality": "helpful",
       "feedback": "Du lässt die Wahl beim Kind und benennst die sachliche Grenze. So bleiben Eigenständigkeit und deine Verantwortung für den Ausflug miteinander vereinbar.",
       "intent": "Ich möchte Freiheit in einem sicheren Rahmen ermöglichen.",
