@@ -1,0 +1,109 @@
+{
+  "id": 37,
+  "version": 2,
+  "world": 4,
+  "title": "Kleine digitale Momente",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact"
+  ],
+  "objectives": [
+    "Kurze asynchrone Grüße ohne Antwort- oder Rückrufpflicht gestalten."
+  ],
+  "scenario": {
+    "context": "Das Kind schreibt, dass es heute keine Zeit zum Telefonieren hat.",
+    "child_line": "Ich kann heute nicht telefonieren."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Dann schick mir bitte wenigstens regelmäßig Nachrichten, damit ich weiß, was los ist.",
+      "quality": "unhelpful",
+      "feedback": "Du wandelst die fehlende Gesprächszeit in eine neue Berichtspflicht um. Ein kurzer Gruß sollte keine Gegenleistung verlangen.",
+      "intent": "Ich möchte trotzdem am Alltag teilhaben.",
+      "may_land_as": "Ich muss Papa jetzt über Nachrichten auf dem Laufenden halten."
+    },
+    {
+      "id": "partial",
+      "text": "Okay, ich schicke dir gleich eine Sprachnachricht, hör sie dir bitte heute noch an.",
+      "quality": "partial",
+      "feedback": "Du wechselst zu einem flexibleren Medium, setzt aber eine Frist. Die Nachricht wird dadurch zu einer zusätzlichen Aufgabe.",
+      "intent": "Ich möchte etwas erzählen, auch ohne Anruf.",
+      "may_land_as": "Ich muss die Nachricht heute noch erledigen."
+    },
+    {
+      "id": "helpful",
+      "text": "Alles klar. Vielleicht schicke ich dir später einen Gruß, ohne Antwortpflicht.",
+      "quality": "helpful",
+      "feedback": "Du nutzt eine asynchrone Alternative und lässt Reaktion und Zeitpunkt offen. Auch gar keine Nachricht kann passend sein, wenn das Kind Ruhe möchte.",
+      "intent": "Ich möchte Verbindung ohne Verpflichtung ermöglichen.",
+      "may_land_as": "Ich kann mich über einen Gruß freuen, ohne reagieren zu müssen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du hast ein lustiges Foto von einem Hund gesehen, das zum Interesse des Kindes passt. Schreibe einen kurzen Gruß ohne Frage.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Musste bei dem Hund an dich denken!"
+      },
+      {
+        "style": "direkt",
+        "text": "Der kleine Kerl mit Regenmantel hätte dir gefallen können."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das Foto fand ich lustig. Wollte dir nur kurz einen schönen Nachmittag wünschen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Sendet einen freundlichen Impuls ohne verdeckte Auskunftsforderung.",
+        "levels": {
+          "0": "Fordert Reaktion, Lesebestätigung oder regelmäßigen Bericht.",
+          "1": "Sendet einen Gruß, setzt aber eine Frist oder erwartet Antwort.",
+          "2": "Hält den Gruß kurz und lässt jede Reaktion offen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind antwortet nicht auf deine Sprachnachricht.",
+    "prompt": "Wie vermeidest du eine Nachfrage aus Ungeduld?",
+    "model_answer": "Ich lasse die Nachricht stehen. Sie war ein Gruß, keine Aufgabe."
+  },
+  "mission": {
+    "text": "Entwirf einen kurzen Gruß zu einem tatsächlichen gemeinsamen Interesse. Du musst ihn nicht senden; sende ihn nur, wenn er passend ist.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Erwartungen habe ich an Antworten? Wie kann ich einen Gruß ohne diese Erwartung formulieren?"
+  },
+  "recall": [
+    {
+      "prompt": "Was bedeutet asynchroner Kontakt?",
+      "answer": "Eine Nachricht kann zeitversetzt gelesen werden; niemand muss gleichzeitig verfügbar sein."
+    },
+    {
+      "prompt": "Was macht einen kurzen Gruß druckarm?",
+      "answer": "Keine Auskunftsforderung, Frist oder verdeckte Rückrufpflicht."
+    },
+    {
+      "prompt": "Was tust du, wenn keine Antwort kommt?",
+      "answer": "Lass den Gruß stehen, ohne daraus Ablehnung abzuleiten."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

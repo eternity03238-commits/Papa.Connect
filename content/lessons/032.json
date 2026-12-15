@@ -1,0 +1,110 @@
+{
+  "id": 32,
+  "version": 2,
+  "world": 4,
+  "title": "Die ersten 30 Sekunden",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact",
+    "conversation"
+  ],
+  "objectives": [
+    "Einen warmen, interessierten Gesprächseinstieg ohne unmittelbare Leistungsfrage gestalten."
+  ],
+  "scenario": {
+    "context": "Das Kind nimmt den Anruf entgegen. Du weißt nicht, wie viel Zeit es hat.",
+    "child_line": "Hallo Papa."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Hey, schön dich zu hören! Passt es dir gerade für einen Anruf?",
+      "quality": "helpful",
+      "feedback": "Du drückst Freude am Kontakt aus und klärst die aktuelle Bereitschaft. Das Kind muss weder eine Leistung noch eine Geschichte vorweisen.",
+      "intent": "Ich freue mich über den Kontakt.",
+      "may_land_as": "Papa freut sich, einfach von mir zu hören."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Hallo. Sag mal, hast du eigentlich schon die Hausaufgaben gemacht?",
+      "quality": "unhelpful",
+      "feedback": "Du beginnst mit einer Kontrolle, noch bevor ihr euch begrüßt habt. Das kann den Kontakt sofort auf Pflichten verengen.",
+      "intent": "Ich möchte wissen, ob alles erledigt ist.",
+      "may_land_as": "Papa ruft vor allem wegen Schule an."
+    },
+    {
+      "id": "partial",
+      "text": "Hallo! Erzähl doch mal ganz genau, was du heute alles gemacht hast.",
+      "quality": "partial",
+      "feedback": "Du beginnst freundlich, verlangst aber direkt einen ausführlichen Bericht. Ein kleiner Impuls oder eine Begrüßung ohne Frage ist leichter.",
+      "intent": "Ich möchte am Alltag teilhaben.",
+      "may_land_as": "Ich soll gleich meinen ganzen Tag zusammenfassen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, es habe nur kurz Zeit. Beginne mit einem kleinen eigenen Gruß statt einer Schulfrage.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Schön, dass du rangegangen bist."
+      },
+      {
+        "style": "direkt",
+        "text": "Alles klar, dann nur kurz: Ich wollte dir einen schönen Abend wünschen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich hab vorhin etwas Lustiges gesehen und musste an dich denken."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Eröffnet warm und prüft die Gesprächsbereitschaft.",
+        "levels": {
+          "0": "Beginnt mit Kritik oder Kontrolle.",
+          "1": "Begrüßt freundlich, verlangt dann sofort einen Bericht.",
+          "2": "Zeigt Freude und lässt Zeit und Themenwahl offen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind schreibt nur „Hi“ im Chat.",
+    "prompt": "Wie antwortest du ohne sofortige Auskunftsforderung?",
+    "model_answer": "Hey! Schön, von dir zu lesen."
+  },
+  "mission": {
+    "text": "Übe drei natürliche Gesprächseinstiege, die nichts mit Noten zu tun haben. Nutze einen nur, wenn sich ein passender Kontakt ergibt.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie beginne ich Anrufe bisher? Welche Begrüßung klingt wirklich nach mir?"
+  },
+  "recall": [
+    {
+      "prompt": "Was sollte ein guter Einstieg vor einer Leistungsfrage vermitteln?",
+      "answer": "Freude am Kontakt und Respekt für den aktuellen Moment."
+    },
+    {
+      "prompt": "Wie prüfst du die Gesprächsbereitschaft?",
+      "answer": "Frag kurz, ob es gerade passt, und akzeptiere die Antwort."
+    },
+    {
+      "prompt": "Nenne einen Einstieg ohne Frage.",
+      "answer": "Hey, schön dich zu hören!"
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

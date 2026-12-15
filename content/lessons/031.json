@@ -1,0 +1,109 @@
+{
+  "id": 31,
+  "version": 2,
+  "world": 4,
+  "title": "Der richtige Zeitpunkt",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact"
+  ],
+  "objectives": [
+    "Einen passenden Kontaktzeitpunkt erfragen und eine freiwillige Alternative anbieten."
+  ],
+  "scenario": {
+    "context": "Du rufst ohne vorherige Absprache an. Das Kind ist gerade beschäftigt.",
+    "child_line": "Ich bin gerade mitten in einem Spiel."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Jetzt mach das Spiel aus, ich habe gerade Zeit zum Telefonieren.",
+      "quality": "unhelpful",
+      "feedback": "Du setzt deinen Zeitplan über den aktuellen Ablauf des Kindes. Das kann den Kontakt als Störung erscheinen lassen.",
+      "intent": "Ich möchte die Gelegenheit zum Gespräch nutzen.",
+      "may_land_as": "Meine Beschäftigung zählt gerade nicht."
+    },
+    {
+      "id": "helpful",
+      "text": "Alles klar. Passt dir später besser, oder lassen wir es heute?",
+      "quality": "helpful",
+      "feedback": "Du erkennst die aktuelle Beschäftigung an und bietest eine echte Wahl. Ein Gespräch muss nicht nachgeholt werden, nur weil du angerufen hast.",
+      "intent": "Ich möchte einen passenden Moment finden.",
+      "may_land_as": "Ich darf entscheiden, ob ich später reden möchte."
+    },
+    {
+      "id": "partial",
+      "text": "Dann rufst du mich bitte sofort zurück, wenn du fertig bist.",
+      "quality": "partial",
+      "feedback": "Du respektierst die Unterbrechung, machst daraus aber einen Rückrufauftrag. Ein freiwilliges Angebot lässt mehr Wahl.",
+      "intent": "Ich möchte später noch Kontakt haben.",
+      "may_land_as": "Jetzt muss ich daran denken, Papa zurückzurufen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind weiß nicht, wann das Spiel endet. Antworte ohne feste Rückrufpflicht.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, viel Spaß noch."
+      },
+      {
+        "style": "direkt",
+        "text": "Wir hören uns ein anderes Mal, wenn es passt."
+      },
+      {
+        "style": "empathisch",
+        "text": "Kein Stress. Ich melde mich später kurz, falls das für dich okay ist."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Lässt eine echte Wahl bei der Kontaktzeit.",
+        "levels": {
+          "0": "Verlangt sofortige Unterbrechung oder Rückruf.",
+          "1": "Verschiebt den Kontakt mit einer Pflicht.",
+          "2": "Bietet freiwillige Alternative oder freundlichen Abschluss."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind isst gerade mit Freunden, als du anrufst.",
+    "prompt": "Wie reagierst du kurz und respektvoll?",
+    "model_answer": "Genieß das Essen. Wir hören uns ein anderes Mal."
+  },
+  "mission": {
+    "text": "Überlege vor dem nächsten freiwilligen Kontakt, ob die Zeit passt. Alternativ: plane eine flexible Kontaktoption fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Zeiten passen mir gut? Wie berücksichtige ich auch den Alltag des Kindes?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist bei einem ungeplanten Anruf eine gute erste Frage?",
+      "answer": "Passt es dir gerade?"
+    },
+    {
+      "prompt": "Warum ist ein sofortiger Rückrufauftrag nicht immer hilfreich?",
+      "answer": "Er macht aus einer freiwilligen Kontaktmöglichkeit eine zusätzliche Pflicht."
+    },
+    {
+      "prompt": "Was ist eine Alternative zu einem ungünstig platzierten Anruf?",
+      "answer": "Ein kurzer Gruß oder ein freiwillig vereinbarter späterer Zeitpunkt."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
