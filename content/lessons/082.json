@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Das weiß ich auch nicht, Mama macht es mir gerade wieder ziemlich schwer.",
       "quality": "unhelpful",
-      "feedback": "Du gibst einen Erwachsenenkonflikt an das Kind weiter.",
+      "feedback": "Du gibst einen Erwachsenenkonflikt an das Kind weiter. Kläre den Besuch direkt mit den zuständigen Erwachsenen, ohne dem Kind Schuldige zu nennen.",
       "intent": "Ich möchte meine Schwierigkeit erklären.",
       "may_land_as": "Ich muss wissen, wer schuld ist."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Ich kläre den Termin mit den Erwachsenen und sage dir Bescheid.",
       "quality": "helpful",
-      "feedback": "Du übernimmst die Klärung und versprichst nur eine realistische Information.",
+      "feedback": "Du übernimmst die Klärung und versprichst nur eine realistische Information. Nenne einen Zeitpunkt, zu dem du auch bei ungeklärtem Termin eine Rückmeldung geben kannst.",
       "intent": "Ich möchte Orientierung geben.",
       "may_land_as": "Papa kümmert sich um den Termin."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Wir sehen uns bestimmt ganz bald, ich verspreche es dir einfach.",
       "quality": "partial",
-      "feedback": "Du möchtest beruhigen, versprichst aber einen ungesicherten Termin.",
+      "feedback": "Du möchtest beruhigen, versprichst aber einen ungesicherten Termin. Versprich nur die nächste verlässliche Rückmeldung, solange der Besuch noch nicht bestätigt ist.",
       "intent": "Ich möchte Zuversicht vermitteln.",
       "may_land_as": "Vielleicht wird ein Versprechen wieder gebrochen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Gibt Orientierung durch verlässliche, realistische Information.",
+        "criterion": "Übernimmt die Terminklärung und gibt eine realistische, überprüfbare Rückmeldezusage.",
         "levels": {
-          "0": "Beschuldigt andere oder verspricht Ungewisses.",
-          "1": "Beruhigt allgemein ohne konkreten nächsten Schritt.",
-          "2": "Übernimmt Klärung und nennt einen realistischen Rückmeldezeitpunkt."
+          "0": "Beschuldigt andere Erwachsene oder verspricht einen noch ungeklärten Besuch.",
+          "1": "Beruhigt allgemein, nennt aber keinen konkreten nächsten Schritt.",
+          "2": "Erklärt, dass der Termin offen ist, und nennt einen realistischen Zeitpunkt für eine Rückmeldung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
