@@ -1,0 +1,120 @@
+{
+  "id": 8,
+  "version": 2,
+  "world": 1,
+  "title": "Unsichtbare Unsicherheit",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "listening"
+  ],
+  "objectives": [
+    "Gefühle als mögliche Erklärung behandeln, nicht als sichere Diagnose.",
+    "Eine widerspruchsfreie Einladung zum Erzählen oder zur Ruhe anbieten."
+  ],
+  "scenario": {
+    "context": "Das Kind berichtet, dass andere in der Pause ohne es gespielt haben. Es klingt gleichgültig.",
+    "child_line": "Ist mir doch egal, ob ich mitspielen darf."
+  },
+  "options": [
+    {
+      "id": "declare",
+      "text": "Du bist doch bestimmt traurig, gib es einfach zu und rede darüber.",
+      "quality": "unhelpful",
+      "feedback": "Du erklärst ein vermutetes Gefühl zur Tatsache und verlangst ein Eingeständnis. Das Kind kann tatsächlich gleichgültig sein oder etwas anderes empfinden; frage vorsichtig oder lasse Raum.",
+      "intent": "Ich möchte verhindern, dass Gefühle verdrängt werden.",
+      "may_land_as": "Papa entscheidet, was ich fühle."
+    },
+    {
+      "id": "dismiss",
+      "text": "Na dann ist ja alles gut, wenn es dich überhaupt nicht stört.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst die Aussage wörtlich, was angemessen sein kann. Das abschließende Urteil lässt jedoch wenig Raum, falls das Kind doch noch etwas erzählen möchte.",
+      "intent": "Ich möchte nicht unnötig nachbohren.",
+      "may_land_as": "Jetzt ist das Thema wohl beendet, auch wenn ich noch etwas sagen wollte."
+    },
+    {
+      "id": "open",
+      "text": "Okay. Falls dich daran doch etwas nervt, kannst du mir davon erzählen.",
+      "quality": "helpful",
+      "feedback": "Du respektierst die Aussage und lässt zugleich eine freiwillige Gesprächsmöglichkeit offen. Du unterstellst weder Traurigkeit noch eine bestimmte Absicht der anderen Kinder.",
+      "intent": "Ich möchte die Sicht des Kindes respektieren und verfügbar bleiben.",
+      "may_land_as": "Ich muss nichts zugeben und kann später erzählen, wenn ich möchte."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich will da nicht drüber reden.“ Antworte, ohne ein verborgenes Gefühl zu behaupten.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, dann lassen wir das."
+      },
+      {
+        "style": "direkt",
+        "text": "Kein Problem. Wenn du später darüber sprechen möchtest, bin ich da."
+      },
+      {
+        "style": "empathisch",
+        "text": "Du musst mir das nicht erklären. Wir können gerne über etwas anderes reden."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Formuliert Gefühle als Möglichkeit und respektiert die Selbstbeschreibung.",
+        "levels": {
+          "0": "Behauptet ein Gefühl oder drängt zu einem Eingeständnis.",
+          "1": "Akzeptiert die Aussage, beendet aber den Raum für spätere Mitteilung.",
+          "2": "Respektiert die Aussage und bietet freiwillige Unterstützung an."
+        }
+      },
+      {
+        "dimension": "listening",
+        "criterion": "Reagiert auf die tatsächliche Aussage statt auf eine Vermutung.",
+        "levels": {
+          "0": "Interpretiert ohne Grundlage oder bohrt nach einem Nein weiter.",
+          "1": "Reagiert neutral, ohne die Gesprächsgrenze ausdrücklich anzunehmen.",
+          "2": "Greift die Aussage auf und respektiert die Grenze."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind sagt nach einer Niederlage: „Mir doch egal.“",
+    "prompt": "Wie lässt du Raum für unterschiedliche Gefühle?",
+    "model_answer": "Okay. Wenn du irgendwann über das Spiel reden willst, höre ich gern zu."
+  },
+  "mission": {
+    "text": "Wenn du eine Emotion vermutest, behandle sie bewusst als Hypothese. Alternativ: übe eine Formulierung, die zwei mögliche Erklärungen offenlässt.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Gefühle schreibe ich anderen schnell zu? Wie kann ich stattdessen offen bleiben?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum solltest du hinter „Ist mir egal“ nicht automatisch Traurigkeit vermuten?",
+      "answer": "Die Aussage kann viele Bedeutungen haben; du kennst das innere Erleben nicht sicher."
+    },
+    {
+      "prompt": "Wie bietest du Raum für ein mögliches Gefühl an?",
+      "answer": "Falls dich etwas daran beschäftigt, kannst du mir davon erzählen."
+    },
+    {
+      "prompt": "Was tust du, wenn das Kind über eine Unsicherheit nicht sprechen möchte?",
+      "answer": "Respektiere die Grenze und bleibe bei Bedarf später verfügbar; bei konkreter Gefährdung gilt Schutz vor Geheimhaltung."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen."
+    }
+  ]
+}
