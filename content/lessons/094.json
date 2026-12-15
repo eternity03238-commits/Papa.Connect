@@ -1,0 +1,109 @@
+{
+  "id": 94,
+  "version": 2,
+  "world": 10,
+  "title": "Gemeinsame Interessen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "development_autonomy"
+  ],
+  "objectives": [
+    "Gestaltet ein freiwilliges Projekt mit geteilten Entscheidungen."
+  ],
+  "scenario": {
+    "context": "Das Kind schlägt ein gemeinsames digitales Bauprojekt vor.",
+    "child_line": "Ich würde gern eine kleine Welt bauen."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Gerne. Was möchtest du bauen, und wie viel davon machen wir gemeinsam?",
+      "quality": "helpful",
+      "feedback": "Du lässt die Idee beim Kind und klärst freiwillige gemeinsame Beteiligung.",
+      "intent": "Ich möchte ein gemeinsames Interesse entdecken.",
+      "may_land_as": "Ich kann mitentscheiden, wie wir das machen."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Dann machen wir eine richtig große Welt, ich plane schon mal das ganze Projekt.",
+      "quality": "unhelpful",
+      "feedback": "Du übernimmst die Projektidee und legst den Umfang selbst fest.",
+      "intent": "Ich möchte ein tolles Ergebnis schaffen.",
+      "may_land_as": "Papa macht aus meiner Idee sein Projekt."
+    },
+    {
+      "id": "partial",
+      "text": "Klar, wir machen das zusammen, aber dann bauen wir auch regelmäßig weiter.",
+      "quality": "partial",
+      "feedback": "Du stimmst zu, machst daraus aber eine feste Teilnahmeverpflichtung.",
+      "intent": "Ich möchte ein langfristiges Hobby etablieren.",
+      "may_land_as": "Ich muss regelmäßig mitbauen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind möchte beim nächsten Mal vielleicht allein weiterbauen. Respektiere die Entscheidung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, das ist deine Welt."
+      },
+      {
+        "style": "direkt",
+        "text": "Du kannst allein weiterbauen. Wenn du wieder zusammen bauen möchtest, sag Bescheid."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das passt. Wir können später schauen, ob uns beiden ein gemeinsamer Teil Spaß macht."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Gestaltet ein freiwilliges Projekt mit geteilten Entscheidungen.",
+        "levels": {
+          "0": "Übernimmt oder verlangt regelmäßige Teilnahme.",
+          "1": "Stimmt zu, bindet Beteiligung aber an Pflichten.",
+          "2": "Respektiert Ideen, Grenzen und veränderbare Beteiligung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ihr beginnt ein Fotoprojekt, das Kind verliert das Interesse.",
+    "prompt": "Wie reagierst du ohne Durchhalteforderung?",
+    "model_answer": "Wir können es pausieren oder beenden. Wenn du irgendwann wieder Lust hast, ist das okay."
+  },
+  "mission": {
+    "text": "Entwirf eine gemeinsame Projektidee mit freiwilligem Einstieg und Ausstieg.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Was würde ich gerne gemeinsam machen, ohne daraus ein Pflichtprojekt zu machen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was kennzeichnet ein freiwilliges gemeinsames Projekt?",
+      "answer": "Beide können Ideen, Umfang und Teilnahme mitbestimmen."
+    },
+    {
+      "prompt": "Was tust du, wenn das Interesse nachlässt?",
+      "answer": "Projekt anpassen, pausieren oder beenden, ohne Schuldgefühle."
+    },
+    {
+      "prompt": "Muss ein gemeinsames Projekt fertig werden?",
+      "answer": "Nein, der gemeinsame Prozess kann unabhängig vom Ergebnis wertvoll sein."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

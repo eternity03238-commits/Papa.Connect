@@ -1,0 +1,109 @@
+{
+  "id": 93,
+  "version": 2,
+  "world": 10,
+  "title": "Versprechen und Verlässlichkeit",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact"
+  ],
+  "objectives": [
+    "Macht realistische Zusagen und informiert verlässlich über Änderungen."
+  ],
+  "scenario": {
+    "context": "Du hast morgen einen vollen Arbeitstag. Das Kind fragt nach einem Anruf.",
+    "child_line": "Rufst du morgen wirklich an?"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Natürlich, ich rufe auf jeden Fall an, egal was morgen bei mir passiert.",
+      "quality": "unhelpful",
+      "feedback": "Du gibst ein absolutes Versprechen trotz unklarer Verfügbarkeit.",
+      "intent": "Ich möchte Sicherheit geben.",
+      "may_land_as": "Papa verspricht vielleicht wieder zu viel."
+    },
+    {
+      "id": "partial",
+      "text": "Ich versuche es irgendwie, du weißt ja, dass ich gerade viel zu tun habe.",
+      "quality": "partial",
+      "feedback": "Du bist ehrlich, lässt aber den Zeitpunkt der Rückmeldung offen.",
+      "intent": "Ich möchte nichts Falsches versprechen.",
+      "may_land_as": "Ich weiß nicht, wann ich etwas erfahre."
+    },
+    {
+      "id": "helpful",
+      "text": "Ich kann es noch nicht zusagen. Bis fünf sage ich dir, ob es klappt.",
+      "quality": "helpful",
+      "feedback": "Du unterscheidest Wunsch und sichere Zusage und bietest Orientierung.",
+      "intent": "Ich möchte eine realistische Rückmeldung zusagen.",
+      "may_land_as": "Ich weiß, wann Papa mir Bescheid sagt."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du erfährst, dass der Anruf nicht möglich ist. Formuliere eine frühzeitige Absage ohne Rückrufpflicht.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Heute klappt es leider nicht. Ich wollte dir rechtzeitig Bescheid sagen."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich muss länger arbeiten. Wir hören uns ein anderes Mal, wenn es passt."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich hatte auf den Anruf gehofft, aber es klappt heute nicht. Hab einen guten Abend!"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Macht realistische Zusagen und informiert verlässlich über Änderungen.",
+        "levels": {
+          "0": "Verspricht Ungewisses oder lässt das Kind warten.",
+          "1": "Benennt Unsicherheit ohne Rückmeldezeitpunkt.",
+          "2": "Nennt realistische Zusage oder klare frühzeitige Rückmeldung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein geplantes Treffen muss wegen eines Termins geändert werden.",
+    "prompt": "Wie informierst du frühzeitig ohne Schuldzuweisung?",
+    "model_answer": "Der Termin klappt heute nicht. Ich kläre eine Alternative und sage dir morgen Bescheid."
+  },
+  "mission": {
+    "text": "Wähle eine eigene Zusage und prüfe, ob sie realistisch und überprüfbar ist.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Zusagen mache ich, obwohl ich sie nicht sicher einhalten kann?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist ein realistisches Versprechen?",
+      "answer": "Eine Zusage, die du nach aktuellem Wissen selbst einhalten kannst."
+    },
+    {
+      "prompt": "Wie informierst du bei einer Änderung?",
+      "answer": "Frühzeitig, klar und ohne dem Kind Verantwortung zu geben."
+    },
+    {
+      "prompt": "Was ist wichtiger als viele große Zusagen?",
+      "answer": "Wiederholt eingehaltene kleine Zusagen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": 95,
+  "version": 2,
+  "world": 10,
+  "title": "Das Kind wird älter",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "development_autonomy"
+  ],
+  "objectives": [
+    "Überträgt altersangemessene Verantwortung mit einem sicheren Rahmen."
+  ],
+  "scenario": {
+    "context": "Das Kind möchte eine alltägliche Absprache zunehmend selbst organisieren.",
+    "child_line": "Ich will das jetzt selbst regeln."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Dafür bist du noch zu jung, ich entscheide solche Dinge weiterhin für dich.",
+      "quality": "unhelpful",
+      "feedback": "Du lehnst Selbstständigkeit pauschal ab, ohne die konkrete Fähigkeit zu prüfen.",
+      "intent": "Ich möchte das Kind schützen.",
+      "may_land_as": "Papa traut mir nichts zu."
+    },
+    {
+      "id": "helpful",
+      "text": "Okay. Was regelst du selbst, und wobei brauchst du noch Unterstützung?",
+      "quality": "helpful",
+      "feedback": "Du klärst die konkrete Entscheidung und bleibst bedarfsbezogen verfügbar.",
+      "intent": "Ich möchte Verantwortung schrittweise übertragen.",
+      "may_land_as": "Ich kann eigenständig handeln und trotzdem Hilfe bekommen."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, dann mach alles allein, ich mische mich ab jetzt nicht mehr ein.",
+      "quality": "partial",
+      "feedback": "Du gewährst Freiheit, ziehst Unterstützung aber vollständig zurück.",
+      "intent": "Ich möchte nicht kontrollieren.",
+      "may_land_as": "Wenn ich selbstständig sein will, bekomme ich keine Hilfe mehr."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind möchte eine Verabredung organisieren. Vereinbare nur einen notwendigen Rahmen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, sag mir bitte, wann du zurück bist."
+      },
+      {
+        "style": "direkt",
+        "text": "Du kannst den Treffpunkt selbst absprechen. Wir klären nur die Rückkehrzeit."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich traue dir die Planung zu. Damit ich weiß, wann du sicher zurück bist, brauchen wir eine Zeitabsprache."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Überträgt altersangemessene Verantwortung mit einem sicheren Rahmen.",
+        "levels": {
+          "0": "Kontrolliert pauschal oder gibt notwendige Verantwortung ab.",
+          "1": "Lässt Freiheit mit unklarem Rahmen.",
+          "2": "Klärt notwendige Grenzen und lässt die eigene Entscheidung beim Kind."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte sein eigenes Lernmaterial organisieren.",
+    "prompt": "Wie bietest du Unterstützung ohne Kontrolle an?",
+    "model_answer": "Probier deinen eigenen Weg aus. Wenn du Hilfe beim Organisieren möchtest, sag Bescheid."
+  },
+  "mission": {
+    "text": "Wähle eine altersangemessene Entscheidung, die du beim Kind lassen kannst; alternativ fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wo halte ich an Regeln aus einer früheren Altersphase fest?"
+  },
+  "recall": [
+    {
+      "prompt": "Wie verändert sich elterliche Unterstützung mit zunehmendem Alter?",
+      "answer": "Sie wird bedarfsbezogener und lässt schrittweise mehr eigene Entscheidungen zu."
+    },
+    {
+      "prompt": "Was bedeutet Autonomie nicht?",
+      "answer": "Dass der Erwachsene notwendige Schutzverantwortung abgibt."
+    },
+    {
+      "prompt": "Wie erkennst du einen passenden Rahmen?",
+      "answer": "Er orientiert sich an konkreter Fähigkeit, Situation und Sicherheit."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
