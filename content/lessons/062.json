@@ -102,7 +102,7 @@
     "optional": true
   },
   "reflection": {
-    "prompt": "Was war mein erster innerer Impuls bei der Note? Welche Information fehlte mir für eine faire Einschätzung? Wie kann ich beim nächsten Mal zunächst Interesse zeigen, auch wenn ich andere Erwartungen habe?"
+    "prompt": "Was war mein erster Impuls bei der Note? Wie kann ich zunächst die Sicht des Kindes erfragen, auch wenn ich andere Erwartungen habe?"
   },
   "recall": [
     {
@@ -125,6 +125,11 @@
       "version": 2,
       "date": "2026-12-13",
       "note": "Individuelle Perspektiven, konkrete Feedbacks, freie Varianten, beobachtbare Rubrik und drei Transfer-Abrufkarten ergänzt; fachliche Freigabe offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review PR #22: Sicherheitsbezug, Formulierung oder Längenbalance redaktionell korrigiert; Fachprüfung offen."
     }
   ]
 }
