@@ -1,0 +1,109 @@
+{
+  "id": 68,
+  "version": 2,
+  "world": 7,
+  "title": "Erwartungen überprüfen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Unterscheidet eigene Erwartungen und tatsächliche Anforderungen."
+  ],
+  "scenario": {
+    "context": "Das Kind ist mit einer Zwei zufrieden; du hattest eine Eins erwartet.",
+    "child_line": "Eine Zwei reicht mir, Papa."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Schön, dass du zufrieden bist. Was lief für dich bei der Arbeit gut?",
+      "quality": "helpful",
+      "feedback": "Du lässt die Zufriedenheit stehen und interessierst dich für das Erlebnis.",
+      "intent": "Ich möchte deine eigene Einschätzung verstehen.",
+      "may_land_as": "Ich darf mich über meine Zwei freuen."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Mit deinem Potenzial solltest du dich eigentlich nicht mit einer Zwei zufriedengeben.",
+      "quality": "unhelpful",
+      "feedback": "Du machst deine Erwartung zum Maßstab für die Zufriedenheit des Kindes.",
+      "intent": "Ich möchte Möglichkeiten ausschöpfen.",
+      "may_land_as": "Meine Zufriedenheit reicht nicht."
+    },
+    {
+      "id": "partial",
+      "text": "Okay, eine Zwei ist gut, aber nächstes Mal versuchen wir trotzdem die Eins.",
+      "quality": "partial",
+      "feedback": "Du erkennst die Note an, setzt aber sofort ein fremdes Ziel.",
+      "intent": "Ich möchte weiter motivieren.",
+      "may_land_as": "Ich muss trotzdem besser werden."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, es möchte lieber Zeit für ein Hobby haben. Reagiere ohne Leistungsanspruch.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Das Hobby ist dir wichtig, verstehe ich."
+      },
+      {
+        "style": "direkt",
+        "text": "Du möchtest deine Zeit anders einteilen. Was brauchst du für die Schule?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Eine gute Balance ist wichtig. Wenn schulisch etwas nötig wird, können wir es gemeinsam besprechen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Unterscheidet eigene Erwartungen und tatsächliche Anforderungen.",
+        "levels": {
+          "0": "Macht fremde Leistungserwartung zur Bedingung.",
+          "1": "Akzeptiert teilweise, setzt aber ungefragt ein neues Ziel.",
+          "2": "Respektiert die eigene Einschätzung und klärt notwendige Anforderungen sachlich."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind ist mit seinem Sportergebnis zufrieden, obwohl du mehr erwartet hast.",
+    "prompt": "Wie respektierst du seine Sicht?",
+    "model_answer": "Du freust dich über dein Ergebnis. Was hat dir am Wettkampf gefallen?"
+  },
+  "mission": {
+    "text": "Notiere eine eigene Erwartung und prüfe, ob sie wirklich notwendig ist; kein Gespräch erforderlich.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Erwartungen stammen vor allem von mir?"
+  },
+  "recall": [
+    {
+      "prompt": "Muss das Kind das gleiche Leistungsziel haben wie du?",
+      "answer": "Nein, eigene Ziele dürfen unterschiedlich sein."
+    },
+    {
+      "prompt": "Was unterscheidet Anforderung und Erwartung?",
+      "answer": "Eine Anforderung ist konkret notwendig; eine Erwartung kann eine persönliche Vorstellung sein."
+    },
+    {
+      "prompt": "Wie reagierst du auf Zufriedenheit mit einer Zwei?",
+      "answer": "Lass die Freude stehen und interessiere dich für die eigene Sicht."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
