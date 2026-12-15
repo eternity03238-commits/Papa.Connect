@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Ja, sag ihr auch gleich, dass sie diesmal bitte keinen Stress machen soll.",
       "quality": "unhelpful",
-      "feedback": "Du machst das Kind zum Übermittler eines Konflikts und einer Abwertung.",
+      "feedback": "Du machst das Kind zum Übermittler eines Konflikts und einer Abwertung. Trenne die Abholabsprache von deiner Verärgerung und übermittle beides nicht über das Kind.",
       "intent": "Ich möchte eine Änderung durchsetzen.",
       "may_land_as": "Ich muss Papas Konflikt austragen."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Ja, richte ihr das kurz aus, dann muss ich ihr nicht extra schreiben.",
       "quality": "partial",
-      "feedback": "Auch eine sachliche Botschaft kann das Kind mit Verantwortung für die Absprache belasten.",
+      "feedback": "Auch eine sachliche Botschaft kann das Kind mit Verantwortung für die Absprache belasten. Übernimm auch die scheinbar einfache Terminbotschaft direkt, damit ihre Zustellung keine Aufgabe des Kindes wird.",
       "intent": "Ich möchte eine Nachricht schnell weitergeben.",
       "may_land_as": "Ich muss dafür sorgen, dass die Nachricht ankommt."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Danke, ich kläre die Abholzeit direkt. Du musst nichts ausrichten.",
       "quality": "helpful",
-      "feedback": "Du übernimmst die Erwachsenenkommunikation und entlastest das Kind.",
+      "feedback": "Du übernimmst die Erwachsenenkommunikation und entlastest das Kind. Sende die organisatorische Nachricht selbst an die zuständige erwachsene Person.",
       "intent": "Ich möchte die Absprache selbst klären.",
       "may_land_as": "Die Erwachsenen kümmern sich selbst."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Hält organisatorische Konflikte aus der Verantwortung des Kindes.",
+        "criterion": "Entlastet das Kind von Verantwortung für Absprachen und Konflikte zwischen Erwachsenen.",
         "levels": {
-          "0": "Setzt das Kind als Bote oder Vermittler ein.",
-          "1": "Überträgt eine scheinbar harmlose, aber verantwortungsvolle Nachricht.",
-          "2": "Übernimmt die Kommunikation direkt und entlastet ausdrücklich."
+          "0": "Beauftragt das Kind mit einer Konfliktbotschaft, einer Abwertung oder Vermittlung.",
+          "1": "Überträgt eine sachliche, aber verantwortungsvolle Terminbotschaft an das Kind.",
+          "2": "Bedankt sich für das Angebot und erklärt, dass die Erwachsenen die Abholzeit selbst klären."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
