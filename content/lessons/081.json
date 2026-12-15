@@ -1,0 +1,109 @@
+{
+  "id": 81,
+  "version": 2,
+  "world": 9,
+  "title": "Zwei Zuhause",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Erklärt Unterschiede sachlich ohne Abwertung des anderen Haushalts."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt, dass die Abendroutine im anderen Haushalt anders aussieht.",
+    "child_line": "Bei Mama machen wir das anders."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Das kann gut sein. Hier machen wir es heute so, weil wir früh losmüssen.",
+      "quality": "helpful",
+      "feedback": "Du respektierst Unterschiede und erklärst den sachlichen Grund der eigenen Regel.",
+      "intent": "Ich möchte Unterschiede ohne Abwertung erklären.",
+      "may_land_as": "Beide Zuhause dürfen unterschiedlich sein."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Bei mir gelten vernünftige Regeln, bei Mama ist das eben anders.",
+      "quality": "unhelpful",
+      "feedback": "Du wertest den anderen Haushalt indirekt ab und bringst das Kind in einen Loyalitätskonflikt.",
+      "intent": "Ich möchte meine Regel durchsetzen.",
+      "may_land_as": "Ich muss mich zwischen beiden Zuhause entscheiden."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, dann machen wir es ausnahmsweise genauso wie bei Mama.",
+      "quality": "partial",
+      "feedback": "Du vermeidest Abwertung, übernimmst aber eine Regel ohne Prüfung des eigenen Rahmens.",
+      "intent": "Ich möchte einen Konflikt vermeiden.",
+      "may_land_as": "Papa ist wohl nur zufrieden, wenn alles gleich ist."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt, warum die Schlafenszeit anders ist. Erkläre den eigenen Rahmen ohne Vergleich.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Wir müssen morgen früh los."
+      },
+      {
+        "style": "direkt",
+        "text": "Hier passt heute diese Uhrzeit, weil wir um sieben aufstehen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ihr habt dort vielleicht einen anderen Ablauf. Heute brauchen wir wegen der Abfahrt genug Schlaf."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Erklärt Unterschiede sachlich ohne Abwertung des anderen Haushalts.",
+        "levels": {
+          "0": "Bewertet andere Bezugspersonen negativ.",
+          "1": "Übernimmt Regeln ungeprüft oder rechtfertigt sich über Vergleiche.",
+          "2": "Respektiert unterschiedliche Abläufe und erklärt den eigenen sachlichen Rahmen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind erzählt von anderen Essenszeiten im zweiten Haushalt.",
+    "prompt": "Wie reagierst du ohne Bewertung?",
+    "model_answer": "Ah, dort esst ihr etwas später. Hier essen wir heute um sechs."
+  },
+  "mission": {
+    "text": "Formuliere einen neutralen Satz über unterschiedliche Haushaltsregeln; übe fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Unterschiede kommentiere ich vorschnell?"
+  },
+  "recall": [
+    {
+      "prompt": "Müssen zwei Haushalte identische Regeln haben?",
+      "answer": "Nein, sachliche Unterschiede können bestehen, sofern Schutz und notwendige Absprachen gesichert sind."
+    },
+    {
+      "prompt": "Wie erklärst du eine eigene Regel?",
+      "answer": "Mit ihrem konkreten Grund, nicht mit einer Abwertung des anderen Haushalts."
+    },
+    {
+      "prompt": "Was vermeidest du bei einem Vergleich?",
+      "answer": "Das Kind in eine Entscheidung zwischen Bezugspersonen zu bringen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
