@@ -1,0 +1,109 @@
+{
+  "id": 84,
+  "version": 2,
+  "world": 9,
+  "title": "Loyalitätskonflikte vermeiden",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Lässt Freude an anderen Beziehungen ohne Konkurrenz zu."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt begeistert von einem Ausflug im anderen Haushalt.",
+    "child_line": "Bei Mama hatte ich richtig viel Spaß."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Das klingt schön. Was hat dir an dem Ausflug besonders gefallen?",
+      "quality": "helpful",
+      "feedback": "Du lässt die Freude stehen und zeigst Interesse ohne Konkurrenz.",
+      "intent": "Ich möchte deine Freude teilen.",
+      "may_land_as": "Ich darf mich an beiden Orten freuen."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Na toll, bei mir ist dir ja offenbar nicht so viel Spaß vergönnt.",
+      "quality": "unhelpful",
+      "feedback": "Du machst Freude im anderen Haushalt zu einem Vergleich mit deiner Beziehung.",
+      "intent": "Ich möchte ebenfalls wichtig sein.",
+      "may_land_as": "Ich darf Papa nicht erzählen, wenn es woanders schön war."
+    },
+    {
+      "id": "partial",
+      "text": "Schön, aber nächstes Mal machen wir dann etwas noch viel Cooleres.",
+      "quality": "partial",
+      "feedback": "Du reagierst positiv, erzeugst aber einen Wettbewerb um Erlebnisse.",
+      "intent": "Ich möchte gemeinsame Erlebnisse schaffen.",
+      "may_land_as": "Bei uns muss es noch besser werden."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind beschreibt ein Highlight mit einer anderen Bezugsperson. Antworte ohne Vergleich.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Das klingt wirklich lustig."
+      },
+      {
+        "style": "direkt",
+        "text": "Schön, dass du das erlebt hast."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich freue mich, dass es dir gefallen hat. Erzähl gern mehr, wenn du magst."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Lässt Freude an anderen Beziehungen ohne Konkurrenz zu.",
+        "levels": {
+          "0": "Wertet andere ab oder macht Schuldgefühle.",
+          "1": "Reagiert freundlich, kündigt aber einen Gegenvergleich an.",
+          "2": "Würdigt das Erlebnis ohne Wettbewerb oder Loyalitätsforderung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte ein Geschenk aus dem anderen Haushalt zeigen.",
+    "prompt": "Wie reagierst du ohne Rangvergleich?",
+    "model_answer": "Zeig es mir gern. Was gefällt dir daran?"
+  },
+  "mission": {
+    "text": "Achte auf eigene Vergleichsimpulse; übe eine Antwort, die Freude ohne Konkurrenz erlaubt.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann fühle ich mich durch schöne Erlebnisse anderswo bedroht?"
+  },
+  "recall": [
+    {
+      "prompt": "Was bedeutet ein Loyalitätskonflikt?",
+      "answer": "Das Kind erlebt Druck, sich zwischen wichtigen Bezugspersonen entscheiden zu müssen."
+    },
+    {
+      "prompt": "Was darf ein Kind über den anderen Haushalt erzählen?",
+      "answer": "Auch schöne Erlebnisse, ohne dafür Schuldgefühle oder Abwertung zu erleben."
+    },
+    {
+      "prompt": "Wie reagierst du auf Freude anderswo?",
+      "answer": "Interessiert und ohne Vergleich mit den eigenen Erlebnissen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

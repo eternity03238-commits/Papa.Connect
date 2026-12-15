@@ -1,0 +1,109 @@
+{
+  "id": 85,
+  "version": 2,
+  "world": 9,
+  "title": "Vermissen ohne Schuldgefühle",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Äußert Sehnsucht ohne Verantwortung auf das Kind zu übertragen."
+  ],
+  "scenario": {
+    "context": "Das Kind hat einen unverbindlich geplanten Anruf vergessen.",
+    "child_line": "Ich hab vergessen, dich anzurufen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du weißt doch, wie sehr ich auf deinen Anruf gewartet habe, das tut mir weh.",
+      "quality": "unhelpful",
+      "feedback": "Du machst das Kind für dein Warten und dein Wohlbefinden verantwortlich.",
+      "intent": "Ich möchte zeigen, dass mir Kontakt fehlt.",
+      "may_land_as": "Ich bin schuld an Papas Traurigkeit."
+    },
+    {
+      "id": "helpful",
+      "text": "Alles gut. Ich freue mich, wenn wir uns hören und es gerade passt.",
+      "quality": "helpful",
+      "feedback": "Du lässt Verbindung offen, ohne ein Schuldgefühl oder eine neue Verpflichtung zu erzeugen.",
+      "intent": "Ich möchte Zuneigung ohne Druck zeigen.",
+      "may_land_as": "Ich darf Kontakt auch mal vergessen."
+    },
+    {
+      "id": "partial",
+      "text": "Ist schon okay, aber dafür rufst du mich morgen auf jeden Fall an.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst das Vergessen, wandelst es aber in eine Ersatzpflicht um.",
+      "intent": "Ich möchte den nächsten Kontakt sicherstellen.",
+      "may_land_as": "Ich schulde Papa jetzt einen Anruf."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du vermisst das Kind tatsächlich. Drücke es aus, ohne eine Antwort zu erwarten.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich denke an dich. Hab einen schönen Abend."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich vermisse dich manchmal und freue mich aufs nächste Treffen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich denke gern an unsere gemeinsame Zeit. Du musst jetzt nicht antworten."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Äußert Sehnsucht ohne Verantwortung auf das Kind zu übertragen.",
+        "levels": {
+          "0": "Macht Kontakt zur Pflicht oder Kind für Stimmung verantwortlich.",
+          "1": "Äußert Zuneigung mit versteckter Gegenforderung.",
+          "2": "Benennt eigene Freude oder Sehnsucht ohne Antwortpflicht."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Besuch fällt wegen Krankheit aus.",
+    "prompt": "Wie drückst du Enttäuschung ohne Schuld aus?",
+    "model_answer": "Schade, dass es heute nicht klappt. Werd erst mal gesund; wir schauen später nach einem neuen Termin."
+  },
+  "mission": {
+    "text": "Schreibe einen fiktiven Gruß, der keine Antwort oder Wiedergutmachung verlangt.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie gehe ich selbst mit Vermissen um?"
+  },
+  "recall": [
+    {
+      "prompt": "Wer ist für die Regulation erwachsener Sehnsucht verantwortlich?",
+      "answer": "Der Erwachsene selbst."
+    },
+    {
+      "prompt": "Darf ein Elternteil Vermissen äußern?",
+      "answer": "Ja, ohne dem Kind Verantwortung für das Gefühl aufzubürden."
+    },
+    {
+      "prompt": "Was ist ein Gruß ohne Gegenforderung?",
+      "answer": "Ich denke an dich und wünsche dir einen schönen Tag."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": 83,
+  "version": 2,
+  "world": 9,
+  "title": "Das Kind ist kein Bote",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Hält organisatorische Konflikte aus der Verantwortung des Kindes."
+  ],
+  "scenario": {
+    "context": "Eine Abholzeit muss zwischen den Erwachsenen geändert werden.",
+    "child_line": "Soll ich Mama sagen, dass du mich früher abholst?"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Ja, sag ihr auch gleich, dass sie diesmal bitte keinen Stress machen soll.",
+      "quality": "unhelpful",
+      "feedback": "Du machst das Kind zum Übermittler eines Konflikts und einer Abwertung.",
+      "intent": "Ich möchte eine Änderung durchsetzen.",
+      "may_land_as": "Ich muss Papas Konflikt austragen."
+    },
+    {
+      "id": "partial",
+      "text": "Ja, richte ihr das kurz aus, dann muss ich ihr nicht extra schreiben.",
+      "quality": "partial",
+      "feedback": "Auch eine sachliche Botschaft kann das Kind mit Verantwortung für die Absprache belasten.",
+      "intent": "Ich möchte eine Nachricht schnell weitergeben.",
+      "may_land_as": "Ich muss dafür sorgen, dass die Nachricht ankommt."
+    },
+    {
+      "id": "helpful",
+      "text": "Danke, ich kläre die Abholzeit direkt. Du musst nichts ausrichten.",
+      "quality": "helpful",
+      "feedback": "Du übernimmst die Erwachsenenkommunikation und entlastest das Kind.",
+      "intent": "Ich möchte die Absprache selbst klären.",
+      "may_land_as": "Die Erwachsenen kümmern sich selbst."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt, ob es bei einer Meinungsverschiedenheit vermitteln soll. Entlaste es ausdrücklich.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Nein, das klären wir Erwachsenen."
+      },
+      {
+        "style": "direkt",
+        "text": "Du musst nicht vermitteln oder Partei ergreifen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Danke für den Gedanken. Die Absprache ist unsere Aufgabe, nicht deine."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Hält organisatorische Konflikte aus der Verantwortung des Kindes.",
+        "levels": {
+          "0": "Setzt das Kind als Bote oder Vermittler ein.",
+          "1": "Überträgt eine scheinbar harmlose, aber verantwortungsvolle Nachricht.",
+          "2": "Übernimmt die Kommunikation direkt und entlastet ausdrücklich."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Eine Tasche fehlt im anderen Haushalt.",
+    "prompt": "Wie organisierst du die Rückgabe ohne Botendienst?",
+    "model_answer": "Ich kläre mit der anderen Bezugsperson, wann wir die Tasche holen können."
+  },
+  "mission": {
+    "text": "Überprüfe eine organisatorische Nachricht: Sende sie direkt an die zuständige erwachsene Person, nicht über das Kind.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Absprachen lasse ich aus Bequemlichkeit über das Kind laufen?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum ist ein Kind kein Bote für Elternkonflikte?",
+      "answer": "Es soll keine Verantwortung für deren Lösung oder die Reaktionen der Erwachsenen tragen."
+    },
+    {
+      "prompt": "Wie klärst du eine Abholzeit?",
+      "answer": "Direkt mit der zuständigen erwachsenen Person."
+    },
+    {
+      "prompt": "Was sagst du, wenn das Kind Vermittlung anbietet?",
+      "answer": "Danke, aber das klären wir Erwachsenen selbst."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

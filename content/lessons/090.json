@@ -1,0 +1,109 @@
+{
+  "id": 90,
+  "version": 2,
+  "world": 9,
+  "title": "Patchwork-Labor – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Verbindet Bedürfnis, realistische Zusage und Erwachsenenkoordination."
+  ],
+  "scenario": {
+    "context": "Ein Kindergeburtstag kollidiert mit einem geplanten Besuchswochenende. Die nötigen Absprachen sind noch offen.",
+    "child_line": "Ich würde das nächste Wochenende gern zum Geburtstag meines Freundes."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Ich verstehe, dass dir das wichtig ist. Ich kläre, was möglich ist.",
+      "quality": "helpful",
+      "feedback": "Du hörst das Bedürfnis an, übernimmst die Klärung und versprichst nichts Ungewisses.",
+      "intent": "Ich möchte eine realistische Lösung finden.",
+      "may_land_as": "Papa hört mich und kümmert sich um die Absprache."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Das geht nicht, du bist an dem Wochenende bei mir und das weißt du ganz genau.",
+      "quality": "unhelpful",
+      "feedback": "Du machst den Besuchstermin zum Konkurrenzargument gegen die Freundschaft.",
+      "intent": "Ich möchte die Besuchszeit schützen.",
+      "may_land_as": "Ich muss mich zwischen Freund und Papa entscheiden."
+    },
+    {
+      "id": "partial",
+      "text": "Klar, ich verspreche dir, dass du auf jeden Fall zum Geburtstag gehen kannst.",
+      "quality": "partial",
+      "feedback": "Du zeigst Verständnis, versprichst aber eine noch ungeklärte Lösung.",
+      "intent": "Ich möchte Enttäuschung vermeiden.",
+      "may_land_as": "Vielleicht klappt ein Versprechen wieder nicht."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt, ob es die Änderung selbst mit Mama besprechen muss. Antworte kindzentriert.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Nein, ich kläre das direkt."
+      },
+      {
+        "style": "direkt",
+        "text": "Du musst nicht vermitteln. Ich sage dir Bescheid, sobald es geklärt ist."
+      },
+      {
+        "style": "empathisch",
+        "text": "Danke, dass du mir deinen Wunsch gesagt hast. Die Absprache übernehmen wir Erwachsenen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Verbindet Bedürfnis, realistische Zusage und Erwachsenenkoordination.",
+        "levels": {
+          "0": "Erzeugt Loyalitätsdruck oder überträgt Konflikt.",
+          "1": "Verspricht eine ungeklärte Lösung.",
+          "2": "Erkennt Wunsch an, klärt selbst und informiert verlässlich."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Sportturnier kollidiert mit einer Ferienfahrt.",
+    "prompt": "Wie reagierst du ohne Konkurrenz oder ungesicherte Zusage?",
+    "model_answer": "Das Turnier ist dir wichtig. Ich schaue mit den Beteiligten, welche Lösung möglich ist, und sage dir Bescheid."
+  },
+  "mission": {
+    "text": "Übe eine kollidierende Terminplanung fiktiv. Reale Absprachen erfolgen direkt zwischen den Erwachsenen.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche eigenen Wünsche geraten bei Terminänderungen in Konflikt?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist der erste Schritt bei kollidierenden Terminen?",
+      "answer": "Den Wunsch des Kindes anhören und sachlich prüfen."
+    },
+    {
+      "prompt": "Was solltest du nicht versprechen?",
+      "answer": "Eine Lösung, die noch von ungeklärten Absprachen abhängt."
+    },
+    {
+      "prompt": "Was zeigt der Abschluss der Challenge?",
+      "answer": "Trainierte Reaktionen, nicht die tatsächliche Qualität des Familienzusammenlebens."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
