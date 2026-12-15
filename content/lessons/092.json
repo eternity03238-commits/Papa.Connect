@@ -28,7 +28,7 @@
     },
     {
       "id": "helpful",
-      "text": "Klar! Weißt du noch, wie wir danach einfach Brot gegessen haben?",
+      "text": "Klar! Weißt du noch, wie wir danach Brot gegessen haben?",
       "quality": "helpful",
       "feedback": "Du greifst den gemeinsamen Moment auf, ohne ihn zu bewerten.",
       "intent": "Ich möchte die Erinnerung gemeinsam genießen.",
