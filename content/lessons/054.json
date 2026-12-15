@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Du bist ein richtiges Naturtalent und wirst dich bestimmt immer zurechtfinden.",
       "quality": "unhelpful",
-      "feedback": "Du leitest eine feste Eigenschaft und Zukunftserwartung aus einem Erlebnis ab.",
+      "feedback": "Du leitest aus einem gelungenen Weg ein dauerhaftes Talent und eine Zukunftserwartung ab. Benenne lieber, wie das Kind sich tatsächlich orientiert hat, statt künftige Sicherheit vorauszusetzen.",
       "intent": "Ich möchte Begeisterung ausdrücken.",
       "may_land_as": "Ich muss immer alleine zurechtkommen."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Super, beim nächsten Ausflug kannst du dann gleich uns alle führen.",
       "quality": "partial",
-      "feedback": "Du machst aus Anerkennung sofort eine neue Aufgabe.",
+      "feedback": "Du erkennst die Leistung an, machst daraus aber sofort den Auftrag, beim nächsten Ausflug alle zu führen. Lass den Erfolg für sich stehen und frage nur bei tatsächlichem Bedarf nach freiwilliger Übernahme.",
       "intent": "Ich möchte Selbstständigkeit fördern.",
       "may_land_as": "Ich muss beim nächsten Mal führen."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Du hast den Lageplan genutzt und die Abzweigung selbst gefunden.",
       "quality": "helpful",
-      "feedback": "Du beschreibst eine wiederholbare Strategie statt eines Etiketts.",
+      "feedback": "Du beschreibst die Nutzung des Lageplans und damit eine konkrete Strategie statt eines festen Talents. Würdige auch ein erneutes Nachschauen, falls das Kind zunächst falsch abgebogen ist.",
       "intent": "Ich möchte deinen Weg anerkennen.",
       "may_land_as": "Papa hat meine Strategie gesehen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Benennt eine beobachtbare Strategie.",
+        "criterion": "Beschreibt eine konkrete Orientierungsstrategie einschließlich Nachschauen oder Korrektur, ohne ein festes Talent zuzuschreiben.",
         "levels": {
-          "0": "Vergibt starre Etiketten.",
-          "1": "Lobt nur das Ergebnis.",
-          "2": "Benennt die Handlung einschließlich sinnvoller Korrektur."
+          "0": "Vergibt ein starres Etikett oder erwartet aus dem einzelnen Erfolg künftig fehlerfreie Orientierung.",
+          "1": "Lobt nur das Ankommen oder macht aus dem Erfolg unmittelbar eine neue Aufgabe.",
+          "2": "Benennt das Prüfen des Lageplans, das Finden der Abzweigung oder das Korrigieren der Richtung konkret, ohne Zukunftsforderung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }
