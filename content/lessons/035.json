@@ -1,0 +1,110 @@
+{
+  "id": 35,
+  "version": 2,
+  "world": 4,
+  "title": "Wenn nebenbei etwas passiert",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact",
+    "listening"
+  ],
+  "objectives": [
+    "Eine Unterbrechung ruhig klären und bei Bedarf gemeinsam pausieren oder abschließen."
+  ],
+  "scenario": {
+    "context": "Beim Telefonieren möchte das Kind kurz etwas aus einem anderen Zimmer holen.",
+    "child_line": "Warte, ich muss kurz etwas holen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du bist beim Telefonieren ständig abgelenkt. Konzentrier dich endlich mal.",
+      "quality": "unhelpful",
+      "feedback": "Du machst aus einer konkreten Unterbrechung einen allgemeinen Vorwurf. Eine kurze Pause kann normal sein; bei längerer Ablenkung lässt sich der Zeitpunkt klären.",
+      "intent": "Ich möchte ungestört reden.",
+      "may_land_as": "Ich werde für eine kurze Unterbrechung kritisiert."
+    },
+    {
+      "id": "helpful",
+      "text": "Klar, ich warte kurz. Wenn es länger dauert, hören wir uns später.",
+      "quality": "helpful",
+      "feedback": "Du lässt die kleine Unterbrechung zu und gibst eine flexible Ausweichmöglichkeit. Das gilt auch, wenn du selbst gerade dringend etwas erledigen musst.",
+      "intent": "Ich möchte entspannt mit der Unterbrechung umgehen.",
+      "may_land_as": "Ich muss nicht hektisch zurückkommen."
+    },
+    {
+      "id": "partial",
+      "text": "Okay, ich bleibe dann einfach so lange dran, bis du wieder Zeit hast.",
+      "quality": "partial",
+      "feedback": "Du erlaubst die Pause, ohne zu klären, wie lange sie dauern könnte. Unbestimmtes Warten kann für beide unangenehm werden.",
+      "intent": "Ich möchte geduldig sein.",
+      "may_land_as": "Papa wartet jetzt, und ich muss mich beeilen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind kommt nicht sofort zurück. Formuliere eine kurze, freundliche Nachricht ohne Vorwurf.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich lege mal auf, bis später!"
+      },
+      {
+        "style": "direkt",
+        "text": "Kein Stress, wir können später weitermachen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich muss gleich weiter. Schön, dass wir kurz gesprochen haben."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Klärt Unterbrechungen ohne Beschuldigung oder unbestimmte Pflicht.",
+        "levels": {
+          "0": "Macht Vorwürfe oder verlangt sofortige Aufmerksamkeit.",
+          "1": "Wartet ohne Vereinbarung oder setzt stillschweigend Druck.",
+          "2": "Erlaubt kurze Pause und bietet eine klare flexible Alternative."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du musst selbst kurz die Tür öffnen.",
+    "prompt": "Wie unterbrichst du transparent?",
+    "model_answer": "Es klingelt gerade. Ich bin gleich zurück; wenn du losmusst, können wir später reden."
+  },
+  "mission": {
+    "text": "Benenne bei einem Gespräch eine eigene notwendige Unterbrechung ehrlich. Alternativ: formuliere eine fiktive Pause.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie reagiere ich auf Unterbrechungen? Wie kann ich sie sachlich klären?"
+  },
+  "recall": [
+    {
+      "prompt": "Ist eine kurze Unterbrechung automatisch Desinteresse?",
+      "answer": "Nein, sie kann aus dem gewöhnlichen Alltag entstehen."
+    },
+    {
+      "prompt": "Was hilft bei einer längeren Unterbrechung?",
+      "answer": "Kurz klären, ob ihr wartet, das Gespräch beendet oder später fortsetzt."
+    },
+    {
+      "prompt": "Wie gehst du mit eigener Ablenkung um?",
+      "answer": "Benenne sie ehrlich und sorge für einen aufmerksamen Rahmen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
