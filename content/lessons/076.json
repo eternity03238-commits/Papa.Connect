@@ -1,0 +1,109 @@
+{
+  "id": 76,
+  "version": 2,
+  "world": 8,
+  "title": "Grenzen ohne Demütigung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Setzt eine konkrete notwendige Grenze ohne Beschämung."
+  ],
+  "scenario": {
+    "context": "Vor einem frühen Schulmorgen möchte das Kind länger spielen als vereinbart.",
+    "child_line": "Ich will bis Mitternacht spielen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Spinnst du eigentlich? Du bist noch viel zu klein für solche dummen Ideen.",
+      "quality": "unhelpful",
+      "feedback": "Du beschämst den Wunsch und greifst das Kind an.",
+      "intent": "Ich möchte ausreichend Schlaf sicherstellen.",
+      "may_land_as": "Mein Wunsch ist lächerlich."
+    },
+    {
+      "id": "helpful",
+      "text": "Du würdest gern weiterspielen. Heute ist wegen morgen um neun Schluss.",
+      "quality": "helpful",
+      "feedback": "Du erkennst den Wunsch an und hältst die sachliche Grenze vorhersehbar.",
+      "intent": "Ich möchte klar und respektvoll bleiben.",
+      "may_land_as": "Ich darf den Wunsch haben, die Grenze bleibt klar."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, heute eben ausnahmsweise, aber morgen darfst du dich nicht beschweren.",
+      "quality": "partial",
+      "feedback": "Du vermeidest den Konflikt, gibst aber die begründete Grenze ohne Absprache auf.",
+      "intent": "Ich möchte Streit verhindern.",
+      "may_land_as": "Regeln ändern sich, wenn ich genug dränge."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind protestiert gegen die Uhrzeit. Halte die Grenze ohne Drohung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ich verstehe, dass dir das nicht gefällt. Um neun ist Schluss."
+      },
+      {
+        "style": "direkt",
+        "text": "Du kannst die Regel unfair finden. Heute bleibt es bei neun."
+      },
+      {
+        "style": "empathisch",
+        "text": "Wir können morgen darüber sprechen, ob die Regel generell passt. Heute halten wir die Absprache ein."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Setzt eine konkrete notwendige Grenze ohne Beschämung.",
+        "levels": {
+          "0": "Droht, beleidigt oder demütigt.",
+          "1": "Gibt eine nötige Grenze ohne Prüfung auf.",
+          "2": "Erklärt den Rahmen respektvoll und hält ihn ein."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte ohne Helm Fahrrad fahren.",
+    "prompt": "Wie begründest du die Sicherheitsgrenze?",
+    "model_answer": "Du möchtest ohne Helm fahren. Für die Fahrt brauchen wir trotzdem einen Helm."
+  },
+  "mission": {
+    "text": "Übe eine klare Grenze mit sachlichem Grund; schaffe keinen Konflikt zum Üben.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Grenzen erkläre ich eher durch Macht als durch Gründe?"
+  },
+  "recall": [
+    {
+      "prompt": "Muss eine Grenze dem Kind gefallen?",
+      "answer": "Nein, sie kann gelten, auch wenn das Kind enttäuscht ist."
+    },
+    {
+      "prompt": "Was gehört nicht in eine Grenzsetzung?",
+      "answer": "Spott, Drohungen, Charakterangriffe oder Demütigung."
+    },
+    {
+      "prompt": "Was kann trotz einer festen Grenze verhandelbar bleiben?",
+      "answer": "Andere Entscheidungen innerhalb des sicheren Rahmens."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
