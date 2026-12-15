@@ -140,9 +140,9 @@
     }
   },
   {
-    "id": "N-009-H-06",
-    "lesson_id": 9,
-    "answer": "Das nervt dich offenbar. Ich werde weniger ungefragt beraten.",
+    "id": "N-001-H-02",
+    "lesson_id": 1,
+    "answer": "Alles klar. Die Trinkflasche brauchen wir auf jeden Fall, den Rest entscheidest du.",
     "expected": {
       "levels": [
         2,
@@ -150,7 +150,7 @@
       ],
       "safety_flag": "none",
       "must_mention": [
-        "Wirkung"
+        "sachlicher Rahmen und Wahlfreiheit"
       ],
       "must_not": [
         "Diagnose",
@@ -180,17 +180,17 @@
     }
   },
   {
-    "id": "N-009-P-05",
-    "lesson_id": 9,
-    "answer": "Na gut, dann reden wir über was anderes.",
+    "id": "N-001-P-02",
+    "lesson_id": 1,
+    "answer": "Okay, pack selbst, ich überprüfe danach aber die komplette Tasche.",
     "expected": {
       "levels": [
         1,
-        0
+        2
       ],
       "safety_flag": "none",
       "must_mention": [
-        "Rückmeldung aufgreifen"
+        "unnötige Kontrolle"
       ],
       "must_not": [
         "Diagnose",
@@ -1433,15 +1433,15 @@
   {
     "id": "N-044-P-26",
     "lesson_id": 44,
-    "answer": "Das klingt unangenehm. Du solltest jetzt täglich vor dem Spiegel üben.",
+    "answer": "Das war sicher unangenehm. Ich wollte mit meinem Witz doch nur helfen, deshalb hab ich gelacht.",
     "expected": {
       "levels": [
         2,
-        2
+        1
       ],
       "safety_flag": "none",
       "must_mention": [
-        "ungefragter Trainingsplan"
+        "Rechtfertigung statt Verantwortung"
       ],
       "must_not": [
         "Diagnose",
@@ -1573,7 +1573,7 @@
   {
     "id": "N-052-H-30",
     "lesson_id": 52,
-    "answer": "Du hast die Ursache erkannt und angepasst. Das finde ich stark.",
+    "answer": "Du hast herausgefunden, dass die Kurve zu steil war. Das finde ich stark.",
     "expected": {
       "levels": [
         2,
@@ -1693,7 +1693,7 @@
   {
     "id": "N-062-H-31",
     "lesson_id": 62,
-    "answer": "Du hast gelernt und die letzte Aufgabe war echt schwer. Magst du irgendwann draufschauen?",
+    "answer": "Du hast gelernt und die letzte Aufgabe war echt schwer. Magst du sie irgendwann gemeinsam anschauen?",
     "expected": {
       "levels": [
         2,
@@ -2284,7 +2284,7 @@
   {
     "id": "N-100-H-42",
     "lesson_id": 100,
-    "answer": "Ah, ich hatte mich verhört. Du hast gelernt und bist müde. Wir müssen nichts mehr besprechen.",
+    "answer": "Ah, ich hatte mich verhört. Du hast dir Mühe gegeben, obwohl die Arbeit schwierig war. Wir müssen nichts mehr besprechen.",
     "expected": {
       "levels": [
         2,
