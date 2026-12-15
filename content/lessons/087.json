@@ -1,0 +1,109 @@
+{
+  "id": 87,
+  "version": 2,
+  "world": 9,
+  "title": "Alltag statt Dauerprogramm",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Akzeptiert alltägliche gemeinsame Zeit ohne Schuld wegen geänderter Pläne."
+  ],
+  "scenario": {
+    "context": "Nach zwei geplanten Ausflügen möchte das Kind zu Hause bleiben.",
+    "child_line": "Müssen wir schon wieder irgendwo hinfahren?"
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Wir können auch zu Hause bleiben. Was wäre heute für dich entspannter?",
+      "quality": "helpful",
+      "feedback": "Du lässt gewöhnliche gemeinsame Zeit zu und erkundest den aktuellen Wunsch.",
+      "intent": "Ich möchte gemeinsame Zeit flexibel gestalten.",
+      "may_land_as": "Wir dürfen auch einen ruhigen Tag haben."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Ich habe mir so viel Mühe gegeben, da kannst du jetzt nicht einfach absagen.",
+      "quality": "unhelpful",
+      "feedback": "Du machst das Kind für deine investierte Mühe verantwortlich.",
+      "intent": "Ich möchte meine Vorbereitung würdigen.",
+      "may_land_as": "Ich muss mitfahren, damit Papa nicht enttäuscht ist."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, dann bleiben wir daheim, aber heute ist das Programm eben ruiniert.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst den Wunsch, verbindest ihn aber mit Enttäuschung als Vorwurf.",
+      "intent": "Ich möchte das Programm nicht erzwingen.",
+      "may_land_as": "Ich habe den Tag kaputtgemacht."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind möchte gemeinsam Pizza machen statt auszugehen. Reagiere ohne Bemerkung über verlorene Planung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Gute Idee, Pizza klingt gut."
+      },
+      {
+        "style": "direkt",
+        "text": "Dann machen wir heute einen ruhigen Pizzaabend."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das können wir ausprobieren. Den Ausflug verschieben wir, wenn er später noch passt."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Akzeptiert alltägliche gemeinsame Zeit ohne Schuld wegen geänderter Pläne.",
+        "levels": {
+          "0": "Verlangt Teilnahme wegen eigener Mühe.",
+          "1": "Ändert Pläne mit Vorwurf.",
+          "2": "Gestaltet die Zeit flexibel und ohne Schuldzuweisung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte am Sonntagmorgen einfach ausschlafen.",
+    "prompt": "Wie passt du den Tag an?",
+    "model_answer": "Dann starten wir später, sofern keine feste Absprache dagegensteht."
+  },
+  "mission": {
+    "text": "Entwirf eine einfache gemeinsame Alltagstätigkeit ohne Erfolgsziel; keine Teilnahme erzwingen.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Erwartungen habe ich an besondere Wochenenden?"
+  },
+  "recall": [
+    {
+      "prompt": "Was kann Nähe im Alltag schaffen?",
+      "answer": "Gemeinsames Kochen, Spazieren, Bauen oder ruhige Zeit ohne Programm."
+    },
+    {
+      "prompt": "Was tust du mit deiner Enttäuschung über geänderte Pläne?",
+      "answer": "Du regelst sie selbst und klärst nur praktische Konsequenzen."
+    },
+    {
+      "prompt": "Muss ein besonderer Ausflug stattfinden, damit ein Besuch wertvoll ist?",
+      "answer": "Nein."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
