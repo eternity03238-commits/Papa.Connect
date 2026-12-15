@@ -487,3 +487,9 @@
 .assessNote {
   margin-top: var(--s-12);
 }
+.helpNote {
+  padding-top: var(--s-16);
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-14);
+  color: var(--muted);
+}

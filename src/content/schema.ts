@@ -335,3 +335,123 @@ export const UiCopy = z
       ctx.addIssue({ code: "custom", message: "best answer position must vary" });
   });
 export type UiCopy = z.infer<typeof UiCopy>;
+
+/* ------------------------------------------------------- safety (C04) */
+
+export const SAFETY_FLAGS = ["none", "distress", "risk_to_child", "risk_to_self", "pii"] as const;
+export const SafetyFlag = z.enum(SAFETY_FLAGS);
+
+const SafetyContact = z
+  .object({
+    id: z.string().regex(/^[a-z-]+$/),
+    title: text,
+    number: text.nullable(),
+    tel: z
+      .string()
+      .regex(/^\d{3,15}$/)
+      .nullable(),
+    hours: text,
+    use: text,
+    url: z.string().url(),
+  })
+  .strict()
+  .refine(
+    (c) => (c.number === null) === (c.tel === null),
+    "number and tel must both be set or both be null",
+  )
+  .refine(
+    (c) => c.number === null || c.number.replace(/\D/g, "") === c.tel,
+    "tel must equal the digits of number",
+  );
+
+const FlagCopy = z
+  .object({
+    pause: z.boolean(),
+    title: z.string(),
+    message: z.string(),
+    next_step: z.string(),
+    contacts: z.array(z.string()).optional(),
+  })
+  .strict();
+
+export const SafetyFile = z
+  .object({
+    version: z.number().int().min(1),
+    locale: z.literal("de-DE"),
+    country: z.literal("DE"),
+    review_status: z.enum(["needs_expert_review", "approved"]),
+    verified_on: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    disclaimer: text,
+    sos: z
+      .object({
+        title: text,
+        intro: text,
+        categories: z
+          .array(
+            z
+              .object({
+                id: z.string().regex(/^[a-z-]+$/),
+                title: text,
+                say: text,
+                next: text,
+                avoid: text,
+              })
+              .strict(),
+          )
+          .min(3),
+      })
+      .strict(),
+    studio: z
+      .object({
+        pause_title: text,
+        resume_notice: text,
+        flags: z
+          .object(
+            Object.fromEntries(SAFETY_FLAGS.map((f) => [f, FlagCopy])) as Record<
+              (typeof SAFETY_FLAGS)[number],
+              typeof FlagCopy
+            >,
+          )
+          .strict(),
+        fallback: text,
+      })
+      .strict(),
+    contacts: z.array(SafetyContact).min(2),
+    implementation: z
+      .object({
+        country_fallback: text,
+        precedence: z.array(SafetyFlag).length(5),
+        rules: z.array(text).min(1),
+      })
+      .strict(),
+  })
+  .strict()
+  .superRefine((s, ctx) => {
+    const ids = new Set(s.contacts.map((c) => c.id));
+    if (ids.size !== s.contacts.length)
+      ctx.addIssue({ code: "custom", message: "contact ids must be unique" });
+    for (const emergency of ["112", "110"]) {
+      if (!s.contacts.some((c) => c.tel === emergency))
+        ctx.addIssue({ code: "custom", message: `emergency number ${emergency} missing` });
+    }
+    for (const [flag, copy] of Object.entries(s.studio.flags)) {
+      for (const ref of copy.contacts ?? []) {
+        if (!ids.has(ref))
+          ctx.addIssue({
+            code: "custom",
+            message: `flag ${flag} references unknown contact ${ref}`,
+          });
+      }
+      if (flag !== "none" && (!copy.pause || !copy.title || !copy.message)) {
+        ctx.addIssue({
+          code: "custom",
+          message: `flag ${flag} must pause and have title and message`,
+        });
+      }
+    }
+    if (new Set(s.implementation.precedence).size !== 5)
+      ctx.addIssue({ code: "custom", message: "precedence must list every flag once" });
+    if (s.implementation.precedence[0] !== "risk_to_child")
+      ctx.addIssue({ code: "custom", message: "child safety must take precedence" });
+  });
+export type SafetyFile = z.infer<typeof SafetyFile>;

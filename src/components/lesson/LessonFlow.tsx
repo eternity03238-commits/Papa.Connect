@@ -314,6 +314,11 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
             </>
           )}
         </section>
+        {lesson.critical && (
+          <p className={s.helpNote}>
+            Beschäftigt dich gerade eine reale Situation? <Link href="/sos">Hilfe und Notruf</Link>
+          </p>
+        )}
       </main>
 
       <Dialog

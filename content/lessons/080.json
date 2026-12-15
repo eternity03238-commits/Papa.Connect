@@ -1,0 +1,109 @@
+{
+  "id": 80,
+  "version": 2,
+  "world": 8,
+  "title": "Konflikt-Labor – Challenge",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": true,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Übernimmt Verantwortung und respektiert die Gesprächsgrenze."
+  ],
+  "scenario": {
+    "context": "Du hast während eines Gesprächs nebenbei gearbeitet und eine Aussage falsch erinnert. Das Kind ist verärgert.",
+    "child_line": "Du hörst nie zu, und jetzt behauptest du wieder, ich hätte das gesagt!"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Jetzt übertreibst du aber wirklich, ich höre dir sehr wohl zu und weiß, was du gesagt hast.",
+      "quality": "unhelpful",
+      "feedback": "Du verteidigst dich und bestreitest die konkrete Rückmeldung.",
+      "intent": "Ich möchte zeigen, dass ich aufmerksam bin.",
+      "may_land_as": "Ich muss wieder beweisen, was ich gesagt habe."
+    },
+    {
+      "id": "helpful",
+      "text": "Ich war abgelenkt und habe mich wohl geirrt. Tut mir leid. Du musst es nicht wiederholen.",
+      "quality": "helpful",
+      "feedback": "Du erkennst Ablenkung und Irrtum an, ohne eine erneute Erklärung zu verlangen.",
+      "intent": "Ich möchte meinen Beitrag zum Konflikt korrigieren.",
+      "may_land_as": "Papa kann seinen Fehler anerkennen."
+    },
+    {
+      "id": "partial",
+      "text": "Okay, tut mir leid, aber du musst mich auch nicht gleich so laut anfahren.",
+      "quality": "partial",
+      "feedback": "Du entschuldigst dich, verschiebst aber sofort Verantwortung auf die Reaktion des Kindes.",
+      "intent": "Ich möchte die Situation beruhigen.",
+      "may_land_as": "Meine Reaktion ist jetzt das Problem."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind möchte jetzt auflegen. Kombiniere Entschuldigung, Selbstregulation und Respekt für das Ende.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay. Tut mir leid, dass ich abgelenkt war. Bis dann."
+      },
+      {
+        "style": "direkt",
+        "text": "Ich verstehe. Ich lege die Arbeit beim nächsten Gespräch weg. Du musst jetzt nicht weiterreden."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das war nicht fair von mir. Ich werde künftig bei Anrufen nichts nebenbei machen. Hab noch einen guten Abend."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Übernimmt Verantwortung und respektiert die Gesprächsgrenze.",
+        "levels": {
+          "0": "Verteidigt sich, beschämt oder drängt weiter.",
+          "1": "Entschuldigt sich, fordert aber Bestätigung oder weiteres Gespräch.",
+          "2": "Benennt den Fehler, kündigt konkrete Änderung an und lässt das Ende zu."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du bist bei einer Notenmitteilung laut geworden, das Kind möchte Abstand.",
+    "prompt": "Wie reparierst du deinen Beitrag ohne Vergebungsforderung?",
+    "model_answer": "Ich bin laut geworden. Das war nicht okay. Tut mir leid. Du kannst jetzt in Ruhe gehen; ich achte künftig auf meinen Ton."
+  },
+  "mission": {
+    "text": "Übe einen schwierigen Konflikt vollständig fiktiv. Wenn ein eigener Fehler real vorliegt, repariere ihn ohne zusätzliche Kontaktpflicht.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Konfliktgewohnheit möchte ich zuerst ändern?"
+  },
+  "recall": [
+    {
+      "prompt": "Welche Schritte helfen bei einem eigenen Konfliktbeitrag?",
+      "answer": "Anspannung bemerken, Verhalten anerkennen, konkrete Änderung anbieten."
+    },
+    {
+      "prompt": "Was tust du, wenn das Kind Abstand möchte?",
+      "answer": "Respektiere die Grenze; notwendige Klärung kann später ruhig erfolgen."
+    },
+    {
+      "prompt": "Was beweist diese Challenge?",
+      "answer": "Trainierte Reaktionen, nicht wiederhergestelltes Vertrauen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

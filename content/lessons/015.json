@@ -1,0 +1,110 @@
+{
+  "id": 15,
+  "version": 2,
+  "world": 2,
+  "title": "Spiegeln statt interpretieren",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening",
+    "emotional_safety"
+  ],
+  "objectives": [
+    "Eine Aussage in eigenen Worten nah am Gesagten wiedergeben und Korrekturen zulassen."
+  ],
+  "scenario": {
+    "context": "Die Lehrkraft hat die Arbeitsgruppen geändert. Das Kind ärgert sich.",
+    "child_line": "Unser Lehrer hat heute die Gruppen neu eingeteilt. Total nervig."
+  },
+  "options": [
+    {
+      "id": "mindread",
+      "text": "Du bist also sauer, weil der Lehrer dich absichtlich benachteiligt.",
+      "quality": "unhelpful",
+      "feedback": "Du ergänzt eine Absicht der Lehrkraft und ein Motiv, die nicht genannt wurden. Das kann den Ärger unnötig verstärken oder am Erlebnis vorbeigehen.",
+      "intent": "Ich möchte Partei für mein Kind ergreifen.",
+      "may_land_as": "Papa hat schon entschieden, warum das passiert ist."
+    },
+    {
+      "id": "mirror",
+      "text": "Die Gruppen wurden geändert und das hat dich genervt?",
+      "quality": "helpful",
+      "feedback": "Du bleibst nah an beiden Aussagen und lässt eine Korrektur zu. Danach kannst du abwarten, ob das Kind den Grund erklären möchte.",
+      "intent": "Ich möchte zeigen, was ich verstanden habe.",
+      "may_land_as": "Papa hört, was ich gesagt habe, ohne etwas zu erfinden."
+    },
+    {
+      "id": "minimize",
+      "text": "Neue Gruppen sind doch normal, das wird schon nicht so wild sein.",
+      "quality": "partial",
+      "feedback": "Du versuchst, das Ereignis einzuordnen und zu beruhigen. Dabei gehst du nicht auf das ausdrücklich genannte Genervtsein ein.",
+      "intent": "Ich möchte die Sache weniger belastend machen.",
+      "may_land_as": "Was mich nervt, ist für Papa nicht wichtig."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind antwortet: „Ja, weil wir gerade fertig geworden waren.“ Spiegle den konkreten Grund, ohne den Lehrer abzuwerten.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ah, ihr wart gerade fertig."
+      },
+      {
+        "style": "direkt",
+        "text": "Ihr hattet eure Arbeit geschafft, und dann kam der Wechsel?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Jetzt verstehe ich besser, warum das genervt hat: Ihr wart gerade fertig."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Gibt den genannten Sachverhalt und Grund korrekt wieder.",
+        "levels": {
+          "0": "Erfindet einen Grund oder bewertet Beteiligte.",
+          "1": "Wiederholt nur einen Teil oder bleibt allgemein.",
+          "2": "Greift die fertige Arbeit und den Wechsel korrekt auf."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind sagt: „Die Regeln wurden geändert, als wir fast gewonnen hatten.“",
+    "prompt": "Spiegle das Gesagte, ohne Betrug zu unterstellen.",
+    "model_answer": "Ihr wart kurz vor dem Gewinn, als die Regeln geändert wurden?"
+  },
+  "mission": {
+    "text": "Spiegle bei Gelegenheit eine konkrete Aussage in eigenen Worten. Falls kein Anlass besteht, übe mit einer erfundenen Aussage.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Motive ergänze ich schnell? Wie klingt eine Zusammenfassung ohne diese Vermutung?"
+  },
+  "recall": [
+    {
+      "prompt": "Was bedeutet Spiegeln im Gespräch?",
+      "answer": "Gehörtes in eigenen Worten wiedergeben, ohne neue Fakten oder Motive hinzuzufügen."
+    },
+    {
+      "prompt": "Wie machst du deutlich, dass deine Zusammenfassung korrigierbar ist?",
+      "answer": "Etwa mit „Habe ich dich richtig verstanden?“ oder einer vorsichtigen Frage."
+    },
+    {
+      "prompt": "Was unterscheidet Spiegeln von Interpretation?",
+      "answer": "Spiegeln bleibt am Gesagten; Interpretation fügt eine eigene Erklärung hinzu."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen."
+    }
+  ]
+}

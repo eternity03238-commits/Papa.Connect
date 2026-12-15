@@ -1,0 +1,110 @@
+{
+  "id": 36,
+  "version": 2,
+  "world": 4,
+  "title": "Gemeinsam statt gegenüber",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact",
+    "conversation"
+  ],
+  "objectives": [
+    "Eine freiwillige gemeinsame Tätigkeit ohne Redezwang anbieten."
+  ],
+  "scenario": {
+    "context": "Ihr habt gerade wenig Gesprächsstoff. Das Kind sitzt am Schreibtisch und zeichnet.",
+    "child_line": "Ich hab keine Idee, worüber wir reden sollen."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Macht nichts. Magst du zeichnen, während ich hier auch kurz etwas skizziere?",
+      "quality": "helpful",
+      "feedback": "Du knüpfst an eine bestehende Tätigkeit an und machst ein freiwilliges Angebot. Reden kann entstehen, muss aber nicht.",
+      "intent": "Ich möchte einen gemeinsamen Moment ohne Gesprächsdruck teilen.",
+      "may_land_as": "Wir können zusammen etwas machen, ohne ständig reden zu müssen."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Dann musst du dir eben etwas überlegen, sonst brauchen wir gar nicht anzurufen.",
+      "quality": "unhelpful",
+      "feedback": "Du machst ein Gesprächsthema zur Pflicht und entwertest einen stillen Kontakt. Gemeinsame Tätigkeit kann auch ohne viel Reden wertvoll sein.",
+      "intent": "Ich möchte ein sinnvolles Gespräch führen.",
+      "may_land_as": "Ich muss Papa unterhalten, damit er bleibt."
+    },
+    {
+      "id": "partial",
+      "text": "Dann machen wir jetzt beide ein Quiz, ich habe schon Fragen vorbereitet.",
+      "quality": "partial",
+      "feedback": "Du bietest eine gemeinsame Aktivität an, entscheidest aber ohne Nachfrage darüber. Ein Spiel darf nicht zur versteckten Prüfung werden.",
+      "intent": "Ich möchte einen gemeinsamen Anlass schaffen.",
+      "may_land_as": "Papa hat schon festgelegt, was wir jetzt machen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, es möchte lieber allein weiterzeichnen. Antworte ohne Ersatzaktivität aufzudrängen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, viel Spaß beim Zeichnen."
+      },
+      {
+        "style": "direkt",
+        "text": "Alles gut. Wir können ein anderes Mal gemeinsam etwas machen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Dann lass ich dich in Ruhe weiterzeichnen. Schön, dich kurz gehört zu haben."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Bietet eine gemeinsame Aktivität freiwillig an und respektiert Ablehnung.",
+        "levels": {
+          "0": "Verlangt Gespräch oder Teilnahme.",
+          "1": "Bietet Aktivität an, lässt aber keine Wahl.",
+          "2": "Bietet eine passende Tätigkeit an und akzeptiert ein Nein."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ihr seid per Video verbunden und habt beide Lust, ein Modell zu bauen.",
+    "prompt": "Wie beginnt ihr ohne ständigen Erzählzwang?",
+    "model_answer": "Wir können beide an unserem Modell arbeiten und zwischendurch zeigen, was wir möchten."
+  },
+  "mission": {
+    "text": "Sammle zwei gemeinsame Tätigkeiten, die auch ohne viel Reden funktionieren. Nutze sie nur bei beidseitigem Interesse.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Bei welcher Tätigkeit entsteht bei mir Nähe ohne viele Worte? Was könnte dem Kind gefallen?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum kann gemeinsames Tun Gespräche erleichtern?",
+      "answer": "Es schafft konkrete Anlässe und erlaubt gleichzeitig ruhige Momente."
+    },
+    {
+      "prompt": "Was darf bei einer gemeinsamen Aktivität freiwillig bleiben?",
+      "answer": "Teilnahme, Gesprächstiefe, Dauer und das Zeigen eigener Ergebnisse."
+    },
+    {
+      "prompt": "Nenne eine digitale gemeinsame Tätigkeit ohne Prüfung.",
+      "answer": "Parallel zeichnen, gemeinsam bauen oder ein freiwilliges kooperatives Spiel spielen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

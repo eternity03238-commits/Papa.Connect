@@ -1,0 +1,109 @@
+{
+  "id": 61,
+  "version": 2,
+  "world": 7,
+  "title": "Eine Note ist keine Persönlichkeit",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Trennt das Ergebnis einer Arbeit von der Person."
+  ],
+  "scenario": {
+    "context": "Das Kind meldet eine Vier in Deutsch.",
+    "child_line": "Ich hab eine Vier in Deutsch."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Okay. Wie zufrieden bist du selbst mit der Arbeit?",
+      "quality": "helpful",
+      "feedback": "Du erkundest die eigene Sicht, ohne Persönlichkeit oder Fähigkeit aus der Note abzuleiten.",
+      "intent": "Ich möchte das Ergebnis verstehen.",
+      "may_land_as": "Ich darf selbst einschätzen, wie es lief."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Eine Vier? Du bist doch eigentlich viel besser als diese Leistung zeigt.",
+      "quality": "unhelpful",
+      "feedback": "Du machst aus dem Ergebnis eine Erwartung an die Person.",
+      "intent": "Ich möchte höhere Leistungen erreichen.",
+      "may_land_as": "Ich genüge Papas Erwartungen nicht."
+    },
+    {
+      "id": "partial",
+      "text": "Na ja, Deutsch liegt dir wohl nicht so, dafür kannst du andere Sachen.",
+      "quality": "partial",
+      "feedback": "Du beruhigst, leitest aber eine feste Schwäche aus einer Note ab.",
+      "intent": "Ich möchte Zuversicht vermitteln.",
+      "may_land_as": "Ich bin wohl schlecht in Deutsch."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, der Aufsatz sei schwer gewesen. Reagiere ohne Bewertung seiner Fähigkeiten.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Was war daran schwierig?"
+      },
+      {
+        "style": "direkt",
+        "text": "Die Aufgabe war wohl anspruchsvoll. Magst du erzählen?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Eine einzelne Arbeit sagt nicht alles über dein Können. Was hat dich herausgefordert?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Trennt das Ergebnis einer Arbeit von der Person.",
+        "levels": {
+          "0": "Bewertet die Person oder unterstellt mangelnde Fähigkeit.",
+          "1": "Beruhigt mit einer pauschalen Zuschreibung.",
+          "2": "Erfragt die Sicht und bleibt beim konkreten Ergebnis."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind bekommt bei einem Vokabeltest eine Zwei, ist aber enttäuscht.",
+    "prompt": "Wie reagierst du ohne eigene Notenbewertung?",
+    "model_answer": "Du hattest dir etwas anderes erhofft. Was hat dich enttäuscht?"
+  },
+  "mission": {
+    "text": "Beobachte deine erste Bewertung einer Note; übe eine neutrale Frage fiktiv oder bei freiwilliger Mitteilung.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Note löst bei mir besonders starke Erwartungen aus?"
+  },
+  "recall": [
+    {
+      "prompt": "Was beschreibt eine Schulnote?",
+      "answer": "Eine begrenzte Leistung unter bestimmten Bedingungen."
+    },
+    {
+      "prompt": "Was beschreibt sie nicht?",
+      "answer": "Den Wert oder die gesamte Persönlichkeit eines Kindes."
+    },
+    {
+      "prompt": "Welche Frage lässt die Bewertung beim Kind?",
+      "answer": "Wie zufrieden bist du selbst damit?"
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

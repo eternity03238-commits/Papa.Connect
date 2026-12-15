@@ -1,0 +1,109 @@
+{
+  "id": 89,
+  "version": 2,
+  "world": 9,
+  "title": "Gemeinsam Eltern bleiben",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Klärt organisatorische und finanzielle Fragen zwischen Erwachsenen."
+  ],
+  "scenario": {
+    "context": "Das Kind erwähnt eine organisatorische Information aus dem anderen Haushalt.",
+    "child_line": "Mama hat gesagt, ich soll die Sportsachen mitbringen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Sag ihr, dass sie sich endlich selbst um diese Sportsachen kümmern soll.",
+      "quality": "unhelpful",
+      "feedback": "Du gibst einen Konflikt und einen Vorwurf über das Kind weiter.",
+      "intent": "Ich möchte Zuständigkeiten klären.",
+      "may_land_as": "Ich soll die Erwachsenen gegeneinander ausrichten."
+    },
+    {
+      "id": "partial",
+      "text": "Dann musst du bitte daran denken, mir alles rechtzeitig mitzubringen.",
+      "quality": "partial",
+      "feedback": "Du bleibst sachlich, machst das Kind aber für die Koordination verantwortlich.",
+      "intent": "Ich möchte die Ausrüstung sicherstellen.",
+      "may_land_as": "Ich muss die ganze Koordination im Kopf behalten."
+    },
+    {
+      "id": "helpful",
+      "text": "Danke für die Info. Ich kläre die Sportsachen direkt mit Mama.",
+      "quality": "helpful",
+      "feedback": "Du nimmst die Information an und übernimmst die nötige Erwachsenenabsprache.",
+      "intent": "Ich möchte Organisation ohne Loyalitätsdruck.",
+      "may_land_as": "Die Erwachsenen kümmern sich um die Absprache."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt, wer die Sportsachen bezahlen soll. Entlaste es von der finanziellen Frage.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Das klären wir Erwachsenen."
+      },
+      {
+        "style": "direkt",
+        "text": "Du musst dir darüber keine Gedanken machen, ich bespreche es direkt."
+      },
+      {
+        "style": "empathisch",
+        "text": "Die Kosten sind eine Erwachsenensache. Wir kümmern uns darum, dass du die Sachen hast."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Klärt organisatorische und finanzielle Fragen zwischen Erwachsenen.",
+        "levels": {
+          "0": "Wertet ab oder macht das Kind verantwortlich.",
+          "1": "Überträgt Koordination ohne direkten Konflikt.",
+          "2": "Übernimmt die sachliche Absprache und entlastet das Kind."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Schultermin kollidiert mit der Abholung.",
+    "prompt": "Wie kommunizierst du kindzentriert?",
+    "model_answer": "Ich kläre die Abholung direkt und sage dir dann, wann wir losfahren."
+  },
+  "mission": {
+    "text": "Formuliere eine sachliche erwachsene Nachricht ohne Vorwurf und ohne das Kind als Boten.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Konfliktthemen gehören nicht ins Kindergespräch?"
+  },
+  "recall": [
+    {
+      "prompt": "Wer klärt finanzielle und organisatorische Fragen?",
+      "answer": "Die zuständigen Erwachsenen."
+    },
+    {
+      "prompt": "Wie reagierst du auf eine mitgebrachte Information?",
+      "answer": "Danke sagen und die weitere Klärung selbst übernehmen."
+    },
+    {
+      "prompt": "Was bedeutet kindzentrierte Koordination?",
+      "answer": "Praktische Lösungen für das Kind suchen, ohne es in Erwachsenenkonflikte einzubeziehen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

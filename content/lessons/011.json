@@ -1,0 +1,109 @@
+{
+  "id": 11,
+  "version": 2,
+  "world": 2,
+  "title": "Zuhören statt antworten",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening"
+  ],
+  "objectives": [
+    "Eine begonnene Geschichte aufnehmen, bevor eine Bewertung oder Lösung folgt."
+  ],
+  "scenario": {
+    "context": "Das Kind beginnt am Telefon, von einem Streit beim Mannschaftsspiel zu erzählen.",
+    "child_line": "Wir hatten heute Streit wegen der Mannschaft …"
+  },
+  "options": [
+    {
+      "id": "judgment",
+      "text": "Dann hättet ihr vorher eben festlegen müssen, wer mitspielt.",
+      "quality": "unhelpful",
+      "feedback": "Du löst einen Konflikt, dessen Ablauf du noch gar nicht kennst. Das kann die Erzählung abbrechen, bevor du die Sicht des Kindes verstanden hast.",
+      "intent": "Ich möchte Streit in Zukunft verhindern.",
+      "may_land_as": "Papa hat schon entschieden, was wir falsch gemacht haben."
+    },
+    {
+      "id": "listen",
+      "text": "Wegen der Mannschaft? Erzähl ruhig, ich höre dir zu.",
+      "quality": "helpful",
+      "feedback": "Du greifst das genannte Thema auf und lässt die Geschichte zunächst offen. So kannst du erst verstehen, worum es ging.",
+      "intent": "Ich möchte erfahren, was du erlebt hast.",
+      "may_land_as": "Ich darf meine Geschichte zu Ende erzählen."
+    },
+    {
+      "id": "short",
+      "text": "Oh, schade. Hoffentlich habt ihr euch wieder vertragen.",
+      "quality": "partial",
+      "feedback": "Du reagierst freundlich, überspringst aber den Verlauf und lenkst auf ein gewünschtes Ende. Das Kind könnte noch erzählen wollen, was passiert ist.",
+      "intent": "Ich hoffe, dass der Streit vorbei ist.",
+      "may_land_as": "Für Papa zählt vor allem, dass wieder alles gut ist."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind ergänzt: „Zwei wollten beide Kapitän sein.“ Lass es erzählen, ohne schon einen Schuldigen festzulegen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ah, zwei wollten Kapitän sein. Und dann?"
+      },
+      {
+        "style": "direkt",
+        "text": "Wie ging es weiter, als beide Kapitän sein wollten?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Okay, ich verstehe den Anfang. Erzähl ruhig weiter."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Lässt eine Geschichte offen und greift das Gesagte auf.",
+        "levels": {
+          "0": "Bewertet, löst oder beschuldigt vor vollständiger Erzählung.",
+          "1": "Reagiert freundlich, lenkt aber auf ein schnelles Ende.",
+          "2": "Greift ein Detail auf und lässt Zeit zum Erzählen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind beginnt, von einer misslungenen Gruppenarbeit zu berichten.",
+    "prompt": "Reagiere auf den Anfang, ohne einen Ratschlag zu geben.",
+    "model_answer": "Was ist denn bei der Gruppenarbeit passiert?"
+  },
+  "mission": {
+    "text": "Wenn eine Geschichte freiwillig beginnt, warte mit deiner Bewertung bis zum Ende. Alternativ: übe an einem fiktiven Gesprächsbeginn.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Woran merke ich, dass ich innerlich schon antworte? Was hilft mir, erst zuzuhören?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist vor einem Ratschlag wichtig?",
+      "answer": "Die Situation und die Sicht des Kindes verstehen."
+    },
+    {
+      "prompt": "Wie lässt du eine begonnene Erzählung offen?",
+      "answer": "Greife ein genanntes Detail auf und lade zum Weitererzählen ein."
+    },
+    {
+      "prompt": "Warum solltest du nicht sofort einen Schuldigen benennen?",
+      "answer": "Dir fehlen noch Informationen über den Verlauf und die Beteiligten."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen."
+    }
+  ]
+}

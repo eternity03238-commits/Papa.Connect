@@ -2,7 +2,7 @@ import { test, type Page } from "@playwright/test";
 import { open, completeLesson62, DAY, startClock, T0 } from "./helpers";
 
 /** PR screenshots (AGENT-HANDOFF.md): 390 px mobile / 1440 px desktop, light / dark. */
-const OUT = "docs/screenshots/m1-c02";
+const OUT = "docs/screenshots/m1-c03";
 const VIEWPORTS = [
   { tag: "390", width: 390, height: 844 },
   { tag: "1440", width: 1440, height: 900 },
@@ -57,6 +57,14 @@ for (const vp of VIEWPORTS) {
       await open(page, "/onboarding");
       await page.getByRole("checkbox").nth(1).check();
       await shot(page, n("13-onboarding"));
+      await open(page, "/sos");
+      await shot(page, n("14-sos"));
+      await page.getByText("Ich mache mir Sorgen um die Sicherheit").click();
+      await page.getByText("Ich mache mir Sorgen um die Sicherheit").scrollIntoViewIfNeeded();
+      await shot(page, n("15-sos-safety"));
+      await open(page, "/lesson/48");
+      await page.getByRole("link", { name: "Hilfe und Notruf" }).last().scrollIntoViewIfNeeded();
+      await shot(page, n("16-lesson48-help"));
     });
   }
 }

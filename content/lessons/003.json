@@ -1,0 +1,120 @@
+{
+  "id": 3,
+  "version": 2,
+  "world": 1,
+  "title": "Der Wechsel aufs Gymnasium",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "development_autonomy",
+    "listening"
+  ],
+  "objectives": [
+    "Neue schulische Abläufe als mögliche Belastung wahrnehmen.",
+    "Nach einer konkreten Erfahrung fragen, ohne sofort Leistung einzufordern."
+  ],
+  "scenario": {
+    "context": "Nach dem Schulwechsel erzählt das Kind von wechselnden Unterrichtsräumen und vielen neuen Lehrkräften.",
+    "child_line": "Heute hatten wir schon wieder einen anderen Raum."
+  },
+  "options": [
+    {
+      "id": "solve",
+      "text": "Dann schreib dir für jeden Tag die Räume auf einen extra Zettel.",
+      "quality": "partial",
+      "feedback": "Ein Raumplan kann hilfreich sein, wenn tatsächlich Orientierung fehlt. Du kennst aber noch nicht die konkrete Schwierigkeit und gibst bereits einen Tipp.",
+      "intent": "Ich möchte eine praktische Lösung anbieten.",
+      "may_land_as": "Papa hat schon eine Lösung, bevor ich erzählt habe."
+    },
+    {
+      "id": "explore",
+      "text": "Schon wieder ein Wechsel? Findest du die Räume inzwischen gut?",
+      "quality": "helpful",
+      "feedback": "Du greifst das konkrete Erlebnis auf und erkundigst dich nach Orientierung, statt eine Schwierigkeit vorauszusetzen. So kann das Kind sagen, ob es überhaupt Unterstützung braucht.",
+      "intent": "Ich möchte wissen, wie der neue Schulalltag läuft.",
+      "may_land_as": "Ich kann erzählen, wie ich mit den neuen Räumen klarkomme."
+    },
+    {
+      "id": "dismiss",
+      "text": "Das ist am Gymnasium normal, daran musst du dich einfach gewöhnen.",
+      "quality": "unhelpful",
+      "feedback": "Du benennst zwar einen typischen Ablauf, weist die Erfahrung aber direkt zurück. Neue Routinen können Aufmerksamkeit beanspruchen; frage lieber, wie das Kind damit zurechtkommt.",
+      "intent": "Ich möchte vermitteln, dass die Umstellung normal ist.",
+      "may_land_as": "Ich soll mich nicht darüber beschweren."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Heute bin ich zweimal die falsche Treppe hoch.“ Antworte interessiert und ohne Vorwurf.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Oh, wie hast du den Raum dann gefunden?"
+      },
+      {
+        "style": "direkt",
+        "text": "Das klingt nach einem ganz schön verwinkelten Gebäude. Hast du inzwischen einen Plan?"
+      },
+      {
+        "style": "empathisch",
+        "text": "So viele neue Wege auf einmal. Möchtest du erzählen, wie du dich orientierst?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Greift eine konkrete Erfahrung aus dem neuen Schulalltag auf.",
+        "levels": {
+          "0": "Bagatellisiert die Umstellung oder kritisiert das Kind.",
+          "1": "Reagiert freundlich, bleibt aber allgemein.",
+          "2": "Geht auf den genannten Ablauf ein und fragt bei Bedarf nach."
+        }
+      },
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Erkundet Unterstützungsbedarf vor einem Ratschlag.",
+        "levels": {
+          "0": "Ordnet ohne Nachfrage eine Lösung an.",
+          "1": "Schlägt eine Hilfe vor, ohne die Lage zu klären.",
+          "2": "Fragt nach dem Bedarf oder lässt eine freiwillige Wahl."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind kommt nach dem ersten Tag mit mehreren neuen Lehrkräften erschöpft nach Hause.",
+    "prompt": "Wie erkundigst du dich nach der Umstellung, ohne einen vollständigen Bericht zu verlangen?",
+    "model_answer": "Ganz schön viele neue Eindrücke heute. Gibt es etwas, das du erzählen möchtest, oder brauchst du erst mal Ruhe?"
+  },
+  "mission": {
+    "text": "Greife einen neuen Ablauf auf, den das Kind freiwillig erwähnt. Alternativ: überlege dir einen konkreten Gesprächsimpuls zum Schulwechsel.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Umstellung habe ich als selbstverständlich angesehen? Wie kann ich nach der tatsächlichen Erfahrung fragen?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum kann der Wechsel an eine weiterführende Schule anstrengend sein?",
+      "answer": "Neue Räume, Personen, Regeln und Routinen können zusätzliche Aufmerksamkeit verlangen."
+    },
+    {
+      "prompt": "Wann ist ein Raumplan als Hilfe sinnvoll?",
+      "answer": "Wenn Orientierung tatsächlich schwierig ist und das Kind die Hilfe nutzen möchte."
+    },
+    {
+      "prompt": "Welche Alternative zu „Daran musst du dich gewöhnen“ lädt zum Erzählen ein?",
+      "answer": "Wie kommst du mit dem neuen Ablauf bisher zurecht?"
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen."
+    }
+  ]
+}

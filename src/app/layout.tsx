@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   description:
     "Kurze Übungen für erwachsene Bezugspersonen von 10- bis 13-Jährigen. Verbindung statt Kontrolle.",
   robots: { index: false, follow: false },
+  icons: {
+    icon: [{ url: "/icons/favicon.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+  },
 };
 
 export const viewport: Viewport = {

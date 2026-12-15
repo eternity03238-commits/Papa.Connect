@@ -1,0 +1,109 @@
+{
+  "id": 69,
+  "version": 2,
+  "world": 7,
+  "title": "Schule ist nicht alles",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Respektiert Themenwahl jenseits schulischer Leistung."
+  ],
+  "scenario": {
+    "context": "Im Telefonat hast du mehrere Fragen zu Schule gestellt.",
+    "child_line": "Können wir mal über etwas anderes reden?"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Schule ist nun mal wichtig, wir müssen erst noch die Noten und Aufgaben klären.",
+      "quality": "unhelpful",
+      "feedback": "Du ignorierst die Gesprächsgrenze und machst Schule zur Pflicht.",
+      "intent": "Ich möchte schulische Dinge im Blick behalten.",
+      "may_land_as": "Papa interessiert sich nur für Schule."
+    },
+    {
+      "id": "helpful",
+      "text": "Klar. Was interessiert dich gerade, oder soll ich kurz etwas erzählen?",
+      "quality": "helpful",
+      "feedback": "Du respektierst den Themenwechsel und öffnest einen freiwilligen Austausch.",
+      "intent": "Ich möchte Raum für andere Interessen schaffen.",
+      "may_land_as": "Meine anderen Themen zählen auch."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, aber die Hausaufgaben besprechen wir dann beim nächsten Anruf.",
+      "quality": "partial",
+      "feedback": "Du verschiebst die Pflicht lediglich auf den nächsten Kontakt.",
+      "intent": "Ich möchte das Thema später klären.",
+      "may_land_as": "Ich muss die Schule später nachholen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind möchte von einem Spiel erzählen. Knüpfe interessiert an.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Was gefällt dir daran?"
+      },
+      {
+        "style": "direkt",
+        "text": "Erzähl gern, welches Spiel ist das?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Das kenne ich noch nicht. Was findest du daran spannend?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Respektiert Themenwahl jenseits schulischer Leistung.",
+        "levels": {
+          "0": "Besteht auf Schulgespräch oder Bericht.",
+          "1": "Wechselt mit späterer Schulpflicht.",
+          "2": "Greift ein anderes Thema ohne Ersatzpflicht auf."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind schreibt von einem Freizeitprojekt statt vom Zeugnis.",
+    "prompt": "Wie zeigst du Interesse?",
+    "model_answer": "Das Projekt klingt spannend. Wenn du magst, zeig mir, was du gebaut hast."
+  },
+  "mission": {
+    "text": "Führe bei Gelegenheit einen Kontakt ohne selbst initiierte Schulfragen; alternativ übe ein fiktives Hobbygespräch.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welchen Anteil haben Schulfragen in meinen Gesprächen?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum braucht Beziehung Raum außerhalb von Schule?",
+      "answer": "Das Kind hat Interessen, Erlebnisse und Bedürfnisse unabhängig von Leistung."
+    },
+    {
+      "prompt": "Was tust du bei einem gewünschten Themenwechsel?",
+      "answer": "Respektiere ihn, sofern keine notwendige unmittelbare Absprache besteht."
+    },
+    {
+      "prompt": "Wie trennst du nötige Schulorganisation vom Kontakt?",
+      "answer": "Vereinbare einen passenden Zeitpunkt und halte andere Gespräche frei davon."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

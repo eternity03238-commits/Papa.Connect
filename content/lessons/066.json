@@ -1,0 +1,109 @@
+{
+  "id": 66,
+  "version": 2,
+  "world": 7,
+  "title": "Angst vor Fehlern",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Ermöglicht einen kleinen sicheren Übungsschritt."
+  ],
+  "scenario": {
+    "context": "Das Kind meldet sich im Unterricht selten aus Sorge vor falschen Antworten.",
+    "child_line": "Ich trau mich nicht, mich zu melden, falls es falsch ist."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Du musst dich einfach öfter melden, sonst lernst du das doch nie.",
+      "quality": "unhelpful",
+      "feedback": "Du verlangst Mut, ohne die konkrete Angst zu verstehen.",
+      "intent": "Ich möchte Mut fördern.",
+      "may_land_as": "Ich muss meine Angst überwinden, um zu genügen."
+    },
+    {
+      "id": "helpful",
+      "text": "Was wäre ein kleiner Schritt, bei dem du dich sicherer fühlst?",
+      "quality": "helpful",
+      "feedback": "Du suchst einen kleinen machbaren Schritt, ohne eine Mutprobe aufzudrängen.",
+      "intent": "Ich möchte einen passenden Schritt finden.",
+      "may_land_as": "Ich kann in meinem Tempo üben."
+    },
+    {
+      "id": "partial",
+      "text": "Ach, du kennst die Antworten doch meistens, da kann nichts passieren.",
+      "quality": "partial",
+      "feedback": "Du beruhigst mit einer ungewissen Garantie.",
+      "intent": "Ich möchte Sicherheit vermitteln.",
+      "may_land_as": "Ich darf keinen Fehler machen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind möchte zunächst eine Antwort zu Hause laut ausprobieren. Unterstütze die Idee.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Gerne, wir können das kurz ausprobieren."
+      },
+      {
+        "style": "direkt",
+        "text": "Sag die Antwort ruhig, sie muss nicht perfekt sein."
+      },
+      {
+        "style": "empathisch",
+        "text": "Wir üben ohne Bewertung. Du entscheidest danach, ob dir das hilft."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Ermöglicht einen kleinen sicheren Übungsschritt.",
+        "levels": {
+          "0": "Beschämt oder erzwingt Teilnahme.",
+          "1": "Beruhigt ohne konkreten nächsten Schritt.",
+          "2": "Erkennt Sorge an und bietet eine freiwillige passende Übung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind fürchtet einen falschen Ton beim Musikvorspiel.",
+    "prompt": "Wie schlägst du einen kleinen Vorbereitungsschritt vor?",
+    "model_answer": "Magst du das Stück zuerst einmal nur für dich spielen?"
+  },
+  "mission": {
+    "text": "Übe eine fehlerfreundliche Formulierung; fordere keine reale Mutprobe.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie reagiere ich selbst auf Fehler?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist Fehlerfreundlichkeit?",
+      "answer": "Fehler als Teil des Lernens behandeln, ohne die Person abzuwerten."
+    },
+    {
+      "prompt": "Warum sind Erfolgsgarantien ungünstig?",
+      "answer": "Sie können nicht eingehalten werden und erhöhen womöglich Druck."
+    },
+    {
+      "prompt": "Wann ist weitere Unterstützung sinnvoll?",
+      "answer": "Wenn die Angst stark anhält oder den Alltag beeinträchtigt."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

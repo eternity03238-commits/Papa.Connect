@@ -1,0 +1,110 @@
+{
+  "id": 19,
+  "version": 2,
+  "world": 2,
+  "title": "Unterbrechen erkennen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Eine eigene Unterbrechung erkennen und dem Kind das Wort zurückgeben."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt von einem unerwarteten Ereignis im Bus. Du unterbrichst mit einer Vermutung.",
+    "child_line": "Und dann hat er … Papa, lass mich ausreden."
+  },
+  "options": [
+    {
+      "id": "excuse",
+      "text": "Ich wollte doch nur schnell helfen, du brauchst nicht so gereizt zu sein.",
+      "quality": "unhelpful",
+      "feedback": "Du rechtfertigst die Unterbrechung und bewertest die Reaktion des Kindes. Damit wird seine Bitte um Gesprächsraum erneut übergangen.",
+      "intent": "Ich möchte erklären, warum ich unterbrochen habe.",
+      "may_land_as": "Nicht das Unterbrechen, sondern meine Reaktion soll das Problem sein."
+    },
+    {
+      "id": "repair",
+      "text": "Stimmt, ich habe dich unterbrochen. Erzähl bitte weiter.",
+      "quality": "helpful",
+      "feedback": "Du erkennst die eigene Unterbrechung an und gibst den Gesprächsraum zurück. Entscheidend ist, anschließend tatsächlich zuzuhören und die Pause auszuhalten.",
+      "intent": "Ich möchte meine Unterbrechung korrigieren.",
+      "may_land_as": "Ich kann meinen Satz zu Ende erzählen."
+    },
+    {
+      "id": "resume",
+      "text": "Okay, weiter. Aber ich wollte nur wissen, ob das wirklich so war.",
+      "quality": "partial",
+      "feedback": "Du gibst das Wort zurück, hältst aber an deiner eigenen Frage fest. Das kann die Erzählrichtung weiterhin bestimmen; lass die Frage zunächst zurückstehen.",
+      "intent": "Ich möchte weiter zuhören und meine Frage klären.",
+      "may_land_as": "Papa wartet schon darauf, wieder einzuhaken."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du weißt, dass du eine Frage stellen möchtest. Formuliere eine Rückgabe des Gesprächsraums, ohne die Frage jetzt einzuschieben.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Sorry, du warst dran."
+      },
+      {
+        "style": "direkt",
+        "text": "Erzähl erst mal fertig; meine Frage kann warten."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich habe dich mitten im Satz unterbrochen. Mach ruhig weiter."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Übernimmt Verantwortung für die Unterbrechung ohne Rechtfertigung.",
+        "levels": {
+          "0": "Rechtfertigt oder kritisiert das Kind.",
+          "1": "Gibt das Wort zurück, relativiert aber den Fehler.",
+          "2": "Benennt die Unterbrechung und korrigiert das Verhalten."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du unterbrichst eine Geschichte, um von einem eigenen ähnlichen Erlebnis zu erzählen.",
+    "prompt": "Wie gibst du das Wort zurück?",
+    "model_answer": "Entschuldige, ich wollte gerade von mir erzählen. Du warst noch nicht fertig."
+  },
+  "mission": {
+    "text": "Bemerke eine Unterbrechung im eigenen Verhalten und gib das Wort zurück. Ohne Anlass: übe eine Reparatur fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "In welchen Situationen unterbreche ich besonders oft? Was kann ich dann bewusst zurückstellen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist der erste Schritt nach einer eigenen Unterbrechung?",
+      "answer": "Sie kurz anerkennen und dem Gegenüber das Wort zurückgeben."
+    },
+    {
+      "prompt": "Warum ist eine Rechtfertigung an dieser Stelle wenig hilfreich?",
+      "answer": "Sie nimmt erneut Gesprächsraum ein, den das Kind gerade eingefordert hat."
+    },
+    {
+      "prompt": "Wann stellst du deine Anschlussfrage?",
+      "answer": "Nachdem die Person ihren Gedanken beendet hat oder erkennbar Raum dafür lässt."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen."
+    }
+  ]
+}

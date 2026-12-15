@@ -1,0 +1,109 @@
+{
+  "id": 75,
+  "version": 2,
+  "world": 8,
+  "title": "Kritik ohne Angriff",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Benennt Verhalten und konkrete Bitte ohne Charakterangriff."
+  ],
+  "scenario": {
+    "context": "Das Kind hat deine geliehenen Sachen im Flur liegen lassen.",
+    "child_line": "Ich hab deine Sachen liegen lassen."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Die Sachen liegen im Flur. Leg sie bitte zurück an ihren Platz.",
+      "quality": "helpful",
+      "feedback": "Du benennst den Sachverhalt und eine konkrete Bitte ohne Personenbewertung.",
+      "intent": "Ich möchte eine konkrete Handlung klären.",
+      "may_land_as": "Ich weiß, was ich jetzt tun kann."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Du bist einfach so unordentlich, man kann dir wirklich nichts mehr anvertrauen.",
+      "quality": "unhelpful",
+      "feedback": "Du machst aus einem konkreten Verhalten einen Charakterangriff.",
+      "intent": "Ich möchte Ordnung herstellen.",
+      "may_land_as": "Papa hält mich grundsätzlich für unzuverlässig."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, dann räume ich es eben wieder selbst weg, wie sonst auch.",
+      "quality": "partial",
+      "feedback": "Du vermeidest den direkten Angriff, übernimmst aber die Aufgabe und äußerst indirekt einen Vorwurf.",
+      "intent": "Ich möchte Streit vermeiden.",
+      "may_land_as": "Papa ist genervt, ich soll es merken."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, es habe es vergessen. Formuliere eine sachliche Bitte ohne Etikett.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, leg sie bitte jetzt zurück."
+      },
+      {
+        "style": "direkt",
+        "text": "Kann passieren. Der Flur muss frei sein; räum sie bitte weg."
+      },
+      {
+        "style": "empathisch",
+        "text": "Danke, dass du es sagst. Bitte bring die Sachen zurück, bevor du weitermachst."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Benennt Verhalten und konkrete Bitte ohne Charakterangriff.",
+        "levels": {
+          "0": "Etikettiert, beschämt oder droht.",
+          "1": "Äußert Unzufriedenheit ohne konkrete Bitte.",
+          "2": "Beschreibt den Sachverhalt und einen machbaren nächsten Schritt."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind lässt nasse Schuhe auf einem Teppich stehen.",
+    "prompt": "Wie sprichst du die Sache ohne Abwertung an?",
+    "model_answer": "Die Schuhe sind nass und der Teppich wird feucht. Stell sie bitte auf die Matte."
+  },
+  "mission": {
+    "text": "Formuliere eine notwendige Bitte einmal als Beobachtung und Handlung; ohne Anlass fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Charakterwörter benutze ich im Ärger?"
+  },
+  "recall": [
+    {
+      "prompt": "Was unterscheidet Kritik am Verhalten von einem Angriff?",
+      "answer": "Verhaltenskritik beschreibt eine konkrete Handlung, nicht den Wert der Person."
+    },
+    {
+      "prompt": "Was braucht eine gute Bitte?",
+      "answer": "Eine klare, machbare Handlung und gegebenenfalls einen nachvollziehbaren Grund."
+    },
+    {
+      "prompt": "Warum ist „Du bist unordentlich“ wenig hilfreich?",
+      "answer": "Es etikettiert, statt zu sagen, was jetzt geändert werden kann."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

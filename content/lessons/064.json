@@ -1,0 +1,109 @@
+{
+  "id": 64,
+  "version": 2,
+  "world": 7,
+  "title": "Wie Lernen funktioniert",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Bietet aktives Abrufen und verteilte Wiederholung an."
+  ],
+  "scenario": {
+    "context": "Das Kind liest Vokabeln wiederholt, erinnert sie aber schlecht.",
+    "child_line": "Ich lese die Vokabeln immer wieder, aber vergesse sie."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Dann lies sie einfach noch öfter und länger, bis du sie endlich kannst.",
+      "quality": "unhelpful",
+      "feedback": "Du erhöhst die Menge derselben wenig erfolgreichen Strategie.",
+      "intent": "Ich möchte mehr Übung erreichen.",
+      "may_land_as": "Ich muss bloß noch mehr arbeiten."
+    },
+    {
+      "id": "partial",
+      "text": "Schreib sie zehnmal ab, das hat bei mir früher auch gut funktioniert.",
+      "quality": "partial",
+      "feedback": "Abschreiben kann vertraut machen, prüft aber den Abruf nicht unbedingt.",
+      "intent": "Ich möchte einen bekannten Lernweg anbieten.",
+      "may_land_as": "Papa bestimmt die Methode."
+    },
+    {
+      "id": "helpful",
+      "text": "Wollen wir fünf Wörter ohne Vorlage abrufen und später wiederholen?",
+      "quality": "helpful",
+      "feedback": "Du schlägst aktives Abrufen und zeitlich verteiltes Üben in kleinem Umfang vor.",
+      "intent": "Ich möchte einen überprüfbaren Lernweg testen.",
+      "may_land_as": "Ich kann ausprobieren, was mir beim Erinnern hilft."
+    }
+  ],
+  "free_task": {
+    "prompt": "Erkläre eine kleine Abrufübung ohne Prüfungsdruck.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Deck die Lösung ab und versuch das Wort zu sagen."
+      },
+      {
+        "style": "direkt",
+        "text": "Probier fünf Wörter ohne Vorlage. Schau danach nach und wiederhole später."
+      },
+      {
+        "style": "empathisch",
+        "text": "Wir testen kurz, welche Wörter schon abrufbar sind, ohne Noten oder Zeitdruck."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Bietet aktives Abrufen und verteilte Wiederholung an.",
+        "levels": {
+          "0": "Fordert bloß mehr Lesen oder bewertet Fehler.",
+          "1": "Bietet eine Methode ohne Abruf oder Wiederholung.",
+          "2": "Schlägt eine kurze Abrufübung mit Rückmeldung und späterer Wiederholung vor."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind liest einen Sachtext mehrmals, kann ihn aber kaum erklären.",
+    "prompt": "Welche alternative Übung schlägst du vor?",
+    "model_answer": "Leg den Text kurz weg und erklär in eigenen Worten eine Sache. Schau danach nach, was fehlt."
+  },
+  "mission": {
+    "text": "Entwirf eine fünfminütige Abrufübung. Nutze sie nur bei erwünschter Lernhilfe.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Lernmethode setze ich mit viel Aufwand gleich?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist aktives Abrufen?",
+      "answer": "Wissen ohne Vorlage erinnern und anschließend prüfen."
+    },
+    {
+      "prompt": "Was bedeutet verteiltes Üben?",
+      "answer": "Kurze Wiederholungen mit zeitlichen Abständen."
+    },
+    {
+      "prompt": "Was machst du nach einem Abruffehler?",
+      "answer": "Lösung prüfen und später erneut versuchen, ohne Beschämung."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

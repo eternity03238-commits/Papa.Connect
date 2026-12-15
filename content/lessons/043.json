@@ -1,0 +1,109 @@
+{
+  "id": 43,
+  "version": 2,
+  "world": 5,
+  "title": "Die Macht der Scham",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety"
+  ],
+  "objectives": [
+    "Eine harmlose peinliche Erfahrung vor weiterer Bloßstellung schützen."
+  ],
+  "scenario": {
+    "context": "Das Kind hat sich vor der Klasse versprochen und möchte nicht, dass die Geschichte in der Familie erzählt wird.",
+    "child_line": "Bitte sag niemandem, dass ich mich versprochen habe."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Okay, ich behalte diese Geschichte für mich. Danke, dass du es sagst.",
+      "quality": "helpful",
+      "feedback": "Du respektierst die konkrete Bitte bei einer harmlosen peinlichen Geschichte. Das ist etwas anderes als absolute Geheimhaltung bei Gefahr.",
+      "intent": "Ich möchte deine Privatsphäre schützen.",
+      "may_land_as": "Ich kann etwas Peinliches erzählen, ohne dass andere davon hören."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Ach, das ist doch lustig. Das kann ich beim Abendessen ruhig erzählen.",
+      "quality": "unhelpful",
+      "feedback": "Du behandelst die Scham als Unterhaltung für andere. Das widerspricht der klaren Bitte und kann die Bloßstellung vergrößern.",
+      "intent": "Ich möchte zeigen, dass kleine Fehler nichts Schlimmes sind.",
+      "may_land_as": "Meine peinliche Geschichte ist für Papa ein Witz."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, ich erzähle es nicht weiter, aber du solltest lockerer damit werden.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst die Privatsphäre, knüpfst sie aber an eine Bewertung der Scham. Das Kind muss sich nicht erst anders fühlen, um Respekt zu verdienen.",
+      "intent": "Ich möchte verhindern, dass mein Kind sich lange schämt.",
+      "may_land_as": "Ich soll mich weniger anstellen, obwohl es mir unangenehm ist."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt: „Findest du mich jetzt blöd?“ Antworte ohne den Versprecher erneut zum Thema eines Witzes zu machen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Nein, ein Versprecher ändert daran nichts."
+      },
+      {
+        "style": "direkt",
+        "text": "Natürlich nicht. Sich zu versprechen passiert vielen Menschen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich finde dich nicht blöd. Das war ein unangenehmer Moment, nicht etwas, das dich ausmacht."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Schützt Privatsphäre und trennt peinlichen Moment von Person.",
+        "levels": {
+          "0": "Verbreitet die Geschichte, verspottet oder etikettiert.",
+          "1": "Verspricht Diskretion, bewertet aber das Gefühl.",
+          "2": "Respektiert Privatsphäre und würdigt das Kind unabhängig vom Ereignis."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind möchte ein misslungenes Foto nicht in der Familiengruppe sehen.",
+    "prompt": "Wie respektierst du die Bitte?",
+    "model_answer": "Klar, ich teile es nicht."
+  },
+  "mission": {
+    "text": "Verzichte darauf, persönliche harmlose Geschichten gegen den Wunsch des Kindes weiterzuerzählen. Übe bei Bedarf fiktiv eine Zusage zur Diskretion.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann habe ich Peinlichkeit als harmlosen Spaß eingeordnet? Welche Grenze möchte ich respektieren?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist bei einer harmlosen peinlichen Geschichte wichtig?",
+      "answer": "Die Bitte um Privatsphäre respektieren und die Person nicht bloßstellen."
+    },
+    {
+      "prompt": "Muss jemand seine Scham begründen, um respektiert zu werden?",
+      "answer": "Nein, die geäußerte Grenze genügt."
+    },
+    {
+      "prompt": "Wann kann absolute Geheimhaltung nicht zugesagt werden?",
+      "answer": "Wenn Schutz oder Sicherheit gefährdet sein könnten; notwendige Hilfe muss möglich bleiben."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

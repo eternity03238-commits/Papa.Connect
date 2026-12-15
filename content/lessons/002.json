@@ -1,0 +1,120 @@
+{
+  "id": 2,
+  "version": 2,
+  "world": 1,
+  "title": "Intelligenz ist nicht Reife",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "development_autonomy",
+    "learning_support"
+  ],
+  "objectives": [
+    "Fachwissen von organisatorischen Fähigkeiten unterscheiden.",
+    "Eine passende Organisationshilfe anbieten, ohne Intelligenz als Druckmittel zu nutzen."
+  ],
+  "scenario": {
+    "context": "Das Kind versteht die Matheaufgaben, hat aber zum dritten Mal das benötigte Heft vergessen.",
+    "child_line": "Ich kann Mathe, aber ich vergesse dauernd mein Heft."
+  },
+  "options": [
+    {
+      "id": "shame",
+      "text": "Du bist so schlau, da wirst du doch an ein Heft denken können.",
+      "quality": "unhelpful",
+      "feedback": "Du setzt Fachwissen mit Organisation gleich. Das kann Scham erzeugen, ohne eine brauchbare Strategie für das Vergessen anzubieten.",
+      "intent": "Ich möchte an vorhandene Fähigkeiten erinnern.",
+      "may_land_as": "Wenn ich etwas vergesse, bin ich offenbar nicht schlau genug."
+    },
+    {
+      "id": "takeover",
+      "text": "Dann schreibe ich dir jeden Abend genau, was du einpacken musst.",
+      "quality": "partial",
+      "feedback": "Ein Erinnerungsangebot kann vorübergehend helfen. Hier übernimmst du aber ungefragt die Planung, statt herauszufinden, welche Hilfe das Kind selbst nutzen könnte.",
+      "intent": "Ich möchte das Vergessen verhindern.",
+      "may_land_as": "Papa übernimmt jetzt meine ganze Planung."
+    },
+    {
+      "id": "strategy",
+      "text": "Mathe können und ans Heft denken sind zwei Dinge. Was hilft dir?",
+      "quality": "helpful",
+      "feedback": "Du trennst zwei Fähigkeiten und fragst nach einer passenden Unterstützung. So könnt ihr eine kleine Organisationsstrategie entwickeln, ohne das Kind abzuwerten.",
+      "intent": "Ich möchte eine konkrete Schwierigkeit verstehen.",
+      "may_land_as": "Ich darf in Mathe gut sein und trotzdem beim Packen Hilfe brauchen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Abends denke ich nie an den Stundenplan.“ Biete eine einfache Strategie an, die es selbst ausprobieren kann.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Wäre ein Zettel an der Tasche hilfreich?"
+      },
+      {
+        "style": "direkt",
+        "text": "Du könntest den Stundenplan neben die Tasche legen. Willst du das mal ausprobieren?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Abends geht das wohl schnell unter. Welche Erinnerung würde bei dir funktionieren?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Unterstützt Organisation, ohne sie dauerhaft zu übernehmen.",
+        "levels": {
+          "0": "Übernimmt die Aufgabe oder macht das Kind klein.",
+          "1": "Bietet ungefragt eine starre Lösung an.",
+          "2": "Bietet eine konkrete, selbst nutzbare Hilfe mit Wahlmöglichkeit an."
+        }
+      },
+      {
+        "dimension": "learning_support",
+        "criterion": "Trennt Lern- und Organisationsfähigkeiten.",
+        "levels": {
+          "0": "Leitet mangelnde Intelligenz oder Fleiß aus dem Vergessen ab.",
+          "1": "Vermeidet Abwertung, unterscheidet Fähigkeiten aber nicht.",
+          "2": "Benennt die konkrete Schwierigkeit unabhängig vom Fachwissen."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind kennt alle Fußballregeln, vergisst aber häufig die Trainingskleidung.",
+    "prompt": "Wie sprichst du das Vergessen an, ohne seine Fähigkeiten infrage zu stellen?",
+    "model_answer": "Du kennst dich mit Fußball aus. Für die Tasche brauchen wir vielleicht eine eigene Erinnerung. Was wäre praktisch?"
+  },
+  "mission": {
+    "text": "Wähle eine kleine Organisationshilfe, die das Kind bei Bedarf selbst nutzen kann; ohne Anlass entwirf ein fiktives Beispiel.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Fähigkeit setze ich oft mit Intelligenz gleich? Welche Unterstützung wäre stattdessen konkret?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum folgt aus guten Mathekenntnissen nicht automatisch gute Organisation?",
+      "answer": "Fachwissen und Planung sind unterschiedliche Fähigkeiten."
+    },
+    {
+      "prompt": "Wie kann ein Kind selbst eine Erinnerung nutzen?",
+      "answer": "Zum Beispiel mit einem selbst gewählten Zettel, einer Checkliste oder einem festen Platz."
+    },
+    {
+      "prompt": "Was vermeidest du, wenn ein intelligentes Kind etwas vergisst?",
+      "answer": "Vorwürfe wie „Du bist doch schlau genug“; sprich die konkrete Schwierigkeit an."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen."
+    }
+  ]
+}

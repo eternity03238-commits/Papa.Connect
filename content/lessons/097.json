@@ -1,0 +1,109 @@
+{
+  "id": 97,
+  "version": 2,
+  "world": 10,
+  "title": "Rückfälle erkennen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Bemerkt ein altes Muster und korrigiert es ohne Selbstabwertung."
+  ],
+  "scenario": {
+    "context": "Du hast trotz deines Vorhabens erneut mehrere Notenfragen gestellt.",
+    "child_line": "Papa, jetzt machst du wieder diese Notenfragen."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Stimmt, ich bin wieder beim alten Muster gelandet. Ich wechsle das Thema.",
+      "quality": "helpful",
+      "feedback": "Du erkennst das konkrete Verhalten und korrigierst es unmittelbar.",
+      "intent": "Ich möchte meine Gewohnheit ändern.",
+      "may_land_as": "Papa kann aufhören, wenn ich es anspreche."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Na ja, ganz ohne Fragen kann ich mich doch nicht um deine Schule kümmern.",
+      "quality": "unhelpful",
+      "feedback": "Du rechtfertigst das alte Muster, statt die Rückmeldung aufzunehmen.",
+      "intent": "Ich möchte notwendige Schulbegleitung erklären.",
+      "may_land_as": "Meine Rückmeldung bringt nichts."
+    },
+    {
+      "id": "partial",
+      "text": "Stimmt, ich hab es wieder falsch gemacht. Ich bin einfach schlecht darin.",
+      "quality": "partial",
+      "feedback": "Du bemerkst den Rückfall, wertest dich aber selbst ab und verlagerst den Fokus auf deine Person.",
+      "intent": "Ich möchte meinen Fehler eingestehen.",
+      "may_land_as": "Ich soll Papa jetzt vielleicht beruhigen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, es möchte lieber von seinem Hobby erzählen. Reagiere mit einer unmittelbaren Verhaltensänderung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Okay, erzähl gern davon."
+      },
+      {
+        "style": "direkt",
+        "text": "Stimmt, lassen wir die Noten. Was hast du beim Hobby gemacht?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Danke fürs Sagen. Ich lasse das Schulthema jetzt und höre dir gerne zu."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conflict_patchwork",
+        "criterion": "Bemerkt ein altes Muster und korrigiert es ohne Selbstabwertung.",
+        "levels": {
+          "0": "Rechtfertigt das Verhalten oder gibt anderen Schuld.",
+          "1": "Bemerkt es, bleibt aber bei Selbstvorwürfen.",
+          "2": "Benennt das konkrete Muster und probiert unmittelbar eine Alternative."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Du unterbrichst erneut mitten im Satz.",
+    "prompt": "Wie korrigierst du die alte Gewohnheit?",
+    "model_answer": "Ich habe dich wieder unterbrochen. Tut mir leid, erzähl bitte weiter."
+  },
+  "mission": {
+    "text": "Notiere ein altes Muster und einen konkreten Reparatursatz. Keine reale Konfliktsituation nötig.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welches alte Muster erkenne ich inzwischen schneller?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist ein Rückfall in eine Gewohnheit?",
+      "answer": "Eine bereits erkannte Reaktion tritt erneut auf; das ermöglicht erneutes Üben."
+    },
+    {
+      "prompt": "Warum hilft Selbstabwertung nicht?",
+      "answer": "Sie lenkt von der konkreten Verhaltensänderung ab und kann andere zum Trösten drängen."
+    },
+    {
+      "prompt": "Was tust du nach einem Rückfall?",
+      "answer": "Bemerken, bei Bedarf Verantwortung übernehmen und anders weiterhandeln."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

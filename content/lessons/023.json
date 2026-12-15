@@ -1,0 +1,110 @@
+{
+  "id": 23,
+  "version": 2,
+  "world": 3,
+  "title": "Fragen mit Erlebnisbezug",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation",
+    "listening"
+  ],
+  "objectives": [
+    "Einen konkreten Erinnerungsanker nutzen und eine unspektakuläre Antwort akzeptieren."
+  ],
+  "scenario": {
+    "context": "Beim Abendessen erzählst du kurz von deinem Tag. Das Kind findet den eigenen Tag wenig erwähnenswert.",
+    "child_line": "Heute war eigentlich nichts Besonderes."
+  },
+  "options": [
+    {
+      "id": "force",
+      "text": "Irgendwas Interessantes muss doch passiert sein, denk mal richtig nach.",
+      "quality": "unhelpful",
+      "feedback": "Du widersprichst der Einschätzung des Kindes und verlangst eine Geschichte. Damit wird Erzählen zu einer Aufgabe statt zu einem freiwilligen Austausch.",
+      "intent": "Ich möchte das Kind beim Erinnern anregen.",
+      "may_land_as": "Mein normaler Tag ist für Papa keine gute Antwort."
+    },
+    {
+      "id": "broad",
+      "text": "Na gut, dann erzähl mir wenigstens, was ihr alles in der Schule hattet.",
+      "quality": "partial",
+      "feedback": "Du wechselst auf einen vertrauten Bereich, verlangst aber erneut einen umfangreichen Bericht. Ein kleiner konkreter Anker wäre leichter zu beantworten.",
+      "intent": "Ich möchte ein bekanntes Thema anbieten.",
+      "may_land_as": "Ich soll jetzt den Unterricht aufzählen."
+    },
+    {
+      "id": "anchor",
+      "text": "Okay. Gab's in der Pause etwas Lustiges, oder war sie ganz normal?",
+      "quality": "helpful",
+      "feedback": "Die Pause ist ein konkreter Bezugspunkt, und die Frage erlaubt ausdrücklich einen normalen Verlauf. Bleibt die Antwort kurz, kannst du sie stehen lassen.",
+      "intent": "Ich möchte das Erinnern erleichtern, ohne etwas zu erwarten.",
+      "may_land_as": "Ich kann auch sagen, dass nichts Besonderes war."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Wir waren draußen.“ Knüpfe mit einer konkreten Frage an, ohne einen Erlebnisbericht zu verlangen.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Was habt ihr draußen gemacht?"
+      },
+      {
+        "style": "direkt",
+        "text": "War draußen heute viel los?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Ah, endlich mal wieder raus. Was habt ihr gespielt, falls ihr gespielt habt?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Bietet einen konkreten, druckarmen Erinnerungsanker.",
+        "levels": {
+          "0": "Fordert ausführliche Schilderung oder widerspricht der kurzen Antwort.",
+          "1": "Fragt freundlich, aber sehr breit oder insistierend.",
+          "2": "Greift einen kleinen Bezugspunkt auf und akzeptiert jede Antwort."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Nach einem Ausflug sagt ein Kind, es sei ganz okay gewesen.",
+    "prompt": "Welche konkrete Frage könnte einen kleinen Gesprächsfaden öffnen?",
+    "model_answer": "Gab es unterwegs einen Ort, an dem du besonders gern warst?"
+  },
+  "mission": {
+    "text": "Probiere bei Gelegenheit einen konkreten Erlebnisanker. Wenn die Antwort kurz bleibt, lass sie stehen. Ohne Anlass: übe eine fiktive Frage.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Erlebnisse frage ich zu allgemein ab? Welcher kleine Anker wäre hilfreicher?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist ein Erinnerungsanker?",
+      "answer": "Ein konkreter Bezugspunkt, etwa ein Ort, eine Pause oder ein Ereignis."
+    },
+    {
+      "prompt": "Warum muss nicht jeder Tag eine besondere Geschichte liefern?",
+      "answer": "Alltag darf unspektakulär sein; Kontakt ist kein Erlebnisbericht."
+    },
+    {
+      "prompt": "Wie reagierst du auf „Nichts Besonderes“?",
+      "answer": "Akzeptiere es und biete höchstens einen konkreten freiwilligen Impuls an."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}

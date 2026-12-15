@@ -1,0 +1,120 @@
+{
+  "id": 7,
+  "version": 2,
+  "world": 1,
+  "title": "Die Interessen des Kindes",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "conversation",
+    "strengths"
+  ],
+  "objectives": [
+    "Neugier auf ein Interesse zeigen, ohne es selbst mögen zu müssen.",
+    "Eine konkrete Handlung wahrnehmen, statt das Hobby abzuwerten."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt von einer Konstruktion in einem Computerspiel, das du selbst nicht kennst.",
+    "child_line": "Ich habe eine automatische Farm gebaut."
+  },
+  "options": [
+    {
+      "id": "interest",
+      "text": "Automatisch? Wie funktioniert das? Ich kenne das Spiel kaum.",
+      "quality": "helpful",
+      "feedback": "Du greifst ein konkretes Wort auf und zeigst echte Neugier, ohne Wissen vorzutäuschen. Das Kind kann erklären, muss dich aber nicht unterrichten, wenn es gerade keine Lust hat.",
+      "intent": "Ich möchte etwas über deine Welt erfahren.",
+      "may_land_as": "Papa interessiert sich dafür, was ich herausgefunden habe."
+    },
+    {
+      "id": "dismiss",
+      "text": "Das ist doch nur ein Spiel. Mach lieber mal etwas Richtiges.",
+      "quality": "unhelpful",
+      "feedback": "Du wertest das Thema ab, bevor du verstanden hast, was daran interessant ist. So übersiehst du möglicherweise Planung oder Kreativität, die das Kind gerade zeigen möchte.",
+      "intent": "Ich wünsche mir sinnvolle Freizeitbeschäftigung.",
+      "may_land_as": "Was mich begeistert, zählt für Papa nicht."
+    },
+    {
+      "id": "praise",
+      "text": "Super, toll gemacht! Du bist bestimmt der Beste in diesem Spiel.",
+      "quality": "partial",
+      "feedback": "Deine Begeisterung ist freundlich, aber du bewertest eine Leistung, die du noch nicht kennst. Ein ehrliches Interesse an einem Detail ist glaubwürdiger als ein erfundener Vergleich.",
+      "intent": "Ich möchte das Hobby positiv aufnehmen.",
+      "may_land_as": "Papa lobt mich, obwohl er gar nicht weiß, was ich gebaut habe."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind erklärt: „Ein Sensor löst das aus.“ Antworte auf dieses Detail, ohne einen eigenen Verbesserungstipp zu erfinden.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ah, der Sensor startet das Ganze?"
+      },
+      {
+        "style": "direkt",
+        "text": "Du hast also einen Auslöser eingebaut. Wie hast du das ausprobiert?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Das klingt nach einer durchdachten Konstruktion. Wenn du mal Lust hast, würde ich sie gern sehen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "conversation",
+        "criterion": "Fragt neugierig nach einem tatsächlich genannten Detail.",
+        "levels": {
+          "0": "Wertet das Hobby ab oder täuscht Fachwissen vor.",
+          "1": "Reagiert freundlich, aber unspezifisch.",
+          "2": "Greift ein Detail auf und zeigt ehrliches Interesse."
+        }
+      },
+      {
+        "dimension": "strengths",
+        "criterion": "Würdigt beobachtbares Verhalten ohne unbelegten Vergleich.",
+        "levels": {
+          "0": "Vergleicht, etikettiert oder kritisiert ohne Grundlage.",
+          "1": "Lobt pauschal.",
+          "2": "Benennt eine tatsächlich beschriebene Strategie oder Handlung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind begeistert sich für Sammelkarten, deren Regeln du nicht verstehst.",
+    "prompt": "Wie findest du einen Einstieg ohne vorgetäuschtes Wissen?",
+    "model_answer": "Ich kenne die Karten noch nicht. Was findest du an dieser besonders interessant?"
+  },
+  "mission": {
+    "text": "Nimm dir bei einer freiwilligen Gelegenheit ein Detail aus einem Hobby vor. Ohne Anlass: formuliere eine neugierige Frage zu einem unbekannten Thema.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Interessen bewerte ich vorschnell? Was könnte ich daran tatsächlich kennenlernen?"
+  },
+  "recall": [
+    {
+      "prompt": "Musst du ein Hobby selbst mögen, um Interesse zu zeigen?",
+      "answer": "Nein. Du kannst ehrlich neugierig darauf sein, was das Kind daran begeistert."
+    },
+    {
+      "prompt": "Was ist eine gute Frage, wenn du ein Spiel nicht kennst?",
+      "answer": "Wie funktioniert der Teil, den du gerade beschrieben hast?"
+    },
+    {
+      "prompt": "Warum ist ein unbelegtes „Du bist der Beste“ wenig konkret?",
+      "answer": "Es bewertet ohne beobachtbare Grundlage und kann Erwartungen erzeugen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen. Titel neutralisiert."
+    }
+  ]
+}

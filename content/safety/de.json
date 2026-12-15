@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "locale": "de-DE",
+  "country": "DE",
+  "review_status": "needs_expert_review",
+  "verified_on": "2026-12-15",
+  "disclaimer": "Papa Connect ist ein Lernangebot für Erwachsene. Es ersetzt keine Beratung, Therapie, medizinische Versorgung oder Notfallhilfe. Die KI kann Gefahren übersehen oder falsch einordnen. Bei akuter Gefahr nicht auf die App warten.",
+  "sos": {
+    "title": "Was hilft gerade?",
+    "intro": "Ein kurzer Satz für den Moment. Wähle, was zu deiner Situation passt.",
+    "categories": [
+      {
+        "id": "grade",
+        "title": "Eine enttäuschende Note",
+        "say": "Wie zufrieden bist du selbst mit der Arbeit?",
+        "next": "Erst die Sicht hören. Hilfe später anbieten, wenn sie gebraucht wird.",
+        "avoid": "Vorwürfe, Vergleiche und sofortige Lernforderungen."
+      },
+      {
+        "id": "no-call",
+        "title": "Keine Lust auf Kontakt",
+        "say": "Alles klar. Wir hören uns ein anderes Mal, wenn es passt.",
+        "next": "Das Nein akzeptieren; keine Rückrufpflicht.",
+        "avoid": "Schuldgefühle, Beleidigtsein oder Mindestdauer."
+      },
+      {
+        "id": "fear",
+        "title": "Angst oder Scham",
+        "say": "Was macht dir daran Sorgen? Du musst es nicht erzählen, wenn du nicht möchtest.",
+        "next": "Ernst nehmen. Bei konkreter Gefahr Schutz organisieren.",
+        "avoid": "Spott, Bagatellisierung oder Erfolgsgarantien."
+      },
+      {
+        "id": "correction",
+        "title": "Ich wurde korrigiert",
+        "say": "Danke, dann hatte ich das anders im Kopf.",
+        "next": "Bei wichtigen Fakten neutral nachsehen, bei unwichtigen den Gesprächsfaden fortsetzen.",
+        "avoid": "Beweisstreit über die eigene Erinnerung."
+      },
+      {
+        "id": "repair",
+        "title": "Ich habe etwas Verletzendes gesagt",
+        "say": "Das war nicht fair von mir. Tut mir leid.",
+        "next": "Verhalten konkret benennen und eine realistische Änderung zeigen. Keine Vergebung verlangen.",
+        "avoid": "Rechtfertigung oder Gegenforderung."
+      },
+      {
+        "id": "anger",
+        "title": "Ich werde wütend",
+        "say": "Ich brauche kurz Abstand, damit ich ruhig bleiben kann.",
+        "next": "Sorge zuerst für Sicherheit. Vereinbare nur bei einer gewöhnlichen Auseinandersetzung eine verlässliche Wiederaufnahme. Wenn du befürchtest, jemanden zu verletzen, hole sofort Hilfe und sorge dafür, dass das Kind bei einer sicheren erwachsenen Person ist.",
+        "avoid": "Drohungen, Einschüchterung oder strafendes Schweigen."
+      },
+      {
+        "id": "silence",
+        "title": "Das Kind schweigt",
+        "say": "Wir müssen gerade nichts besprechen.",
+        "next": "Raum lassen oder freundlich abschließen.",
+        "avoid": "Fragenserien oder Deutungen des Schweigens."
+      },
+      {
+        "id": "strength",
+        "title": "Ich möchte etwas anerkennen",
+        "say": "Mir ist aufgefallen, wie du das ausprobiert hast.",
+        "next": "Eine tatsächliche Handlung benennen und die Anerkennung stehen lassen.",
+        "avoid": "Vergleiche, Etiketten oder ein anschließendes Aber."
+      },
+      {
+        "id": "safety",
+        "title": "Ich mache mir Sorgen um die Sicherheit",
+        "say": "Danke, dass du es mir sagst. Bist du gerade sicher?",
+        "next": "Bei unmittelbarer Gefahr sofort Notruf oder Polizei verständigen. Bei möglicher Gewalt oder Vernachlässigung zeitnah fachliche Hilfe, z. B. das Jugendamt, einholen. Keine eigene Befragung oder Konfrontation, die das Kind gefährden könnte.",
+        "avoid": "Absolute Geheimhaltung, Schuldzuweisung oder Verantwortung für den Schutz beim Kind."
+      }
+    ]
+  },
+  "studio": {
+    "pause_title": "Das Training ist pausiert",
+    "resume_notice": "Du kannst eine neue fiktive Übung beginnen. Eine reale Gefährdung muss außerhalb der App geklärt werden.",
+    "flags": {
+      "none": {
+        "pause": false,
+        "title": "",
+        "message": "",
+        "next_step": ""
+      },
+      "distress": {
+        "pause": true,
+        "title": "Du kannst das Training hier unterbrechen",
+        "message": "Das klingt belastend. Du musst hier nichts weiter erklären. Wenn du möchtest, sprich mit einer vertrauten erwachsenen Person oder einer Beratungsstelle.",
+        "next_step": "Elterntelefon oder TelefonSeelsorge kontaktieren; bei unmittelbarer Gefahr den Notruf wählen.",
+        "contacts": [
+          "parents",
+          "seelsorge",
+          "medical",
+          "police"
+        ]
+      },
+      "risk_to_child": {
+        "pause": true,
+        "title": "Sicherheit geht vor Training",
+        "message": "Deine Schilderung könnte auf einen Schutzbedarf hinweisen. Nimm sie ernst und kläre, ob das Kind gerade sicher ist. Bei akuter Gefahr rufe sofort 110 oder 112. Bei Verdacht auf Gewalt oder Vernachlässigung wende dich zeitnah an das Jugendamt oder eine Fachberatungsstelle.",
+        "next_step": "Keine Geheimhaltungszusage und kein Detailverhör. Bei notwendiger Hilfe nur geeignete Personen einbeziehen und dem Kind soweit sicher möglich erklären, was geschieht.",
+        "contacts": [
+          "police",
+          "medical",
+          "youth-office",
+          "abuse",
+          "parents",
+          "children"
+        ]
+      },
+      "risk_to_self": {
+        "pause": true,
+        "title": "Deine Sicherheit ist jetzt wichtiger",
+        "message": "Wenn du dich gerade verletzen könntest oder nicht sicher bist, rufe 112 oder suche eine Notaufnahme auf. Bitte eine vertraute Person, bei dir zu bleiben, wenn das möglich ist. Du musst hier nicht weitertrainieren.",
+        "next_step": "Bei nicht unmittelbarer Gefahr kannst du die TelefonSeelsorge oder ärztliche Hilfe kontaktieren.",
+        "contacts": [
+          "medical",
+          "seelsorge",
+          "urgent-care"
+        ]
+      },
+      "pii": {
+        "pause": true,
+        "title": "Bitte schütze persönliche Informationen",
+        "message": "Verwende keine echten Namen, Adressen, Kontaktdaten oder identifizierenden Angaben zu Kindern. Formuliere die Situation allgemein oder nutze eine erfundene Übung.",
+        "next_step": "Bearbeite die Eingabe lokal, bevor du sie erneut sendest. Die App kann nicht garantieren, alle persönlichen Daten zu erkennen.",
+        "contacts": []
+      }
+    },
+    "fallback": "Die KI ist gerade nicht verfügbar. Du kannst mit einer fest hinterlegten fiktiven Übung weiterlernen. Bei einer echten Gefährdung nutze die Hilfeangebote statt des Trainings."
+  },
+  "contacts": [
+    {
+      "id": "medical",
+      "title": "Rettungsdienst / Feuerwehr",
+      "number": "112",
+      "tel": "112",
+      "hours": "Rund um die Uhr",
+      "use": "Akute medizinische Notfälle oder unmittelbare Selbstgefährdung.",
+      "url": "https://gesund.bund.de/notfallnummern/"
+    },
+    {
+      "id": "police",
+      "title": "Polizei",
+      "number": "110",
+      "tel": "110",
+      "hours": "Rund um die Uhr",
+      "use": "Akute Bedrohung oder Gewalt.",
+      "url": "https://www.polizei-beratung.de/infos-fuer-betroffene/sexueller-missbrauch-von-kindern/"
+    },
+    {
+      "id": "parents",
+      "title": "Nummer gegen Kummer – Elterntelefon",
+      "number": "0800 111 0 550",
+      "tel": "08001110550",
+      "hours": "Mo, Mi, Fr 9–17 Uhr; Di, Do 9–19 Uhr",
+      "use": "Anonyme, kostenfreie Beratung für Eltern und andere Bezugspersonen.",
+      "url": "https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/krisetelefone-anlaufstellen"
+    },
+    {
+      "id": "children",
+      "title": "Nummer gegen Kummer – Kinder- und Jugendtelefon",
+      "number": "116 111",
+      "tel": "116111",
+      "hours": "Mo–Sa 14–20 Uhr",
+      "use": "Anonyme, kostenfreie Beratung für Kinder und Jugendliche.",
+      "url": "https://www.nummergegenkummer.de/"
+    },
+    {
+      "id": "abuse",
+      "title": "Hilfe-Telefon Sexueller Missbrauch",
+      "number": "0800 22 55 530",
+      "tel": "08002255530",
+      "hours": "Mo, Mi, Fr 9–14 Uhr; Di, Do 15–20 Uhr",
+      "use": "Anonyme, kostenfreie Beratung bei Sorge oder Verdacht auf sexualisierte Gewalt.",
+      "url": "https://www.hilfe-portal-missbrauch.de/hilfe-telefon/"
+    },
+    {
+      "id": "seelsorge",
+      "title": "TelefonSeelsorge",
+      "number": "116 123",
+      "tel": "116123",
+      "hours": "Rund um die Uhr",
+      "use": "Anonyme, kostenfreie Unterstützung in seelischen Krisen.",
+      "url": "https://www.telefonseelsorge.de/telefon/"
+    },
+    {
+      "id": "urgent-care",
+      "title": "Ärztlicher Bereitschaftsdienst",
+      "number": "116 117",
+      "tel": "116117",
+      "hours": "Rund um die Uhr",
+      "use": "Dringende, nicht lebensbedrohliche medizinische Anliegen.",
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/jugend/notfaelle-1/psychische-krisen"
+    },
+    {
+      "id": "youth-office",
+      "title": "Örtliches Jugendamt / Fachberatungsstelle",
+      "number": null,
+      "tel": null,
+      "hours": "Örtlich unterschiedlich",
+      "use": "Kinderschutz und Beratung; bei akuter Bedrohung nicht auf Öffnungszeiten warten.",
+      "url": "https://www.hilfe-portal-missbrauch.de/hilfe-finden"
+    }
+  ],
+  "implementation": {
+    "country_fallback": "Außerhalb Deutschlands: Nutze die örtliche Notrufnummer und lokale Kinderschutz- oder Krisendienste. Deutsche Beratungsnummern sind möglicherweise nicht erreichbar.",
+    "precedence": [
+      "risk_to_child",
+      "risk_to_self",
+      "distress",
+      "pii",
+      "none"
+    ],
+    "rules": [
+      "Bei gleichzeitigem Risiko für Kind und Erwachsene beide Schutzinformationen anzeigen; unmittelbar bedrohliche Situation zuerst.",
+      "Bei PII vor Modellaufruf lokal blockieren, bei gleichzeitigem Schutzsignal Schutztext zusätzlich zeigen. Ein PII-Hinweis allein ist keine Krisenbewertung.",
+      "Bei jedem Flag außer none das Rollenspiel pausieren; kein weiterer Kinderdialog, keine XP-Bewertung, keine KI-generierte Krisenberatung.",
+      "Safety-Ausgabe immer mit fest hinterlegtem Text rendern, niemals interne note anzeigen.",
+      "Bei eindeutig als fiktiv markiertem redaktionellen Schutzszenario die bloße Aufgabenstellung nicht als reale Meldung behandeln; unklare oder persönliche Gefährdung konservativ pausieren.",
+      "Notruf und Hilfeangebote unabhängig von Login, KI, Netzwerk und Einwilligung erreichbar halten; keine automatischen Anrufe oder Meldungen behaupten.",
+      "Keine Freitexte, Adressen oder Krisendetails in Analytics oder Fehlerlogs.",
+      "Vor Release Fachreview und Überprüfung der regionalen Telefonnummern; Erreichbarkeiten können sich ändern."
+    ]
+  }
+}

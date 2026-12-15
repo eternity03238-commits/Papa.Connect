@@ -1,0 +1,109 @@
+{
+  "id": 56,
+  "version": 2,
+  "world": 6,
+  "title": "Die Stärke hinter dem Fehler",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Würdigt Erkenntnis trotz misslungenem Ergebnis."
+  ],
+  "scenario": {
+    "context": "Ein Modell ist kaputtgegangen; das Kind hat die Ursache entdeckt.",
+    "child_line": "Mein Versuch ist kaputtgegangen, aber ich weiß jetzt warum."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Hättest du besser aufgepasst, wäre dein Modell vielleicht nicht kaputtgegangen.",
+      "quality": "unhelpful",
+      "feedback": "Du unterstellst eine vermeidbare Ursache ohne Grundlage.",
+      "intent": "Ich möchte Fehler verhindern.",
+      "may_land_as": "Papa macht mir Vorwürfe."
+    },
+    {
+      "id": "helpful",
+      "text": "Schade um den Versuch. Was hast du über die Ursache herausgefunden?",
+      "quality": "helpful",
+      "feedback": "Du erkennst Verlust und Erkenntnis getrennt an.",
+      "intent": "Ich möchte verstehen, was du gelernt hast.",
+      "may_land_as": "Mein Verlust und meine Erkenntnis zählen."
+    },
+    {
+      "id": "partial",
+      "text": "Ach, das ist doch egal, Hauptsache du hast es probiert und Spaß gehabt.",
+      "quality": "partial",
+      "feedback": "Du würdigst den Versuch, machst aber den Verlust klein.",
+      "intent": "Ich möchte vor Entmutigung schützen.",
+      "may_land_as": "Mein kaputtes Modell ist unwichtig."
+    }
+  ],
+  "free_task": {
+    "prompt": "Der Kleber hat nicht gehalten. Würdige die Untersuchung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du hast die Ursache gefunden."
+      },
+      {
+        "style": "direkt",
+        "text": "Du hast geschaut, welche Verbindung nicht hielt."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das war ärgerlich, und du weißt jetzt, welche Verbindung problematisch war."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Würdigt Erkenntnis trotz misslungenem Ergebnis.",
+        "levels": {
+          "0": "Macht Vorwürfe oder leugnet den Verlust.",
+          "1": "Beruhigt allgemein.",
+          "2": "Erkennt Verlust und tatsächlich gewonnene Information an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Spiel ging verloren; eine riskante Strategie wurde erkannt.",
+    "prompt": "Wie würdigst du die Erkenntnis?",
+    "model_answer": "Die Niederlage ist ärgerlich. Du hast erkannt, wo deine Strategie riskant war."
+  },
+  "mission": {
+    "text": "Nimm Verlust und Erkenntnis getrennt wahr; übe notfalls fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Fehler sehe ich ausschließlich als Defizit?"
+  },
+  "recall": [
+    {
+      "prompt": "Muss ein Fehler positiv umgedeutet werden?",
+      "answer": "Nein, er darf ärgerlich bleiben."
+    },
+    {
+      "prompt": "Was kann eine Stärke hinter einem Fehler sein?",
+      "answer": "Eine tatsächlich beobachtete Untersuchung oder Anpassung."
+    },
+    {
+      "prompt": "Was vermeidest du bei einem misslungenen Projekt?",
+      "answer": "Unbelegte Schuldzuweisung und erzwungenen Optimismus."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": 67,
+  "version": 2,
+  "world": 7,
+  "title": "Hilfe zur Selbsthilfe",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "learning_support"
+  ],
+  "objectives": [
+    "Unterstützt einen nächsten eigenen Handlungsschritt."
+  ],
+  "scenario": {
+    "context": "Das Kind bittet dich, eine Hausaufgabe vollständig zu übernehmen.",
+    "child_line": "Kannst du die Aufgabe für mich machen?"
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Gib her, ich löse das schnell, dann kannst du es einfach abschreiben.",
+      "quality": "unhelpful",
+      "feedback": "Du nimmst die Lernhandlung ab und ermöglichst bloßes Abschreiben.",
+      "intent": "Ich möchte schnell entlasten.",
+      "may_land_as": "Ich muss die Aufgabe nicht verstehen."
+    },
+    {
+      "id": "partial",
+      "text": "Nein, das musst du ganz allein hinbekommen, sonst bringt es dir gar nichts.",
+      "quality": "partial",
+      "feedback": "Du lässt Eigenständigkeit zu, verweigerst aber Unterstützung trotz Bitte.",
+      "intent": "Ich möchte Selbstständigkeit fördern.",
+      "may_land_as": "Ich darf keine Hilfe brauchen."
+    },
+    {
+      "id": "helpful",
+      "text": "Zeig mir, wo du hängenbleibst. Ich helfe dir beim nächsten Schritt.",
+      "quality": "helpful",
+      "feedback": "Du begrenzt die Hilfe auf die tatsächliche Hürde und lässt das Lösen beim Kind.",
+      "intent": "Ich möchte gezielt unterstützen.",
+      "may_land_as": "Ich kann Hilfe nutzen und selbst weiterarbeiten."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind versteht die Aufgabenstellung nicht. Hilf mit einer Frage, nicht mit der fertigen Lösung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Was soll am Ende herauskommen?"
+      },
+      {
+        "style": "direkt",
+        "text": "Welche Wörter in der Aufgabe sind unklar?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Lies den ersten Satz noch einmal. Was ist gegeben und was wird gesucht?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "learning_support",
+        "criterion": "Unterstützt einen nächsten eigenen Handlungsschritt.",
+        "levels": {
+          "0": "Löst die Aufgabe vollständig oder verweigert Hilfe.",
+          "1": "Gibt einen zu großen Lösungshinweis.",
+          "2": "Klärt die Hürde und bietet gezielte Hilfe zur eigenen Lösung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind kann eine Bauanleitung nicht verstehen.",
+    "prompt": "Wie hilfst du, ohne das Modell zu übernehmen?",
+    "model_answer": "Zeig mir die Stelle, die unklar ist. Wir schauen uns das Bild zusammen an."
+  },
+  "mission": {
+    "text": "Übe einen einzelnen hilfreichen Hinweis statt der kompletten Lösung; real nur bei Bedarf.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann übernehme ich aus Ungeduld?"
+  },
+  "recall": [
+    {
+      "prompt": "Was bedeutet Hilfe zur Selbsthilfe?",
+      "answer": "Unterstützung, die den nächsten eigenen Schritt ermöglicht."
+    },
+    {
+      "prompt": "Was klärst du zuerst bei einer schwierigen Aufgabe?",
+      "answer": "Wo genau die Schwierigkeit liegt."
+    },
+    {
+      "prompt": "Wann ziehst du Hilfe zurück?",
+      "answer": "Wenn das Kind den nächsten Schritt selbst bewältigen kann."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

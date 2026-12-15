@@ -5,6 +5,8 @@ describe("detectIdentifiers", () => {
   it.each([
     ["schreib an max@example.org", "email"],
     ["meine Nummer ist 0151 2345678", "phone"],
+    ["geboren am 01.01.2015", "birthdate"],
+    ["Er ist am 3.4.15 geboren", "birthdate"],
     ["wir wohnen in der Lindenstraße 12", "address"],
     ["er geht aufs Goethe-Gymnasium", "school"],
   ])("erkennt %s", (text, kind) => {

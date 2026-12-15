@@ -1,0 +1,110 @@
+{
+  "id": 16,
+  "version": 2,
+  "world": 2,
+  "title": "Emotionen wahrnehmen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "listening"
+  ],
+  "objectives": [
+    "Mögliche Gefühle vorsichtig erkunden und die eigene Deutung korrigierbar halten."
+  ],
+  "scenario": {
+    "context": "Das Kind hat lange auf eine Nachricht von Freunden gewartet. Du weißt nicht, wie es sich dabei gefühlt hat.",
+    "child_line": "Ich hab die ganze Zeit auf die Nachricht gewartet."
+  },
+  "options": [
+    {
+      "id": "label",
+      "text": "Du warst bestimmt total verzweifelt, weil die dich vergessen haben.",
+      "quality": "unhelpful",
+      "feedback": "Du legst ein starkes Gefühl und ein Motiv der Freunde fest, obwohl beides unbekannt ist. Eine vorsichtige Frage lässt dem Kind die eigene Sicht.",
+      "intent": "Ich möchte zeigen, dass ich die Lage ernst nehme.",
+      "may_land_as": "Papa macht aus dem Warten etwas viel Größeres."
+    },
+    {
+      "id": "practical",
+      "text": "Dann stell doch den Ton an, damit du nicht ständig nachsehen musst.",
+      "quality": "partial",
+      "feedback": "Ein Signal kann praktisch helfen, falls das häufige Nachsehen das Problem war. Du gehst aber noch nicht darauf ein, was das Warten für das Kind bedeutete.",
+      "intent": "Ich möchte das Warten leichter machen.",
+      "may_land_as": "Papa interessiert sich eher für mein Handy als für mich."
+    },
+    {
+      "id": "ask",
+      "text": "So lange gewartet? War das nervig oder ging es für dich?",
+      "quality": "helpful",
+      "feedback": "Du greifst die Dauer auf und bietest verschiedene mögliche Erfahrungen an. Das Kind darf auch sagen, dass es gar nicht belastet war.",
+      "intent": "Ich möchte verstehen, wie das Warten für dich war.",
+      "may_land_as": "Ich kann selbst sagen, wie ich mich dabei gefühlt habe."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich war eigentlich nur gespannt.“ Nimm die Korrektur an.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Ah, du warst gespannt."
+      },
+      {
+        "style": "direkt",
+        "text": "Verstanden, es war also eher Vorfreude als Ärger."
+      },
+      {
+        "style": "empathisch",
+        "text": "Danke, jetzt verstehe ich es besser. Worauf warst du gespannt?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Akzeptiert die Selbstbeschreibung des Kindes.",
+        "levels": {
+          "0": "Besteht auf der eigenen Gefühlsdeutung.",
+          "1": "Akzeptiert die Korrektur, wechselt aber sofort das Thema.",
+          "2": "Übernimmt die Selbstbeschreibung und lässt weitere Mitteilung freiwillig."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind erzählt, dass es lange vor einem Auswahlspiel auf das Ergebnis gewartet hat.",
+    "prompt": "Wie erkundigst du dich nach seinem Erleben, ohne Angst zu unterstellen?",
+    "model_answer": "Wie war das Warten für dich – eher spannend oder anstrengend?"
+  },
+  "mission": {
+    "text": "Formuliere einmal eine vorsichtige Gefühlsfrage, wenn ein Erlebnis freiwillig erzählt wird. Alternativ: übe mit einem fiktiven Satz.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Gefühle erkenne ich leicht? Bei welchen muss ich besonders auf Vermutungen achten?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum sind Gefühle nicht von außen sicher ablesbar?",
+      "answer": "Ähnliche Situationen können bei verschiedenen Menschen unterschiedliche Gefühle auslösen."
+    },
+    {
+      "prompt": "Was ist eine vorsichtige Gefühlsfrage?",
+      "answer": "Eine Frage, die ein mögliches Gefühl anbietet, aber andere Antworten zulässt."
+    },
+    {
+      "prompt": "Was tust du, wenn das Kind deine Gefühlsvermutung korrigiert?",
+      "answer": "Nimm seine Selbstbeschreibung an, statt auf deiner Deutung zu bestehen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen."
+    }
+  ]
+}

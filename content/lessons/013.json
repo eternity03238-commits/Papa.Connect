@@ -1,0 +1,109 @@
+{
+  "id": 13,
+  "version": 2,
+  "world": 2,
+  "title": "Drei Sekunden Stille",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening"
+  ],
+  "objectives": [
+    "Eine kurze Gesprächspause zulassen, ohne sie sofort mit Fragen zu füllen."
+  ],
+  "scenario": {
+    "context": "Du hast gefragt, was dem Kind am Wochenende gefallen hat. Es denkt kurz nach.",
+    "child_line": "Ich weiß nicht …"
+  },
+  "options": [
+    {
+      "id": "fill",
+      "text": "Dann sag doch einfach irgendwas, du kannst dich sicher erinnern.",
+      "quality": "unhelpful",
+      "feedback": "Du deutest die Pause als fehlende Anstrengung und verlangst eine Antwort. Nachdenken braucht manchmal Zeit; die Gesprächspause ist kein Fehler.",
+      "intent": "Ich möchte den Gesprächsfluss erhalten.",
+      "may_land_as": "Ich muss schnell etwas liefern."
+    },
+    {
+      "id": "answer",
+      "text": "War bestimmt das Schwimmen, das fandest du doch letztes Mal toll.",
+      "quality": "partial",
+      "feedback": "Du möchtest einen Erinnerungsanker geben, legst aber bereits eine Antwort nahe. Warte zunächst oder biete später einen offenen Bezug an.",
+      "intent": "Ich möchte das Erinnern erleichtern.",
+      "may_land_as": "Papa sagt mir schon, was mir gefallen haben soll."
+    },
+    {
+      "id": "pause",
+      "text": "Lass dir ruhig Zeit. Muss auch nichts Besonderes sein.",
+      "quality": "helpful",
+      "feedback": "Du entlastest die Antwort von Zeit- und Erlebnisdruck. Eine kurze tatsächliche Pause ist hier ebenso wichtig wie die Worte.",
+      "intent": "Ich möchte Raum zum Nachdenken lassen.",
+      "may_land_as": "Ich darf in Ruhe überlegen oder nichts erzählen."
+    }
+  ],
+  "free_task": {
+    "prompt": "Nach einigen Sekunden ist es immer noch still. Formuliere eine kurze, druckarme Reaktion.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Alles gut, wir müssen nichts finden."
+      },
+      {
+        "style": "direkt",
+        "text": "Wenn dir nichts einfällt, ist das okay."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich kann dir auch kurz erzählen, was mir gefallen hat, wenn du magst."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Hält eine Pause aus und akzeptiert fehlende Antwort.",
+        "levels": {
+          "0": "Drängt, unterbricht oder beantwortet die Frage selbst.",
+          "1": "Wartet kurz, gibt dann aber eine Antwort vor.",
+          "2": "Lässt Zeit und erlaubt eine ausbleibende Antwort."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Bei einer Frage nach einem Streit schweigt das Kind mehrere Sekunden.",
+    "prompt": "Was tust du, ohne eine Antwort zu erzwingen?",
+    "model_answer": "Ich warte ruhig. Wenn du nicht darüber reden möchtest, ist das in Ordnung."
+  },
+  "mission": {
+    "text": "Übe drei Sekunden Stille in einem freiwilligen Gespräch oder sprich die Übung für dich durch. Kein Gespräch muss verlängert werden.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie fühlt sich Stille für mich an? Welche Reaktion kann ich bewusst weglassen?"
+  },
+  "recall": [
+    {
+      "prompt": "Ist eine Gesprächspause automatisch ein Problem?",
+      "answer": "Nein, sie kann Raum zum Nachdenken oder einfach Ruhe bedeuten."
+    },
+    {
+      "prompt": "Wie reagierst du auf „Ich weiß nicht“?",
+      "answer": "Lass Zeit und akzeptiere, dass vielleicht keine Antwort folgt."
+    },
+    {
+      "prompt": "Was zählt bei einer Geduldspause?",
+      "answer": "Tatsächlich warten, statt nur zu sagen, dass Zeit da ist."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen."
+    }
+  ]
+}

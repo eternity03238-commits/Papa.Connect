@@ -1,0 +1,109 @@
+{
+  "id": 59,
+  "version": 2,
+  "world": 6,
+  "title": "Zuneigung ohne Leistung",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Drückt Freude ohne Leistungsbedingung aus."
+  ],
+  "scenario": {
+    "context": "Das Kind meint, es gebe nichts Besonderes zu berichten.",
+    "child_line": "Heute hab ich gar nichts Besonderes gemacht."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Dann schau, dass du morgen wieder etwas Sinnvolles machst, worauf du stolz bist.",
+      "quality": "unhelpful",
+      "feedback": "Du machst besondere Aktivität zur Erwartung für einen gewöhnlichen Tag.",
+      "intent": "Ich möchte Antrieb geben.",
+      "may_land_as": "Ich muss etwas erreichen, bevor ich erzähle."
+    },
+    {
+      "id": "helpful",
+      "text": "Muss auch nicht. Ich freue mich einfach, dass wir uns gerade hören.",
+      "quality": "helpful",
+      "feedback": "Du drückst Freude am Kontakt unabhängig von Leistung aus.",
+      "intent": "Ich möchte Zuneigung zeigen.",
+      "may_land_as": "Papa freut sich auch ohne besondere Leistung."
+    },
+    {
+      "id": "partial",
+      "text": "Ach, du hast bestimmt trotzdem irgendetwas richtig gut gemacht, überleg mal.",
+      "quality": "partial",
+      "feedback": "Du suchst weiter nach Leistung als Anlass für Anerkennung.",
+      "intent": "Ich möchte etwas Positives entdecken.",
+      "may_land_as": "Ich muss noch eine gute Leistung finden."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind fragt: Auch wenn ich nur rumgehangen hab? Antworte ohne Freizeitbewertung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, auch dann."
+      },
+      {
+        "style": "direkt",
+        "text": "Natürlich. Du musst nichts Besonderes erzählen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich freue mich über dich, nicht nur darüber, was du geschafft hast."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Drückt Freude ohne Leistungsbedingung aus.",
+        "levels": {
+          "0": "Bindet Freude an Leistung.",
+          "1": "Sucht weiterhin eine Leistung als Anlass.",
+          "2": "Drückt Zuneigung unabhängig von Ergebnissen aus."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind meldet sich ohne Neuigkeiten.",
+    "prompt": "Was sagst du ohne Erfolgssuche?",
+    "model_answer": "Schön, von dir zu hören. Wir müssen nichts Besonderes besprechen."
+  },
+  "mission": {
+    "text": "Entwirf einen Gruß ohne Leistungsanlass. Sende ihn nur, wenn passend.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Worüber drücke ich am häufigsten Stolz aus?"
+  },
+  "recall": [
+    {
+      "prompt": "Woran sollte Zuneigung nicht geknüpft sein?",
+      "answer": "An Noten, Produktivität oder Gesprächsbereitschaft."
+    },
+    {
+      "prompt": "Was sagst du an einem gewöhnlichen Tag?",
+      "answer": "Schön, dass wir uns hören."
+    },
+    {
+      "prompt": "Was unterscheidet Anerkennung von Zuneigung?",
+      "answer": "Anerkennung kann Verhalten benennen; Zuneigung braucht keinen Leistungsanlass."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

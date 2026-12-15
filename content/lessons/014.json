@@ -1,0 +1,109 @@
+{
+  "id": 14,
+  "version": 2,
+  "world": 2,
+  "title": "Was wurde wirklich gesagt?",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "listening"
+  ],
+  "objectives": [
+    "Gehörte Fakten von eigenen Schlussfolgerungen unterscheiden und bei Unsicherheit nachfragen."
+  ],
+  "scenario": {
+    "context": "Das Kind erzählt von der Mittagspause. Du hast verstanden, dass es mit Leo in der Mensa war und danach Sport hatte.",
+    "child_line": "Ich war mit Leo in der Mensa, danach hatten wir Sport."
+  },
+  "options": [
+    {
+      "id": "facts",
+      "text": "Du warst mit Leo essen und danach war Sport, richtig?",
+      "quality": "helpful",
+      "feedback": "Du gibst die genannten Fakten in der richtigen Reihenfolge wieder und lässt eine Korrektur zu. Du behauptest nicht, dass Leo auch beim Sport dabei war.",
+      "intent": "Ich möchte prüfen, ob ich dich richtig verstanden habe.",
+      "may_land_as": "Papa hat die Reihenfolge gehört und kann nachfragen."
+    },
+    {
+      "id": "invent",
+      "text": "Also wart ihr mit Leo in der Sporthalle und habt dort gegessen.",
+      "quality": "unhelpful",
+      "feedback": "Du vermischst zwei erwähnte Ereignisse zu einer neuen Behauptung. Wenn du nicht sicher bist, fasse vorsichtig zusammen, statt Details hinzuzufügen.",
+      "intent": "Ich möchte zeigen, dass ich mir den Ablauf gemerkt habe.",
+      "may_land_as": "Ich muss jetzt Dinge richtigstellen, die ich gar nicht gesagt habe."
+    },
+    {
+      "id": "infer",
+      "text": "Aha, dann habt ihr bestimmt auch zusammen Sport gemacht, oder?",
+      "quality": "partial",
+      "feedback": "Du fragst nach, was besser ist als eine sichere Behauptung. Das „bestimmt“ legt jedoch eine Schlussfolgerung nahe, die aus der Aussage nicht hervorgeht.",
+      "intent": "Ich möchte einen Zusammenhang herstellen.",
+      "may_land_as": "Papa vermutet schon, wie es gewesen sein muss."
+    }
+  ],
+  "free_task": {
+    "prompt": "Du bist unsicher, ob Leo auch in der Sportgruppe war. Frage neutral nach dem fehlenden Detail.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "War Leo auch in deiner Sportgruppe?"
+      },
+      {
+        "style": "direkt",
+        "text": "Habe ich das richtig verstanden: War Leo beim Sport dabei oder nur beim Essen?"
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich weiß gerade nicht mehr, ob Leo auch beim Sport dabei war. Magst du es kurz sagen?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "listening",
+        "criterion": "Trennt berichtete Information und eigene Vermutung.",
+        "levels": {
+          "0": "Erfindet Details oder behandelt Vermutung als Tatsache.",
+          "1": "Fragt nach, formuliert dabei aber eine nahegelegte Antwort.",
+          "2": "Wiederholt nur Gehörtes und fragt neutral nach dem Unklaren."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind erzählt, dass es am Dienstag Musik und später ein Training hatte; du weißt nicht, ob es sich um Fußball handelte.",
+    "prompt": "Wie fragst du nach, ohne Fußball vorauszusetzen?",
+    "model_answer": "Was für ein Training hattest du danach?"
+  },
+  "mission": {
+    "text": "Fasse eine freiwillig erzählte Information vorsichtig zusammen oder übe mit einer fiktiven Geschichte. Vermerke keine vertraulichen Kinderdetails.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Schlussfolgerungen ergänze ich manchmal selbst? Wie kann ich Unsicherheit kenntlich machen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist der Unterschied zwischen Fakt und Vermutung?",
+      "answer": "Ein Fakt wurde berichtet oder festgestellt; eine Vermutung ergänzt etwas, das noch unklar ist."
+    },
+    {
+      "prompt": "Wie prüfst du eine unklare Information?",
+      "answer": "Formuliere, was du gehört hast, und stelle eine neutrale Frage."
+    },
+    {
+      "prompt": "Warum ist „bestimmt“ manchmal ein Warnsignal?",
+      "answer": "Es kann eine Schlussfolgerung als wahrscheinlicher darstellen, als die vorhandenen Informationen erlauben."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W2: individuelle v2-Ausarbeitung mit Längenbalance, fachliche Freigabe offen. Titel neutralisiert."
+    }
+  ]
+}

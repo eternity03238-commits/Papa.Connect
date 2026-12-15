@@ -1,0 +1,120 @@
+{
+  "id": 4,
+  "version": 2,
+  "world": 1,
+  "title": "Freunde werden wichtiger",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "development_autonomy",
+    "contact"
+  ],
+  "objectives": [
+    "Freundschaften als eigenständigen Lebensbereich respektieren.",
+    "Gemeinsame Zeit ohne Konkurrenz oder Schuldgefühle planen."
+  ],
+  "scenario": {
+    "context": "Für Samstag war noch kein gemeinsames Programm vereinbart. Das Kind möchte sich mit einem Freund treffen.",
+    "child_line": "Am Samstag möchte ich mit einem Freund spielen."
+  },
+  "options": [
+    {
+      "id": "plan",
+      "text": "Klar. Wann wollen wir beide noch etwas zusammen machen?",
+      "quality": "helpful",
+      "feedback": "Du respektierst die Freundschaft und bringst deinen Wunsch nach gemeinsamer Zeit ohne Konkurrenz ein. Die Planung bleibt eine Einladung, keine emotionale Schuld.",
+      "intent": "Ich möchte Platz für beide Beziehungen schaffen.",
+      "may_land_as": "Ich darf Freunde treffen und trotzdem gerne Zeit mit Papa verbringen."
+    },
+    {
+      "id": "compete",
+      "text": "Du bist schon so selten hier, da solltest du lieber mit mir etwas machen.",
+      "quality": "unhelpful",
+      "feedback": "Du stellst die Beziehung zum Elternteil gegen die Freundschaft und machst die seltene Zeit zum Druckmittel. Das Kind darf beide Beziehungen wichtig finden.",
+      "intent": "Ich wünsche mir gemeinsame Zeit.",
+      "may_land_as": "Ich muss mich zwischen Papa und meinem Freund entscheiden."
+    },
+    {
+      "id": "trade",
+      "text": "Okay, aber dann gehört der ganze Sonntag dafür mir, abgemacht?",
+      "quality": "partial",
+      "feedback": "Du erlaubst das Treffen, verlangst dafür jedoch eine Gegenleistung. Gemeinsame Zeit lässt sich besser als eigenständiger Wunsch besprechen, nicht als Ausgleich für Freundschaft.",
+      "intent": "Ich möchte auch gemeinsame Zeit einplanen.",
+      "may_land_as": "Ich schulde Papa jetzt den Sonntag."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind ergänzt: „Wir wollten auch noch zusammen zocken.“ Reagiere mit einer fairen Zeitabsprache, ohne die Freundschaft abzuwerten.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Alles klar, wann wäre dafür ein guter Zeitpunkt?"
+      },
+      {
+        "style": "direkt",
+        "text": "Dann planen wir das mit ein. Lass uns schauen, ob wir später gemeinsam essen können."
+      },
+      {
+        "style": "empathisch",
+        "text": "Das klingt nach einem Plan. Mir wäre auch etwas gemeinsame Zeit schön; wir können beides in Ruhe abstimmen."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "development_autonomy",
+        "criterion": "Respektiert Freundschaften als eigenständiges Bedürfnis.",
+        "levels": {
+          "0": "Wertet Freunde ab oder stellt Loyalität infrage.",
+          "1": "Erlaubt Kontakt nur gegen eine Gegenleistung.",
+          "2": "Respektiert Freundschaft und verhandelt praktische Rahmenbedingungen."
+        }
+      },
+      {
+        "dimension": "contact",
+        "criterion": "Äußert einen Kontaktwunsch ohne Schuldzuweisung.",
+        "levels": {
+          "0": "Macht das Kind für die eigene Einsamkeit verantwortlich.",
+          "1": "Äußert einen Wunsch mit versteckter Verpflichtung.",
+          "2": "Formuliert einen eigenen Wunsch und lässt Raum für gemeinsame Planung."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte einen kurzen Anruf beenden, weil Freunde warten.",
+    "prompt": "Wie reagierst du ohne Konkurrenz zwischen Kontakt und Freundschaft?",
+    "model_answer": "Klar, geh zu deinen Freunden. Schön, dass wir uns kurz gehört haben."
+  },
+  "mission": {
+    "text": "Plane ein gemeinsames Zeitfenster und einen Freiraum, wenn ein Besuch ohnehin ansteht. Sonst skizziere fiktiv einen fairen Samstag.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wann empfinde ich Freunde als Konkurrenz? Wie kann ich meinen Kontaktwunsch selbst verantworten?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum muss die zunehmende Bedeutung von Freunden keine Ablehnung der Eltern sein?",
+      "answer": "Freundschaften und Elternbeziehungen erfüllen unterschiedliche Bedürfnisse und können nebeneinander bestehen."
+    },
+    {
+      "prompt": "Was ist eine faire Alternative zu „Der Sonntag gehört dann mir“?",
+      "answer": "Einen eigenen Wunsch nach gemeinsamer Zeit äußern und gemeinsam planen."
+    },
+    {
+      "prompt": "Wer trägt die Verantwortung für das Vermissen eines Elternteils?",
+      "answer": "Der Erwachsene; das Kind muss es nicht durch zusätzliche Kontaktzeit ausgleichen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen."
+    }
+  ]
+}

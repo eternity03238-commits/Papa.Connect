@@ -101,6 +101,21 @@ export function AppShell({ children }: { children: ReactNode }) {
         <Link href="/today" className={s.brand} aria-label="Papa Connect, zur Startseite Heute">
           <BrandLogo width={136} title="Papa Connect" />
         </Link>
+        <Link href="/sos" className={s.help} aria-label="Hilfe und Notruf">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            aria-hidden
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v6M12 16.5v.5" strokeLinecap="round" />
+          </svg>
+          <span>Hilfe</span>
+        </Link>
         <span className={s.xp} aria-live="off">
           <span className="visually-hidden">Erfahrungspunkte:</span>
           <span data-testid="xp-total">{ready ? xpTotal : "–"}</span> XP
