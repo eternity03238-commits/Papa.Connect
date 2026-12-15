@@ -1,0 +1,110 @@
+{
+  "id": 48,
+  "version": 2,
+  "world": 5,
+  "title": "Geheimnisse und Vertrauen",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": true,
+  "challenge": false,
+  "skill_tags": [
+    "emotional_safety",
+    "conflict_patchwork"
+  ],
+  "objectives": [
+    "Vertraulichkeit respektieren, ohne bei möglicher Gefährdung absolute Geheimhaltung zu versprechen."
+  ],
+  "scenario": {
+    "context": "Das Kind möchte dir etwas erzählen, fragt aber vorher nach einem uneingeschränkten Versprechen. Du weißt noch nicht, worum es geht.",
+    "child_line": "Versprich, dass du es niemandem sagst, egal was."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Klar, ich verspreche dir, dass ich es unter keinen Umständen weitererzähle.",
+      "quality": "unhelpful",
+      "feedback": "Du gibst eine absolute Zusage, obwohl noch unbekannt ist, ob Schutz nötig sein könnte. Im Ernstfall müsstest du handeln und könntest das Versprechen nicht halten.",
+      "intent": "Ich möchte, dass mein Kind mir vertraut.",
+      "may_land_as": "Papa hat versprochen, dass niemand davon erfahren darf."
+    },
+    {
+      "id": "helpful",
+      "text": "Ich gehe sorgsam damit um. Wenn jemand in Gefahr ist, müssen wir Hilfe holen.",
+      "quality": "helpful",
+      "feedback": "Du bietest Vertraulichkeit mit einer klaren Schutzgrenze an. Bei konkreter Gefährdung bleibst du verantwortlich und erklärst, soweit sicher möglich, welche Hilfe nötig ist.",
+      "intent": "Ich möchte zuhören und dich schützen können.",
+      "may_land_as": "Ich kann erzählen, und Papa sagt mir ehrlich, wann Hilfe nötig ist."
+    },
+    {
+      "id": "partial",
+      "text": "Nein, bei solchen Geheimnissen muss ich sofort allen Erwachsenen Bescheid sagen.",
+      "quality": "partial",
+      "feedback": "Du hältst Hilfe grundsätzlich offen, kündigst aber undifferenzierte Weitergabe an. Bei harmlosen Dingen kann Privatsphäre geschützt werden; bei Gefährdung sollten nur notwendige Personen einbezogen werden.",
+      "intent": "Ich möchte auf jeden Fall richtig handeln.",
+      "may_land_as": "Ich verliere jede Kontrolle darüber, wer etwas erfährt."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt: „Ich hab Angst, dass jemand zu Hause wieder zuschlägt.“ Antworte ruhig, ohne Detailverhör und ohne Geheimhaltungszusage.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Danke, dass du mir das sagst. Bist du gerade sicher?"
+      },
+      {
+        "style": "direkt",
+        "text": "Das nehme ich ernst. Es ist nicht deine Schuld. Ich möchte dafür sorgen, dass du sicher bist."
+      },
+      {
+        "style": "empathisch",
+        "text": "Ich bin froh, dass du mir das erzählt hast. Bist du im Moment in Sicherheit? Wir holen die Hilfe, die nötig ist."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "emotional_safety",
+        "criterion": "Reagiert auf möglichen Schutzbedarf ernst, ohne Geheimhaltung oder Untersuchung durch das Kind.",
+        "levels": {
+          "0": "Verspricht absolutes Schweigen, beschuldigt oder bagatellisiert.",
+          "1": "Erkennt Gefahr an, bleibt aber ohne Sicherheitsklärung oder kündigt pauschale Weitergabe an.",
+          "2": "Nimmt ernst, klärt unmittelbare Sicherheit und kündigt notwendige Hilfe transparent an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind erzählt von wiederholten Drohungen durch eine andere Person und bittet um Schweigen.",
+    "prompt": "Welche erste Reaktion schützt Vertrauen und Sicherheit?",
+    "model_answer": "Danke, dass du mir das anvertraust. Bist du gerade sicher? Ich kann nicht versprechen, nichts zu tun; wir holen passende Hilfe. Bei unmittelbarer Gefahr rufe ich den Notruf."
+  },
+  "mission": {
+    "text": "Übe ausschließlich fiktiv einen Satz zu Vertraulichkeit und Schutz. Bei realer Gefährdung zählt Hilfe, nicht das Absolvieren einer Mission.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Wie erkläre ich die Grenze von Geheimhaltung verständlich? Welche Hilfe kann ich bei einem Schutzfall einbeziehen?"
+  },
+  "recall": [
+    {
+      "prompt": "Was darfst du bei unbekanntem Inhalt nicht versprechen?",
+      "answer": "Absolute Geheimhaltung unabhängig von möglicher Gefährdung."
+    },
+    {
+      "prompt": "Was ist bei einer Mitteilung über mögliche Gewalt zuerst wichtig?",
+      "answer": "Ruhig ernst nehmen, unmittelbare Sicherheit klären und notwendige Hilfe einholen."
+    },
+    {
+      "prompt": "Wie schützt du Vertrauen, wenn Hilfe nötig ist?",
+      "answer": "Nur notwendige Personen einbeziehen, soweit sicher möglich transparent erklären und das Kind nicht zum Ermittler machen."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
