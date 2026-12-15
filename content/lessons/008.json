@@ -22,7 +22,7 @@
   "options": [
     {
       "id": "declare",
-      "text": "Du bist doch bestimmt traurig, gib es einfach zu und rede darüber.",
+      "text": "Du bist doch bestimmt ziemlich traurig, gib es einfach zu und rede darüber.",
       "quality": "unhelpful",
       "feedback": "Du erklärst ein vermutetes Gefühl zur Tatsache und verlangst ein Eingeständnis. Das Kind kann tatsächlich gleichgültig sein oder etwas anderes empfinden; frage vorsichtig oder lasse Raum.",
       "intent": "Ich möchte verhindern, dass Gefühle verdrängt werden.",
@@ -38,7 +38,7 @@
     },
     {
       "id": "open",
-      "text": "Okay. Falls dich daran doch etwas nervt, kannst du mir davon erzählen.",
+      "text": "Okay. Falls dich doch etwas nervt, kannst du mir davon erzählen.",
       "quality": "helpful",
       "feedback": "Du respektierst die Aussage und lässt zugleich eine freiwillige Gesprächsmöglichkeit offen. Du unterstellst weder Traurigkeit noch eine bestimmte Absicht der anderen Kinder.",
       "intent": "Ich möchte die Sicht des Kindes respektieren und verfügbar bleiben.",
