@@ -1,0 +1,109 @@
+{
+  "id": 58,
+  "version": 2,
+  "world": 6,
+  "title": "Feedback ohne Vergleich",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Würdigt individuellen Fortschritt ohne Rangfolge."
+  ],
+  "scenario": {
+    "context": "Das Kind vergleicht sein Lerntempo mit einem Mitschüler.",
+    "child_line": "Leo ist viel schneller als ich."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Du musst nicht so schnell sein wie Leo. Wie kommst du zurecht?",
+      "quality": "helpful",
+      "feedback": "Du fragst nach individuellem Verständnis und löst dich vom Vergleich.",
+      "intent": "Ich möchte deine Entwicklung verstehen.",
+      "may_land_as": "Ich darf in meinem Tempo lernen."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Dann musst du dich mehr anstrengen, damit du irgendwann auch so schnell bist wie Leo.",
+      "quality": "unhelpful",
+      "feedback": "Du machst fremdes Tempo zum Ziel und unterstellst mangelnde Anstrengung.",
+      "intent": "Ich möchte durch ein Vorbild motivieren.",
+      "may_land_as": "Ich muss Leo einholen."
+    },
+    {
+      "id": "partial",
+      "text": "Ach, dafür bist du doch bestimmt in anderen Sachen viel besser als Leo.",
+      "quality": "partial",
+      "feedback": "Du bleibst bei einer Rangfolge, nur in umgekehrter Richtung.",
+      "intent": "Ich möchte Selbstvertrauen stärken.",
+      "may_land_as": "Ich muss wenigstens woanders besser sein."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind kann die Aufgabe inzwischen selbst lösen, braucht aber mehr Zeit. Würdige den Fortschritt.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Du schaffst sie jetzt ohne Hilfe."
+      },
+      {
+        "style": "direkt",
+        "text": "Das ist ein Fortschritt: Du kannst sie selbst lösen."
+      },
+      {
+        "style": "empathisch",
+        "text": "Du brauchst noch Zeit, hast aber einen selbstständigen Lösungsweg gefunden."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Würdigt individuellen Fortschritt ohne Rangfolge.",
+        "levels": {
+          "0": "Vergleicht oder verlangt Überlegenheit.",
+          "1": "Beruhigt durch Gegenvergleich.",
+          "2": "Benennt den konkreten eigenen Fortschritt."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Ein Kind kann länger laufen als früher, obwohl andere schneller sind.",
+    "prompt": "Wie beschreibst du seine Entwicklung?",
+    "model_answer": "Du hast die Strecke heute länger durchgehalten als früher."
+  },
+  "mission": {
+    "text": "Würdige einen tatsächlich beobachteten individuellen Fortschritt oder übe fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Welche Vergleiche nutze ich zur Motivation?"
+  },
+  "recall": [
+    {
+      "prompt": "Warum hilft ein Gegenvergleich wenig?",
+      "answer": "Er hält Anerkennung an einer Rangordnung fest."
+    },
+    {
+      "prompt": "Was ist individueller Fortschritt?",
+      "answer": "Eine Veränderung gegenüber dem eigenen früheren Können."
+    },
+    {
+      "prompt": "Ist Tempo grundsätzlich unwichtig?",
+      "answer": "Nein, wenn es sachlich relevant ist, kann es trainiert werden."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}

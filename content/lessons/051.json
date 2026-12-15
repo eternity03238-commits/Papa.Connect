@@ -1,0 +1,109 @@
+{
+  "id": 51,
+  "version": 2,
+  "world": 6,
+  "title": "Der Fehler-Suchmodus",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "strengths"
+  ],
+  "objectives": [
+    "Benennt Gelungenes vor einer möglichen Korrektur."
+  ],
+  "scenario": {
+    "context": "Ein Modell ist fertig, ein Teil steht schief.",
+    "child_line": "Ich hab mein Modell fertig. Ein Teil ist schief."
+  },
+  "options": [
+    {
+      "id": "helpful",
+      "text": "Du hast das ganze Modell gebaut! Wie funktioniert es?",
+      "quality": "helpful",
+      "feedback": "Du würdigst die Arbeit und zeigst Interesse, ohne unnötige Reparatur aufzudrängen.",
+      "intent": "Ich möchte das ganze Werk wahrnehmen.",
+      "may_land_as": "Meine Arbeit interessiert Papa."
+    },
+    {
+      "id": "unhelpful",
+      "text": "Ja, das Teil musst du noch gerade machen, sonst sieht es komisch aus.",
+      "quality": "unhelpful",
+      "feedback": "Du beginnst mit dem Fehler und übergehst die fertige Arbeit.",
+      "intent": "Ich möchte ein gutes Ergebnis.",
+      "may_land_as": "Papa sieht nur den Fehler."
+    },
+    {
+      "id": "partial",
+      "text": "Gut gemacht, aber das schiefe Teil könntest du noch korrigieren.",
+      "quality": "partial",
+      "feedback": "Du erkennst das Ergebnis kurz an, relativierst es aber sofort durch eine Korrektur.",
+      "intent": "Ich möchte loben und verbessern.",
+      "may_land_as": "Das Lob gilt erst, wenn alles stimmt."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind erklärt, dass die Räder gut rollen. Würdige eine konkrete Beobachtung.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Die Räder laufen gut!"
+      },
+      {
+        "style": "direkt",
+        "text": "Du hast die Mechanik so gebaut, dass sie funktioniert."
+      },
+      {
+        "style": "empathisch",
+        "text": "Spannend, dass die Räder gut laufen. Wie hast du das hinbekommen?"
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "strengths",
+        "criterion": "Benennt Gelungenes vor einer möglichen Korrektur.",
+        "levels": {
+          "0": "Beginnt mit Fehler oder Abwertung.",
+          "1": "Lobt pauschal und korrigiert sofort.",
+          "2": "Würdigt konkret und bietet Korrektur nur bei Bedarf an."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Eine Zeichnung hat eine verwischte Linie.",
+    "prompt": "Wie würdigst du das Gesamtwerk?",
+    "model_answer": "Du hast viele Details eingebaut. Magst du mir erzählen, was du dargestellt hast?"
+  },
+  "mission": {
+    "text": "Suche zuerst nach etwas tatsächlich Gelungenem; übe bei Bedarf fiktiv.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Worauf fällt mein Blick zuerst?"
+  },
+  "recall": [
+    {
+      "prompt": "Was ist der Fehler-Suchmodus?",
+      "answer": "Zuerst nach Abweichungen und Verbesserungsbedarf suchen."
+    },
+    {
+      "prompt": "Muss jeder sichtbare Fehler korrigiert werden?",
+      "answer": "Nein, nur sachlich notwendige oder gewünschte Korrekturen."
+    },
+    {
+      "prompt": "Was kommt vor einem Verbesserungsvorschlag?",
+      "answer": "Das Gesamtbild wahrnehmen und gegebenenfalls fragen, ob Hilfe erwünscht ist."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    }
+  ]
+}
