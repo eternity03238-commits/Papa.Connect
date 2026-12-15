@@ -1,0 +1,110 @@
+{
+  "id": 34,
+  "version": 2,
+  "world": 4,
+  "title": "Kamera an oder aus",
+  "status": "in_review",
+  "review_status": "needs_expert_review",
+  "critical": false,
+  "challenge": false,
+  "skill_tags": [
+    "contact",
+    "development_autonomy"
+  ],
+  "objectives": [
+    "Die Wahl des Kommunikationsmediums respektieren, ohne daraus eine Beziehungsbewertung abzuleiten."
+  ],
+  "scenario": {
+    "context": "Du startest einen Videoanruf. Das Kind schaltet die Kamera aus.",
+    "child_line": "Ich will die Kamera heute nicht anmachen."
+  },
+  "options": [
+    {
+      "id": "unhelpful",
+      "text": "Mach sie bitte an, sonst lohnt es sich doch gar nicht zu telefonieren.",
+      "quality": "unhelpful",
+      "feedback": "Du erklärst die Kamera zur Voraussetzung für sinnvollen Kontakt. Das kann dem Kind eine Grenze absprechen, ohne dass ein sachlicher Grund dafür besteht.",
+      "intent": "Ich möchte mein Kind gerne sehen.",
+      "may_land_as": "Wenn ich mich nicht zeige, zählt unser Gespräch nicht."
+    },
+    {
+      "id": "partial",
+      "text": "Na gut, dann lass sie aus. Ich hoffe, morgen machst du sie wieder an.",
+      "quality": "partial",
+      "feedback": "Du akzeptierst die heutige Entscheidung, verbindest sie aber mit einer Erwartung für morgen. Das Medium darf von Situation zu Situation gewählt werden.",
+      "intent": "Ich möchte morgen wieder Video nutzen.",
+      "may_land_as": "Heute darf ich Nein sagen, morgen soll ich es nachholen."
+    },
+    {
+      "id": "helpful",
+      "text": "Klar, Ton reicht völlig. Wir können auch schreiben, wenn dir das lieber ist.",
+      "quality": "helpful",
+      "feedback": "Du respektierst die Grenze und bietest eine passende Alternative an. Das Kind muss seine Entscheidung nicht begründen.",
+      "intent": "Ich möchte Kontakt in einer angenehmen Form ermöglichen.",
+      "may_land_as": "Ich darf selbst wählen, ob ich mich heute zeigen möchte."
+    }
+  ],
+  "free_task": {
+    "prompt": "Das Kind sagt, dass es heute lieber nur schreiben möchte. Antworte ohne Enttäuschungsvorwurf.",
+    "model_answers": [
+      {
+        "style": "kurz",
+        "text": "Klar, schreiben passt."
+      },
+      {
+        "style": "direkt",
+        "text": "Dann schreib einfach, wenn du Lust hast."
+      },
+      {
+        "style": "empathisch",
+        "text": "Alles gut. Wir können das heute im Chat machen, ohne dass du schnell antworten musst."
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "contact",
+        "criterion": "Akzeptiert die Medienwahl ohne Druck.",
+        "levels": {
+          "0": "Besteht auf Kamera oder wertet Kontakt ohne Bild ab.",
+          "1": "Akzeptiert heute, fordert aber einen Ausgleich.",
+          "2": "Akzeptiert die Wahl ohne Rechtfertigung und bietet eine freiwillige Alternative."
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "scenario": "Das Kind möchte kein Foto von sich schicken.",
+    "prompt": "Wie reagierst du auf diese Grenze?",
+    "model_answer": "Kein Problem, du musst mir kein Foto schicken."
+  },
+  "mission": {
+    "text": "Biete bei Gelegenheit zwei Kontaktformen gleichwertig an. Falls kein Kontakt ansteht, übe eine Antwort auf eine Kameragrenze.",
+    "optional": true
+  },
+  "reflection": {
+    "prompt": "Warum ist mir ein Bild manchmal wichtig? Wie kann ich diesen Wunsch selbst verantworten?"
+  },
+  "recall": [
+    {
+      "prompt": "Muss ein freiwilliger Anruf mit Kamera stattfinden?",
+      "answer": "Nein, Bild, Ton oder Text können gemeinsam und situationsbezogen gewählt werden."
+    },
+    {
+      "prompt": "Was darfst du aus einer ausgeschalteten Kamera nicht ableiten?",
+      "answer": "Dass das Kind dich ablehnt oder die Beziehung schlecht ist."
+    },
+    {
+      "prompt": "Wie respektierst du eine Mediengrenze?",
+      "answer": "Akzeptiere sie ohne Rechtfertigungsforderung und biete bei Bedarf eine Alternative an."
+    }
+  ],
+  "source_category": "editorial",
+  "sources": [],
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    }
+  ]
+}
