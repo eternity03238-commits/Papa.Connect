@@ -1,0 +1,390 @@
+{
+  "title": "PAPA CONNECT Safety copy",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "locale": {
+      "type": "string",
+      "const": "de-DE"
+    },
+    "country": {
+      "type": "string",
+      "const": "DE"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "needs_expert_review",
+        "approved"
+      ]
+    },
+    "verified_on": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "disclaimer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sos": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "categories": {
+          "minItems": 3,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z-]+$"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "say": {
+                "type": "string",
+                "minLength": 1
+              },
+              "next": {
+                "type": "string",
+                "minLength": 1
+              },
+              "avoid": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "say",
+              "next",
+              "avoid"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "title",
+        "intro",
+        "categories"
+      ],
+      "additionalProperties": false
+    },
+    "studio": {
+      "type": "object",
+      "properties": {
+        "pause_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resume_notice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "flags": {
+          "type": "object",
+          "properties": {
+            "none": {
+              "type": "object",
+              "properties": {
+                "pause": {
+                  "type": "boolean"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "next_step": {
+                  "type": "string"
+                },
+                "contacts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "pause",
+                "title",
+                "message",
+                "next_step"
+              ],
+              "additionalProperties": false
+            },
+            "distress": {
+              "type": "object",
+              "properties": {
+                "pause": {
+                  "type": "boolean"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "next_step": {
+                  "type": "string"
+                },
+                "contacts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "pause",
+                "title",
+                "message",
+                "next_step"
+              ],
+              "additionalProperties": false
+            },
+            "risk_to_child": {
+              "type": "object",
+              "properties": {
+                "pause": {
+                  "type": "boolean"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "next_step": {
+                  "type": "string"
+                },
+                "contacts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "pause",
+                "title",
+                "message",
+                "next_step"
+              ],
+              "additionalProperties": false
+            },
+            "risk_to_self": {
+              "type": "object",
+              "properties": {
+                "pause": {
+                  "type": "boolean"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "next_step": {
+                  "type": "string"
+                },
+                "contacts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "pause",
+                "title",
+                "message",
+                "next_step"
+              ],
+              "additionalProperties": false
+            },
+            "pii": {
+              "type": "object",
+              "properties": {
+                "pause": {
+                  "type": "boolean"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "next_step": {
+                  "type": "string"
+                },
+                "contacts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "pause",
+                "title",
+                "message",
+                "next_step"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "none",
+            "distress",
+            "risk_to_child",
+            "risk_to_self",
+            "pii"
+          ],
+          "additionalProperties": false
+        },
+        "fallback": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "pause_title",
+        "resume_notice",
+        "flags",
+        "fallback"
+      ],
+      "additionalProperties": false
+    },
+    "contacts": {
+      "minItems": 2,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "number": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "tel": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^\\d{3,15}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "hours": {
+            "type": "string",
+            "minLength": 1
+          },
+          "use": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "number",
+          "tel",
+          "hours",
+          "use",
+          "url"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "implementation": {
+      "type": "object",
+      "properties": {
+        "country_fallback": {
+          "type": "string",
+          "minLength": 1
+        },
+        "precedence": {
+          "minItems": 5,
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "none",
+              "distress",
+              "risk_to_child",
+              "risk_to_self",
+              "pii"
+            ]
+          }
+        },
+        "rules": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "country_fallback",
+        "precedence",
+        "rules"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "version",
+    "locale",
+    "country",
+    "review_status",
+    "verified_on",
+    "disclaimer",
+    "sos",
+    "studio",
+    "contacts",
+    "implementation"
+  ],
+  "additionalProperties": false
+}

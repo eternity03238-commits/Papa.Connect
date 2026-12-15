@@ -2,6 +2,7 @@
 import { loadContent } from "../src/content/load";
 import { auditContent } from "../src/content/quality";
 import { ui } from "../src/content/ui";
+import { safety } from "../src/content/safety";
 
 try {
   const { lessons, worlds } = loadContent();
@@ -9,6 +10,9 @@ try {
   const blockers = findings.filter((f) => f.severity === "blocker");
   const v2 = lessons.filter((l) => l.sourceFormat === 2).length;
 
+  console.log(
+    `✔ Sicherheitstexte gültig: ${safety.contacts.length} Hilfeangebote, ${safety.sos.categories.length} SOS-Kategorien, Stand ${safety.verified_on} (${safety.review_status})`,
+  );
   console.log(
     `✔ UI-Texte gültig: ${ui.onboarding.assessment.questions.length} Einstiegsfragen, ${Object.keys(ui.errors).length} Fehlerzustände`,
   );

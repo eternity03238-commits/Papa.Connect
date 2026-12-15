@@ -129,6 +129,19 @@ export function auditContent(lessons: Lesson[]): Finding[] {
     });
   }
 
+  // Feedback depth: the editorial standard asks for 2–3 sentences incl. a concrete next step.
+  const thin = v2.filter(
+    (l) => l.options.filter((o) => (o.feedback.match(/[.!?](\s|$)/g) ?? []).length < 2).length >= 2,
+  );
+  if (thin.length) {
+    findings.push({
+      code: "feedback-thin",
+      severity: "warning",
+      lessonIds: thin.map((l) => l.id),
+      message: `Mindestens zwei Feedbacks bestehen aus nur einem Satz (Standard: 2–3 Sätze mit nächstem Schritt)`,
+    });
+  }
+
   // Correct-answer position should vary (QA / Definition of Done).
   const positions = [0, 1, 2].map(
     (p) => lessons.filter((l) => l.options[p]?.quality === "helpful").length,
