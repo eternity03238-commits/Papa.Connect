@@ -37,7 +37,7 @@
     },
     {
       "id": "anchor",
-      "text": "Okay. Gab's in der Pause etwas Lustiges, oder war die auch ganz normal?",
+      "text": "Okay. Gab's in der Pause etwas Lustiges, oder war sie ganz normal?",
       "quality": "helpful",
       "feedback": "Die Pause ist ein konkreter Bezugspunkt, und die Frage erlaubt ausdrücklich einen normalen Verlauf. Bleibt die Antwort kurz, kannst du sie stehen lassen.",
       "intent": "Ich möchte das Erinnern erleichtern, ohne etwas zu erwarten.",
