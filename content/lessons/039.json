@@ -28,7 +28,7 @@
     },
     {
       "id": "helpful",
-      "text": "Alles klar. Schön, dass wir kurz gesprochen haben. Hab noch einen guten Abend!",
+      "text": "Alles klar. Schön, dass wir gesprochen haben. Hab einen guten Abend!",
       "quality": "helpful",
       "feedback": "Du würdigst den Kontakt und respektierst das geäußerte Ende. Eine neue Frage oder Zusage ist nicht nötig.",
       "intent": "Ich möchte den Moment freundlich abschließen.",
