@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { Lesson } from "@/content/normalize";
+import { safety } from "@/content/safety";
 import { SKILL_LABELS } from "@/content/schema";
 import { Button, Chip, Dialog, DraftChip } from "@/components/ui";
 import { LogoMark } from "@/components/ui/LightPath";
@@ -24,6 +25,9 @@ const STEPS = [
 type StepKey = (typeof STEPS)[number]["key"];
 
 export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle: string }) {
+  const sosMoment = lesson.safetyRef
+    ? safety.sos.categories.find((c) => c.id === lesson.safetyRef)
+    : undefined;
   const router = useRouter();
   const { record } = useLearning();
   const [step, setStep] = useState<StepKey>("intro");
@@ -314,6 +318,15 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
             </>
           )}
         </section>
+        {sosMoment && (
+          <aside className={s.sosMoment} aria-labelledby="sos-moment">
+            <h2 id="sos-moment" className={s.sosTitle}>
+              Wenn es gerade wirklich passiert: {sosMoment.title}
+            </h2>
+            <p className={s.sosSay}>„{sosMoment.say}“</p>
+            <p className="small">{sosMoment.next}</p>
+          </aside>
+        )}
         {lesson.critical && (
           <p className={s.helpNote}>
             Beschäftigt dich gerade eine reale Situation? <Link href="/sos">Hilfe und Notruf</Link>

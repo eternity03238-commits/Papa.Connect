@@ -157,6 +157,11 @@ export const LessonV2 = z
     status: ContentStatus,
     review_status: z.enum(["needs_editorial_review", "needs_expert_review", "approved"]),
     critical: z.boolean().default(false),
+    /** Optional C04 SOS category shown inside the lesson (validated against content/safety). */
+    safety_ref: z
+      .string()
+      .regex(/^[a-z-]+$/)
+      .optional(),
     challenge: z.boolean(),
     skill_tags: z.array(SkillDimension).min(1).max(3),
     objectives: z.array(text).min(1).max(2),

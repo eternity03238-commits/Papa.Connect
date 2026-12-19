@@ -46,6 +46,10 @@
       "default": false,
       "type": "boolean"
     },
+    "safety_ref": {
+      "type": "string",
+      "pattern": "^[a-z-]+$"
+    },
     "challenge": {
       "type": "boolean"
     },

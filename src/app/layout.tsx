@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { asset } from "@/lib/asset";
 import type { ReactNode } from "react";
 import { ToastProvider } from "@/components/ui";
 import { AccountProvider } from "@/lib/auth/AccountProvider";
@@ -12,8 +13,8 @@ export const metadata: Metadata = {
     "Kurze Übungen für erwachsene Bezugspersonen von 10- bis 13-Jährigen. Verbindung statt Kontrolle.",
   robots: { index: false, follow: false },
   icons: {
-    icon: [{ url: "/icons/favicon.svg", type: "image/svg+xml" }],
-    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+    icon: [{ url: asset("/icons/favicon.svg"), type: "image/svg+xml" }],
+    apple: [{ url: asset("/icons/apple-touch-icon.png"), sizes: "180x180" }],
   },
 };
 

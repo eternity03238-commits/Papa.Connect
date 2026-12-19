@@ -149,7 +149,7 @@ test.describe("Konto (Supabase gemockt)", () => {
 
     server.failPush = false;
     await page.getByRole("button", { name: "Abmelden" }).click();
-    await expect(page).toHaveURL(/\/today$/);
+    await expect(page).toHaveURL(/\/today\/?$/);
     await expect.poll(() => xpTotal(page)).toBe(0); // device cleared after a successful final sync
   });
 });

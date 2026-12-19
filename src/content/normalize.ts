@@ -8,6 +8,7 @@ export interface Lesson {
   title: string;
   status: "draft" | "in_review" | "approved" | "retired";
   critical: boolean;
+  safetyRef: string | null;
   challenge: boolean;
   skillTags: SkillDimension[];
   /** true while tags are derived from the world instead of editorially assigned. */
@@ -64,6 +65,7 @@ export function normalizeV1(l: LessonV1): Lesson {
     title: l.title,
     status: l.status,
     critical: CRITICAL_LESSON_IDS.includes(l.id),
+    safetyRef: null,
     challenge: l.challenge,
     skillTags: WORLD_SKILLS[l.world] ?? [],
     skillTagsDerived: true,
@@ -99,6 +101,7 @@ export function normalizeV2(l: LessonV2): Lesson {
     title: l.title,
     status: l.status,
     critical: l.critical || CRITICAL_LESSON_IDS.includes(l.id),
+    safetyRef: l.safety_ref ?? null,
     challenge: l.challenge,
     skillTags: l.skill_tags,
     skillTagsDerived: false,

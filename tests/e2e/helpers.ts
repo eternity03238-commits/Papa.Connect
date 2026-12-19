@@ -52,7 +52,7 @@ export async function completeLesson62(
   await expect(page.getByRole("heading", { name: "Mitnehmen in den Alltag" })).toBeVisible();
   if (opts.mission) await page.getByRole("checkbox", { name: /Mission übernehmen/ }).check();
   await page.getByRole("button", { name: "Lektion abschließen" }).click();
-  await expect(page).toHaveURL(/\/lesson\/62\/finish$/);
+  await expect(page).toHaveURL(/\/lesson\/62\/finish\/?$/);
 }
 
 export async function xpTotal(page: Page) {
