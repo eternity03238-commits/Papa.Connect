@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Wir können auch zu Hause bleiben. Was wäre heute für dich entspannter?",
       "quality": "helpful",
-      "feedback": "Du lässt gewöhnliche gemeinsame Zeit zu und erkundest den aktuellen Wunsch.",
+      "feedback": "Du lässt gewöhnliche gemeinsame Zeit zu und erkundest den aktuellen Wunsch. Greife den Vorschlag zum Pizzaabend auf und kläre nur tatsächlich nötige Folgen des geänderten Plans.",
       "intent": "Ich möchte gemeinsame Zeit flexibel gestalten.",
       "may_land_as": "Wir dürfen auch einen ruhigen Tag haben."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Ich habe mir so viel Mühe gegeben, da kannst du jetzt nicht einfach absagen.",
       "quality": "unhelpful",
-      "feedback": "Du machst das Kind für deine investierte Mühe verantwortlich.",
+      "feedback": "Du machst das Kind für deine investierte Mühe verantwortlich. Trage deine investierte Mühe selbst und frage, welche ruhigere Aktivität heute passen könnte.",
       "intent": "Ich möchte meine Vorbereitung würdigen.",
       "may_land_as": "Ich muss mitfahren, damit Papa nicht enttäuscht ist."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, dann bleiben wir daheim, aber heute ist das Programm eben ruiniert.",
       "quality": "partial",
-      "feedback": "Du akzeptierst den Wunsch, verbindest ihn aber mit Enttäuschung als Vorwurf.",
+      "feedback": "Du akzeptierst den Wunsch, verbindest ihn aber mit Enttäuschung als Vorwurf. Lass den Vorwurf über das ruinierte Programm weg und gestalte den Tag flexibel.",
       "intent": "Ich möchte das Programm nicht erzwingen.",
       "may_land_as": "Ich habe den Tag kaputtgemacht."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Akzeptiert alltägliche gemeinsame Zeit ohne Schuld wegen geänderter Pläne.",
+        "criterion": "Akzeptiert geänderte Pläne und alltägliche gemeinsame Zeit ohne Schuld wegen eigener Vorbereitung.",
         "levels": {
-          "0": "Verlangt Teilnahme wegen eigener Mühe.",
-          "1": "Ändert Pläne mit Vorwurf.",
-          "2": "Gestaltet die Zeit flexibel und ohne Schuldzuweisung."
+          "0": "Fordert Teilnahme aufgrund investierter Mühe oder macht das Kind für Enttäuschung verantwortlich.",
+          "1": "Ändert das Programm, äußert jedoch einen Vorwurf oder verlangt einen Ausgleich.",
+          "2": "Akzeptiert den Wunsch nach Ruhe und bietet eine einfache gemeinsame Tätigkeit ohne Verpflichtung an."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

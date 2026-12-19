@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Dann lies sie einfach noch öfter und länger, bis du sie endlich kannst.",
       "quality": "unhelpful",
-      "feedback": "Du erhöhst die Menge derselben wenig erfolgreichen Strategie.",
+      "feedback": "Du erhöhst die Menge derselben wenig erfolgreichen Strategie. Biete fünf Wörter zum Abrufen ohne Vorlage an, statt die wenig wirksame Methode auszuweiten.",
       "intent": "Ich möchte mehr Übung erreichen.",
       "may_land_as": "Ich muss bloß noch mehr arbeiten."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Schreib sie zehnmal ab, das hat bei mir früher auch gut funktioniert.",
       "quality": "partial",
-      "feedback": "Abschreiben kann vertraut machen, prüft aber den Abruf nicht unbedingt.",
+      "feedback": "Abschreiben kann vertraut machen, prüft aber den Abruf nicht unbedingt. Ergänze das Abschreiben durch einen kurzen Abruf mit Lösungskontrolle.",
       "intent": "Ich möchte einen bekannten Lernweg anbieten.",
       "may_land_as": "Papa bestimmt die Methode."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Wollen wir fünf Wörter ohne Vorlage abrufen und später wiederholen?",
       "quality": "helpful",
-      "feedback": "Du schlägst aktives Abrufen und zeitlich verteiltes Üben in kleinem Umfang vor.",
+      "feedback": "Du schlägst aktives Abrufen und zeitlich verteiltes Üben in kleinem Umfang vor. Prüft nach jedem Abruf die Lösung und wiederholt die Wörter später in einer kurzen Einheit.",
       "intent": "Ich möchte einen überprüfbaren Lernweg testen.",
       "may_land_as": "Ich kann ausprobieren, was mir beim Erinnern hilft."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Bietet aktives Abrufen und verteilte Wiederholung an.",
+        "criterion": "Bietet einen begrenzten aktiven Abruf mit Rückmeldung und späterer Wiederholung an.",
         "levels": {
-          "0": "Fordert bloß mehr Lesen oder bewertet Fehler.",
-          "1": "Bietet eine Methode ohne Abruf oder Wiederholung.",
-          "2": "Schlägt eine kurze Abrufübung mit Rückmeldung und späterer Wiederholung vor."
+          "0": "Fordert ausschließlich weiteres Lesen oder wertet vergessene Wörter als Versagen.",
+          "1": "Bietet Abruf oder Wiederholung an, ohne beide sinnvoll zu verbinden.",
+          "2": "Schlägt eine kurze Abrufübung mit Lösungskontrolle und späterem erneuten Versuch vor."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { Button, ButtonLink, Dialog, useToast } from "@/components/ui";
 import { useAccount } from "@/lib/auth/AccountProvider";
+import { CodeSyncPanel } from "@/components/codesync/CodeSyncPanel";
+import { useCodeSync } from "@/lib/codesync/CodeSyncProvider";
 import { ui } from "@/content/ui";
 import { useLearning } from "@/lib/progress/LearningProvider";
 import { formatRelativeDay } from "@/lib/format";
@@ -40,6 +42,7 @@ export function SettingsView({ lessons }: { lessons: LessonSummary[] }) {
   const router = useRouter();
   const { events, xpTotal, reset } = useLearning();
   const account = useAccount();
+  const codeSync = useCodeSync();
   const toast = useToast();
   const theme = useSyncExternalStore<ThemePreference>(
     subscribeTheme,
@@ -58,58 +61,69 @@ export function SettingsView({ lessons }: { lessons: LessonSummary[] }) {
 
       <Compass lessons={lessons} />
 
-      <section className={s.section} aria-labelledby="account">
-        <h2 id="account" className={s.h2}>
-          Konto
-        </h2>
-        {account.status === "disabled" && (
-          <p className="muted">
-            Diese Vorschau hat noch keine Konten. Alles liegt nur in diesem Browser. Auf einem
-            geteilten Gerät lösche die Daten nach dem Üben.
-          </p>
-        )}
-        {account.status === "loading" && <p className="muted">Wird geladen …</p>}
-        {account.status === "signed_out" && (
-          <>
-            <p>
-              Ohne Konto bleibt dein Fortschritt nur in diesem Browser. Mit Konto ist er gesichert
-              und auf allen Geräten da.
+      {codeSync.enabled && (
+        <section className={s.section} aria-labelledby="devices">
+          <h2 id="devices" className={s.h2}>
+            Lernstand auf mehreren Geräten
+          </h2>
+          <CodeSyncPanel />
+        </section>
+      )}
+
+      {!(codeSync.enabled && account.status === "disabled") && (
+        <section className={s.section} aria-labelledby="account">
+          <h2 id="account" className={s.h2}>
+            Konto
+          </h2>
+          {account.status === "disabled" && (
+            <p className="muted">
+              Diese Vorschau hat noch keine Konten. Alles liegt nur in diesem Browser. Auf einem
+              geteilten Gerät lösche die Daten nach dem Üben.
             </p>
-            <div>
-              <ButtonLink href="/login">Anmelden</ButtonLink>
-            </div>
-          </>
-        )}
-        {signedIn && (
-          <>
-            <p>
-              Angemeldet als <strong>{account.email}</strong>
-            </p>
-            <p className="muted" role="status" data-testid="sync-status">
-              {syncLabel(account.sync)}
-            </p>
-            <div className={s.row}>
-              <Button variant="secondary" onClick={() => void account.syncNow()}>
-                Jetzt sichern
-              </Button>
-              <Button
-                variant="secondary"
-                onClick={async () => {
-                  const r = await account.signOut();
-                  if (r === "pending") {
-                    setConfirmLogout(true);
-                    return;
-                  }
-                  toast({ text: "Abgemeldet. Auf diesem Gerät ist nichts mehr gespeichert." });
-                  router.push("/today");
-                }}
-              >
-                Abmelden
-              </Button>
-            </div>
-          </>
-        )}
-      </section>
+          )}
+          {account.status === "loading" && <p className="muted">Wird geladen …</p>}
+          {account.status === "signed_out" && (
+            <>
+              <p>
+                Ohne Konto bleibt dein Fortschritt nur in diesem Browser. Mit Konto ist er gesichert
+                und auf allen Geräten da.
+              </p>
+              <div>
+                <ButtonLink href="/login">Anmelden</ButtonLink>
+              </div>
+            </>
+          )}
+          {signedIn && (
+            <>
+              <p>
+                Angemeldet als <strong>{account.email}</strong>
+              </p>
+              <p className="muted" role="status" data-testid="sync-status">
+                {syncLabel(account.sync)}
+              </p>
+              <div className={s.row}>
+                <Button variant="secondary" onClick={() => void account.syncNow()}>
+                  Jetzt sichern
+                </Button>
+                <Button
+                  variant="secondary"
+                  onClick={async () => {
+                    const r = await account.signOut();
+                    if (r === "pending") {
+                      setConfirmLogout(true);
+                      return;
+                    }
+                    toast({ text: "Abgemeldet. Auf diesem Gerät ist nichts mehr gespeichert." });
+                    router.push("/today");
+                  }}
+                >
+                  Abmelden
+                </Button>
+              </div>
+            </>
+          )}
+        </section>
+      )}
 
       <section className={s.section} aria-labelledby="goals">
         <h2 id="goals" className={s.h2}>

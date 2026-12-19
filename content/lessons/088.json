@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Du willst ja offenbar immer möglichst schnell wieder weg von mir.",
       "quality": "unhelpful",
-      "feedback": "Du deutest den Aufbruch als Ablehnung und erzeugst Schuldgefühle.",
+      "feedback": "Du deutest den Aufbruch als Ablehnung und erzeugst Schuldgefühle. Vermeide eine Deutung des Aufbruchs als Ablehnung und wünsche dem Kind eine gute Fahrt.",
       "intent": "Ich möchte wissen, ob ich wichtig bin.",
       "may_land_as": "Ich darf nicht gerne nach Hause fahren."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Alles klar. War schön mit dir. Komm gut an, wir hören uns wieder.",
       "quality": "helpful",
-      "feedback": "Du verabschiedest dich warm und respektierst den Übergang sowie körperliche Grenzen.",
+      "feedback": "Du verabschiedest dich warm und respektierst den Übergang sowie körperliche Grenzen. Verabschiede dich freundlich und respektiere auch ein Nein zu körperlicher Nähe.",
       "intent": "Ich möchte den Übergang freundlich begleiten.",
       "may_land_as": "Ich darf aufbrechen und Papa bleibt freundlich."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, aber wenigstens eine lange Umarmung solltest du mir noch geben.",
       "quality": "partial",
-      "feedback": "Du akzeptierst den Aufbruch, verlangst aber körperliche Nähe als Gegenleistung.",
+      "feedback": "Du akzeptierst den Aufbruch, verlangst aber körperliche Nähe als Gegenleistung. Lass die Umarmung freiwillig und biete höchstens ein Winken als Alternative an.",
       "intent": "Ich möchte Nähe beim Abschied erleben.",
       "may_land_as": "Ich muss Papa körperliche Nähe geben."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Gestaltet Abschied ohne Schuld oder erzwungene körperliche Nähe.",
+        "criterion": "Gestaltet einen warmen Abschied ohne Schuldzuweisung und respektiert körperliche Grenzen.",
         "levels": {
-          "0": "Deutet Aufbruch als Ablehnung oder verlangt Zuneigung.",
-          "1": "Akzeptiert Aufbruch mit Gegenforderung.",
-          "2": "Verabschiedet sich warm und respektiert die körperliche Grenze."
+          "0": "Deutet den Aufbruch als Ablehnung oder verlangt eine Umarmung als Beweis von Zuneigung.",
+          "1": "Akzeptiert den Aufbruch, knüpft die Verabschiedung aber an körperliche Nähe.",
+          "2": "Verabschiedet sich freundlich, akzeptiert ein Nein zur Umarmung und gibt bei Bedarf verlässliche Orientierung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Das gibt es doch nicht, wie oft muss ich dich eigentlich noch daran erinnern?",
       "quality": "unhelpful",
-      "feedback": "Du reagierst unmittelbar mit einem Vorwurf, der die Ursachenklärung erschwert.",
+      "feedback": "Du reagierst unmittelbar mit einem Vorwurf, der die Ursachenklärung erschwert. Unterbrich den Vorwurf und erkundige dich erst nach dem konkreten Ablauf des Vergessens.",
       "intent": "Ich möchte Wiederholungen verhindern.",
       "may_land_as": "Papa findet mich hoffnungslos."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Moment, ich möchte kurz nachdenken. Was ist diesmal passiert?",
       "quality": "helpful",
-      "feedback": "Du nimmst dir Zeit und kehrst anschließend zur konkreten Situation zurück.",
+      "feedback": "Du nimmst dir Zeit und kehrst anschließend zur konkreten Situation zurück. Nutze die Pause tatsächlich und kehre anschließend zur Frage zurück, was diesmal passiert ist.",
       "intent": "Ich möchte ruhig und sachlich bleiben.",
       "may_land_as": "Ich kann erzählen, was passiert ist."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Ich sage jetzt lieber gar nichts, weil mich das gerade wirklich sehr aufregt.",
       "quality": "partial",
-      "feedback": "Du verhinderst zunächst einen Ausbruch, kündigst aber womöglich strafendes Schweigen an.",
+      "feedback": "Du verhinderst zunächst einen Ausbruch, kündigst aber womöglich strafendes Schweigen an. Nenne einen realistischen Zeitpunkt zur Wiederaufnahme, statt die andere Person im Unklaren zu lassen.",
       "intent": "Ich möchte Ärger nicht ausleben.",
       "may_land_as": "Papa ist jetzt sauer auf mich."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Unterbricht den eigenen Impuls ohne strafenden Rückzug.",
+        "criterion": "Unterbricht den impulsiven Vorwurf durch eine kurze Pause und bleibt für notwendige Klärung verlässlich verfügbar.",
         "levels": {
-          "0": "Reagiert impulsiv mit Vorwurf.",
-          "1": "Zieht sich ohne klare Rückkehr zurück.",
-          "2": "Benennt die Pause und nimmt das Gespräch verlässlich wieder auf."
+          "0": "Reagiert sofort mit Vorwürfen oder nutzt Schweigen als Strafe.",
+          "1": "Benennt Ärger und zieht sich zurück, ohne eine nötige spätere Klärung anzubieten.",
+          "2": "Benennt die Pause respektvoll und vereinbart bei längerer Unterbrechung eine realistische Wiederaufnahme."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

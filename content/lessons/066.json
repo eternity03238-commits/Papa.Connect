@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Du musst dich einfach öfter melden, sonst lernst du das doch nie.",
       "quality": "unhelpful",
-      "feedback": "Du verlangst Mut, ohne die konkrete Angst zu verstehen.",
+      "feedback": "Du verlangst Mut, ohne die konkrete Angst zu verstehen. Frage nach einem kleinen sicheren Übungsschritt, statt mehr Mut zu verlangen.",
       "intent": "Ich möchte Mut fördern.",
       "may_land_as": "Ich muss meine Angst überwinden, um zu genügen."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Was wäre ein kleiner Schritt, bei dem du dich sicherer fühlst?",
       "quality": "helpful",
-      "feedback": "Du suchst einen kleinen machbaren Schritt, ohne eine Mutprobe aufzudrängen.",
+      "feedback": "Du suchst einen kleinen machbaren Schritt, ohne eine Mutprobe aufzudrängen. Unterstütze den selbst gewählten Versuch zu Hause ohne Bewertung oder Pflicht zum Melden.",
       "intent": "Ich möchte einen passenden Schritt finden.",
       "may_land_as": "Ich kann in meinem Tempo üben."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Ach, du kennst die Antworten doch meistens, da kann nichts passieren.",
       "quality": "partial",
-      "feedback": "Du beruhigst mit einer ungewissen Garantie.",
+      "feedback": "Du beruhigst mit einer ungewissen Garantie. Erkenne die Sorge an und biete eine Vorbereitung an, bei der Fehler erlaubt bleiben.",
       "intent": "Ich möchte Sicherheit vermitteln.",
       "may_land_as": "Ich darf keinen Fehler machen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Ermöglicht einen kleinen sicheren Übungsschritt.",
+        "criterion": "Unterstützt einen selbst gewählten Übungsschritt bei Fehlerangst ohne Erfolgsgarantie.",
         "levels": {
-          "0": "Beschämt oder erzwingt Teilnahme.",
-          "1": "Beruhigt ohne konkreten nächsten Schritt.",
-          "2": "Erkennt Sorge an und bietet eine freiwillige passende Übung."
+          "0": "Beschämt die Angst oder erzwingt Beteiligung trotz geäußerter Sorge.",
+          "1": "Beruhigt freundlich, bietet aber keinen passenden konkreten Schritt.",
+          "2": "Unterstützt das freiwillige laute Ausprobieren einer Antwort zu Hause ohne Bewertung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

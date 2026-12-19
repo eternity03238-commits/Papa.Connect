@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Stimmt, ich bin angespannt. Ich kümmere mich darum und spreche ruhiger.",
       "quality": "helpful",
-      "feedback": "Du bemerkst deinen Zustand und übernimmst die Verantwortung für deine Reaktion.",
+      "feedback": "Du bemerkst deinen Zustand und übernimmst die Verantwortung für deine Reaktion. Benenne deine Anspannung und nimm dir bei Bedarf einen Moment, bevor du auf das konkrete Thema zurückkommst.",
       "intent": "Ich möchte meinen Stress selbst regulieren.",
       "may_land_as": "Papa kümmert sich selbst um seine Stimmung."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Wenn du zuverlässiger wärst, müsste ich mir nicht ständig solche Sorgen machen.",
       "quality": "unhelpful",
-      "feedback": "Du machst das Kind zum Auslöser und Verantwortlichen deiner Stimmung.",
+      "feedback": "Du machst das Kind zum Auslöser und Verantwortlichen deiner Stimmung. Trenne deine Sorge von der Verantwortung des Kindes und benenne eine eigene Handlung zur Beruhigung.",
       "intent": "Ich möchte Zuverlässigkeit.",
       "may_land_as": "Ich bin schuld an Papas Stress."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Ja, ich bin gestresst, aber du weißt ja auch, wie wichtig mir das alles ist.",
       "quality": "partial",
-      "feedback": "Du erkennst Stress an, rechtfertigst ihn aber gegenüber dem Kind.",
+      "feedback": "Du erkennst Stress an, rechtfertigst ihn aber gegenüber dem Kind. Lass die Erklärung deiner Sorgen weg und sage stattdessen, wie du deinen Ton verändern möchtest.",
       "intent": "Ich möchte verstanden werden.",
       "may_land_as": "Ich soll verstehen, warum Papa Druck macht."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Benennt eigene Anspannung ohne Schuldzuweisung.",
+        "criterion": "Benennt eigene Anspannung und übernimmt die Verantwortung für eine ruhigere Reaktion.",
         "levels": {
-          "0": "Macht das Kind für die Stimmung verantwortlich.",
-          "1": "Erkennt Stress, rechtfertigt damit aber Druck.",
-          "2": "Übernimmt Verantwortung und reguliert die eigene Reaktion."
+          "0": "Macht das Kind für Stress verantwortlich oder rechtfertigt einen Vorwurf mit dessen Verhalten.",
+          "1": "Erkennt eigenen Stress an, benutzt ihn aber weiterhin als Begründung für Druck.",
+          "2": "Benennt die Anspannung ohne Schuldzuweisung und kündigt eine konkrete Pause oder ruhigere Antwort an."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

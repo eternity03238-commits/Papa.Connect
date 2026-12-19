@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Die Sachen liegen im Flur. Leg sie bitte zurück an ihren Platz.",
       "quality": "helpful",
-      "feedback": "Du benennst den Sachverhalt und eine konkrete Bitte ohne Personenbewertung.",
+      "feedback": "Du benennst den Sachverhalt und eine konkrete Bitte ohne Personenbewertung. Lass die konkrete Bitte stehen und verzichte auf eine Bewertung der Zuverlässigkeit des Kindes.",
       "intent": "Ich möchte eine konkrete Handlung klären.",
       "may_land_as": "Ich weiß, was ich jetzt tun kann."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Du bist einfach so unordentlich, man kann dir wirklich nichts mehr anvertrauen.",
       "quality": "unhelpful",
-      "feedback": "Du machst aus einem konkreten Verhalten einen Charakterangriff.",
+      "feedback": "Du machst aus einem konkreten Verhalten einen Charakterangriff. Beschreibe die im Flur liegenden Sachen und bitte darum, sie an ihren Platz zu legen.",
       "intent": "Ich möchte Ordnung herstellen.",
       "may_land_as": "Papa hält mich grundsätzlich für unzuverlässig."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, dann räume ich es eben wieder selbst weg, wie sonst auch.",
       "quality": "partial",
-      "feedback": "Du vermeidest den direkten Angriff, übernimmst aber die Aufgabe und äußerst indirekt einen Vorwurf.",
+      "feedback": "Du vermeidest den direkten Angriff, übernimmst aber die Aufgabe und äußerst indirekt einen Vorwurf. Überlasse das Wegräumen dem Kind mit einer klaren Bitte, statt es genervt selbst zu erledigen.",
       "intent": "Ich möchte Streit vermeiden.",
       "may_land_as": "Papa ist genervt, ich soll es merken."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Benennt Verhalten und konkrete Bitte ohne Charakterangriff.",
+        "criterion": "Beschreibt den konkreten Sachverhalt und eine machbare Bitte ohne Charakterurteil.",
         "levels": {
-          "0": "Etikettiert, beschämt oder droht.",
-          "1": "Äußert Unzufriedenheit ohne konkrete Bitte.",
-          "2": "Beschreibt den Sachverhalt und einen machbaren nächsten Schritt."
+          "0": "Etikettiert das Kind als unordentlich oder unzuverlässig oder droht mit allgemeinem Vertrauensentzug.",
+          "1": "Äußert Unzufriedenheit oder räumt selbst auf, ohne einen klaren nächsten Schritt zu benennen.",
+          "2": "Benennt die liegen gelassenen Sachen und bittet sachlich um das Zurücklegen."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

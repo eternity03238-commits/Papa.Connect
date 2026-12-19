@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Schön, dass du zufrieden bist. Was lief für dich bei der Arbeit gut?",
       "quality": "helpful",
-      "feedback": "Du lässt die Zufriedenheit stehen und interessierst dich für das Erlebnis.",
+      "feedback": "Du lässt die Zufriedenheit stehen und interessierst dich für das Erlebnis. Lass das Ziel einer Eins weg und besprich nur tatsächlich notwendige schulische Anforderungen.",
       "intent": "Ich möchte deine eigene Einschätzung verstehen.",
       "may_land_as": "Ich darf mich über meine Zwei freuen."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Mit deinem Potenzial solltest du dich eigentlich nicht mit einer Zwei zufriedengeben.",
       "quality": "unhelpful",
-      "feedback": "Du machst deine Erwartung zum Maßstab für die Zufriedenheit des Kindes.",
+      "feedback": "Du machst deine Erwartung zum Maßstab für die Zufriedenheit des Kindes. Erfrage, was für das Kind gut lief, ohne eine bessere Note vorauszusetzen.",
       "intent": "Ich möchte Möglichkeiten ausschöpfen.",
       "may_land_as": "Meine Zufriedenheit reicht nicht."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Okay, eine Zwei ist gut, aber nächstes Mal versuchen wir trotzdem die Eins.",
       "quality": "partial",
-      "feedback": "Du erkennst die Note an, setzt aber sofort ein fremdes Ziel.",
+      "feedback": "Du erkennst die Note an, setzt aber sofort ein fremdes Ziel. Lass die Freude über die Zwei stehen und kläre weitere Ziele nur bei konkretem Bedarf.",
       "intent": "Ich möchte weiter motivieren.",
       "may_land_as": "Ich muss trotzdem besser werden."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Unterscheidet eigene Erwartungen und tatsächliche Anforderungen.",
+        "criterion": "Unterscheidet eigene Leistungserwartungen von notwendigen Anforderungen und respektiert die Sicht des Kindes.",
         "levels": {
-          "0": "Macht fremde Leistungserwartung zur Bedingung.",
-          "1": "Akzeptiert teilweise, setzt aber ungefragt ein neues Ziel.",
-          "2": "Respektiert die eigene Einschätzung und klärt notwendige Anforderungen sachlich."
+          "0": "Erklärt Zufriedenheit für unzureichend oder fordert eine bessere Note aufgrund vermeintlichen Potenzials.",
+          "1": "Akzeptiert das Ergebnis zunächst, setzt aber ein neues fremdes Leistungsziel.",
+          "2": "Respektiert Zufriedenheit und Freizeitpriorität und klärt notwendige Anforderungen separat."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

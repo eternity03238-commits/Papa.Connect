@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Du weißt doch, wie sehr ich auf deinen Anruf gewartet habe, das tut mir weh.",
       "quality": "unhelpful",
-      "feedback": "Du machst das Kind für dein Warten und dein Wohlbefinden verantwortlich.",
+      "feedback": "Du machst das Kind für dein Warten und dein Wohlbefinden verantwortlich. Drücke deine Sehnsucht als eigenes Gefühl aus, ohne das Kind für deine Stimmung verantwortlich zu machen.",
       "intent": "Ich möchte zeigen, dass mir Kontakt fehlt.",
       "may_land_as": "Ich bin schuld an Papas Traurigkeit."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Alles gut. Ich freue mich, wenn wir uns hören und es gerade passt.",
       "quality": "helpful",
-      "feedback": "Du lässt Verbindung offen, ohne ein Schuldgefühl oder eine neue Verpflichtung zu erzeugen.",
+      "feedback": "Du lässt Verbindung offen, ohne ein Schuldgefühl oder eine neue Verpflichtung zu erzeugen. Lass den vergessenen unverbindlichen Anruf ohne Ersatzpflicht stehen und kümmere dich selbst um deine Enttäuschung.",
       "intent": "Ich möchte Zuneigung ohne Druck zeigen.",
       "may_land_as": "Ich darf Kontakt auch mal vergessen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Ist schon okay, aber dafür rufst du mich morgen auf jeden Fall an.",
       "quality": "partial",
-      "feedback": "Du akzeptierst das Vergessen, wandelst es aber in eine Ersatzpflicht um.",
+      "feedback": "Du akzeptierst das Vergessen, wandelst es aber in eine Ersatzpflicht um. Verzichte auf den verpflichtenden Ersatzanruf und biete später bei Bedarf einen freiwilligen Kontakt an.",
       "intent": "Ich möchte den nächsten Kontakt sicherstellen.",
       "may_land_as": "Ich schulde Papa jetzt einen Anruf."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Äußert Sehnsucht ohne Verantwortung auf das Kind zu übertragen.",
+        "criterion": "Äußert Freude oder Sehnsucht als eigenes Gefühl ohne Schuldzuweisung oder Antwortpflicht.",
         "levels": {
-          "0": "Macht Kontakt zur Pflicht oder Kind für Stimmung verantwortlich.",
-          "1": "Äußert Zuneigung mit versteckter Gegenforderung.",
-          "2": "Benennt eigene Freude oder Sehnsucht ohne Antwortpflicht."
+          "0": "Macht das Kind für Einsamkeit, Traurigkeit oder einen ausgefallenen Kontakt verantwortlich.",
+          "1": "Äußert Zuneigung, knüpft sie aber an einen späteren Anruf oder eine andere Gegenleistung.",
+          "2": "Formuliert einen kurzen zugewandten Gruß ohne Erwartung einer Antwort oder Wiedergutmachung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

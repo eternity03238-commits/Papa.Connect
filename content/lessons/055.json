@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Die Zeichnung hat dir beim Verstehen geholfen. Gute Strategie.",
       "quality": "helpful",
-      "feedback": "Du würdigst den passenden Strategiewechsel.",
+      "feedback": "Du würdigst die Zeichnung als hilfreichen Lösungsweg, statt Kopfrechnen zum Maßstab zu machen. Frage bei Interesse, welche Darstellung das Verständnis erleichtert hat.",
       "intent": "Ich möchte einen nützlichen Lernweg anerkennen.",
       "may_land_as": "Ich darf unterschiedliche Lösungswege nutzen."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Du bist gut in Mathe, eigentlich müsstest du so etwas im Kopf lösen können.",
       "quality": "unhelpful",
-      "feedback": "Du wertest das tatsächlich hilfreiche Hilfsmittel ab.",
+      "feedback": "Du wertest die Zeichnung ab, obwohl sie das Lösen ermöglicht hat. Anerkenne stattdessen den Strategiewechsel und lass das Kind passende Hilfsmittel auswählen.",
       "intent": "Ich möchte Fähigkeiten fördern.",
       "may_land_as": "Hilfsmittel sind ein Zeichen von Schwäche."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Immerhin hast du sie geschafft, nächstes Mal geht es bestimmt schneller.",
       "quality": "partial",
-      "feedback": "Du erkennst das Ergebnis an, machst aber Tempo zum Ziel.",
+      "feedback": "Du erkennst das Ergebnis an, verknüpfst es aber mit der Erwartung höheren Tempos. Richte den nächsten Impuls auf die wirksame Darstellung statt auf Geschwindigkeit.",
       "intent": "Ich möchte Fortschritt motivieren.",
       "may_land_as": "Ich soll schneller sein."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Würdigt einen hilfreichen Strategiewechsel.",
+        "criterion": "Würdigt den Wechsel zu einer hilfreichen Darstellung oder Strategie, ohne Tempo oder Kopfrechnen als allgemeine Überlegenheit zu behandeln.",
         "levels": {
-          "0": "Wertet Hilfsmittel ab oder verlangt Tempo.",
-          "1": "Lobt nur Ergebnis oder Aufwand.",
-          "2": "Benennt die hilfreiche Vorgehensweise."
+          "0": "Wertet die Zeichnung oder andere Hilfsmittel ab und fordert eine vermeintlich anspruchsvollere oder schnellere Lösung.",
+          "1": "Lobt das richtige Ergebnis oder den Aufwand allgemein, ohne den Strategiewechsel zu benennen.",
+          "2": "Benennt, wie die Zeichnung oder eine alternative Darstellung beim Verstehen geholfen hat, und lässt unterschiedliche Lernwege zu."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

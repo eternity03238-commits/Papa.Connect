@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Gerne. Was möchtest du bauen, und wie viel davon machen wir gemeinsam?",
       "quality": "helpful",
-      "feedback": "Du lässt die Idee beim Kind und klärst freiwillige gemeinsame Beteiligung.",
+      "feedback": "Du lässt die Idee beim Kind und klärst freiwillige gemeinsame Beteiligung. Akzeptiere, dass das Kind beim nächsten Mal vielleicht allein weiterbauen möchte, und bleibe bei Bedarf verfügbar.",
       "intent": "Ich möchte ein gemeinsames Interesse entdecken.",
       "may_land_as": "Ich kann mitentscheiden, wie wir das machen."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Dann machen wir eine richtig große Welt, ich plane schon mal das ganze Projekt.",
       "quality": "unhelpful",
-      "feedback": "Du übernimmst die Projektidee und legst den Umfang selbst fest.",
+      "feedback": "Du übernimmst die Projektidee und legst den Umfang selbst fest. Frage zunächst, welche Idee das Kind selbst umsetzen möchte, statt das Projekt zu übernehmen.",
       "intent": "Ich möchte ein tolles Ergebnis schaffen.",
       "may_land_as": "Papa macht aus meiner Idee sein Projekt."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Klar, wir machen das zusammen, aber dann bauen wir auch regelmäßig weiter.",
       "quality": "partial",
-      "feedback": "Du stimmst zu, machst daraus aber eine feste Teilnahmeverpflichtung.",
+      "feedback": "Du stimmst zu, machst daraus aber eine feste Teilnahmeverpflichtung. Lass die Teilnahme an weiteren Treffen freiwillig und ermögliche Änderungen des Projekts.",
       "intent": "Ich möchte ein langfristiges Hobby etablieren.",
       "may_land_as": "Ich muss regelmäßig mitbauen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "development_autonomy",
-        "criterion": "Gestaltet ein freiwilliges Projekt mit geteilten Entscheidungen.",
+        "criterion": "Gestaltet ein gemeinsames Projekt mit geteilten Entscheidungen und veränderbarer freiwilliger Beteiligung.",
         "levels": {
-          "0": "Übernimmt oder verlangt regelmäßige Teilnahme.",
-          "1": "Stimmt zu, bindet Beteiligung aber an Pflichten.",
-          "2": "Respektiert Ideen, Grenzen und veränderbare Beteiligung."
+          "0": "Übernimmt die Projektidee oder verlangt regelmäßige Teilnahme trotz geäußerter Grenze.",
+          "1": "Stimmt der Idee zu, knüpft die Beteiligung aber an feste Pflichten oder eigene Bedingungen.",
+          "2": "Respektiert die Idee und erlaubt ausdrücklich, später allein oder gemeinsam weiterzuarbeiten."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

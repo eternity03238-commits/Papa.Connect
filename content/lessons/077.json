@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Du hast hier nicht zu diskutieren, ich bin der Erwachsene und entscheide das.",
       "quality": "unhelpful",
-      "feedback": "Du behandelst Widerspruch als Angriff auf deine Autorität.",
+      "feedback": "Du behandelst Widerspruch als Angriff auf deine Autorität. Frage nach dem konkreten Grund für den Widerspruch, statt die eigene Autorität zu verteidigen.",
       "intent": "Ich möchte meine Verantwortung behalten.",
       "may_land_as": "Ich darf meine Meinung nicht sagen."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Na gut, dann machen wir es eben so, wie du es haben willst.",
       "quality": "partial",
-      "feedback": "Du vermeidest den Konflikt, ohne zu prüfen, ob die Regel notwendig ist.",
+      "feedback": "Du vermeidest den Konflikt, ohne zu prüfen, ob die Regel notwendig ist. Höre erst die Sicht des Kindes und entscheide dann, ob die Regel verändert werden kann.",
       "intent": "Ich möchte den Streit beenden.",
       "may_land_as": "Wenn ich widerspreche, entscheidet Papa nicht mehr."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Du findest sie unfair. Was daran passt für dich nicht?",
       "quality": "helpful",
-      "feedback": "Du lässt die eigene Perspektive zu und kannst die Regel danach sachlich erklären.",
+      "feedback": "Du lässt die eigene Perspektive zu und kannst die Regel danach sachlich erklären. Höre die Erklärung an und prüfe anschließend, ob der unterschiedliche Rahmen sachlich begründet ist.",
       "intent": "Ich möchte die Sicht des Kindes hören.",
       "may_land_as": "Ich darf anders denken, auch wenn Papa entscheidet."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Hört Widerspruch als Perspektive, ohne nötige Verantwortung abzugeben.",
+        "criterion": "Erkundet die abweichende Perspektive und erklärt oder überprüft die Regel sachlich.",
         "levels": {
-          "0": "Unterdrückt Widerspruch oder wertet das Kind ab.",
-          "1": "Gibt die Regel ungeprüft auf.",
-          "2": "Erkundet die Sicht und klärt die Regel sachlich."
+          "0": "Unterdrückt Widerspruch oder wertet das Kind wegen seiner Meinung ab.",
+          "1": "Gibt die Regel ohne Prüfung auf oder hört die Sicht nur oberflächlich an.",
+          "2": "Fragt nach dem konkreten Unterschied zu Geschwistern und klärt den Rahmen ohne Autoritätsstreit."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

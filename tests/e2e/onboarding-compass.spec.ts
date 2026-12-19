@@ -22,7 +22,7 @@ test("Onboarding: Ziele, Lernzeit, Kontaktformen und optionale Situationen", asy
     page.getByText(/Antworten auf die Situationen werden nicht gespeichert/),
   ).toBeVisible();
   await page.getByRole("button", { name: "Einstieg speichern" }).click();
-  await expect(page).toHaveURL(/\/today$/);
+  await expect(page).toHaveURL(/\/today\/?$/);
   await expect(page.getByRole("link", { name: "Ziele wählen" })).toHaveCount(0);
 
   const stored = await page.evaluate(() => localStorage.getItem("papa-connect:prefs:v1"));

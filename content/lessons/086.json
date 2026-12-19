@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Wir sehen uns so selten, da verschwenden wir doch nicht den Samstag mit Zocken.",
       "quality": "unhelpful",
-      "feedback": "Du entwertest das Hobby und machst die seltene Zeit zum Druckmittel.",
+      "feedback": "Du entwertest das Hobby und machst die seltene Zeit zum Druckmittel. Erkenne das Hobby als legitimen Teil des Besuchs an, statt es als verlorene gemeinsame Zeit zu bewerten.",
       "intent": "Ich möchte Besuchszeit nutzen.",
       "may_land_as": "Meine Interessen verschwenden Papas Zeit."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Na gut, aber dann machen wir am Sonntag alles, was ich geplant habe.",
       "quality": "partial",
-      "feedback": "Du räumst Freizeit ein, verlangst aber eine Gegenleistung.",
+      "feedback": "Du räumst Freizeit ein, verlangst aber eine Gegenleistung. Plane gemeinsame Zeit unabhängig von der erlaubten Freizeit, statt den Sonntag als Ausgleich einzufordern.",
       "intent": "Ich möchte meine Pläne behalten.",
       "may_land_as": "Ich schulde Papa den Sonntag."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Klar, lass uns freie Zeit und etwas Gemeinsames für das Wochenende einplanen.",
       "quality": "helpful",
-      "feedback": "Du behandelst gemeinsame Zeit und eigenen Freiraum als vereinbare Bedürfnisse.",
+      "feedback": "Du behandelst gemeinsame Zeit und eigenen Freiraum als vereinbare Bedürfnisse. Vereinbart ein realistisches Zeitfenster für Freizeit und ein gemeinsames Angebot ohne Tauschgeschäft.",
       "intent": "Ich möchte einen passenden gemeinsamen Rhythmus finden.",
       "may_land_as": "Ich darf Freizeit haben und trotzdem mit Papa etwas machen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Plant gemeinsamen Kontakt und eigenen Freiraum ohne Tauschgeschäft.",
+        "criterion": "Plant Freiraum und gemeinsame Zeit mit Mitsprache, ohne aus Freizeit eine Gegenleistung abzuleiten.",
         "levels": {
-          "0": "Drängt auf vollständige gemeinsame Zeit oder wertet Hobby ab.",
-          "1": "Erlaubt Freiraum nur gegen Gegenleistung.",
-          "2": "Stimmt realistische Zeitfenster gemeinsam ab."
+          "0": "Wertet das Hobby ab oder verlangt aufgrund seltener Besuche vollständige gemeinsame Zeit.",
+          "1": "Erlaubt Freizeit, fordert dafür aber eine festgelegte Gegenleistung.",
+          "2": "Stimmt ein realistisches Freizeitfenster und ein gemeinsames Angebot fair miteinander ab."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

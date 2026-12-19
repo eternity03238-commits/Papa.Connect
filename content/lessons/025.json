@@ -21,9 +21,9 @@
   "options": [
     {
       "id": "neutral",
-      "text": "Okay. Wie ist es dazu gekommen? Hast du die Aufgabe nicht notiert?",
+      "text": "Okay. Wie ist es dazu gekommen? Was ist diesmal schiefgelaufen?",
       "quality": "helpful",
-      "feedback": "Du fragst nach dem Ablauf statt nach einem vermeintlichen Charakterfehler. Die zweite Frage bietet eine konkrete Möglichkeit, die das Kind korrigieren kann.",
+      "feedback": "Du fragst nach dem Ablauf statt nach einem vermeintlichen Charakterfehler. Lass das Kind erklären, an welcher Stelle etwas schiefging, bevor du eine Lösung anbietest.",
       "intent": "Ich möchte verstehen, an welcher Stelle etwas schiefging.",
       "may_land_as": "Ich kann erklären, was passiert ist, ohne beschuldigt zu werden."
     },
@@ -114,6 +114,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W3: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review PR #22: Sicherheitsbezug, Formulierung oder Längenbalance redaktionell korrigiert; Fachprüfung offen."
     }
   ]
 }

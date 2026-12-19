@@ -8,8 +8,12 @@ import type { WireEvent } from "@/lib/sync/wire";
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
-/** Accounts are available only when the deployment is configured; otherwise local preview mode. */
-export const accountsEnabled = Boolean(url && key);
+/** E-mail accounts: only when configured and not switched off (static hosting uses the access code). */
+export const accountsEnabled = Boolean(url && key) && process.env.NEXT_PUBLIC_ACCOUNTS !== "off";
+/** Zugangscode sync: device-to-device without account (static variant). */
+export const codeSyncEnabled = Boolean(url && key) && process.env.NEXT_PUBLIC_CODE_SYNC === "1";
+export const supabaseUrl = url ?? "";
+export const supabaseKey = key ?? "";
 
 let client: SupabaseClient | null = null;
 
