@@ -3,6 +3,7 @@ import { asset } from "@/lib/asset";
 import type { ReactNode } from "react";
 import { ToastProvider } from "@/components/ui";
 import { AccountProvider } from "@/lib/auth/AccountProvider";
+import { CodeSyncProvider } from "@/lib/codesync/CodeSyncProvider";
 import { LearningProvider } from "@/lib/progress/LearningProvider";
 import { themeBootScript } from "@/lib/theme/theme";
 import "./globals.css";
@@ -37,7 +38,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <LearningProvider>
           <AccountProvider>
-            <ToastProvider>{children}</ToastProvider>
+            <CodeSyncProvider>
+              <ToastProvider>{children}</ToastProvider>
+            </CodeSyncProvider>
           </AccountProvider>
         </LearningProvider>
       </body>
