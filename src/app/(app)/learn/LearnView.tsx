@@ -46,7 +46,8 @@ export function LearnView({ lessons, worlds }: { lessons: LessonSummary[]; world
       <header className={s.head}>
         <h1>Lernen</h1>
         <p className="muted">
-          Zehn Welten mit je zehn kurzen Lektionen. Alles ist offen, du wählst die Reihenfolge.
+          Zehn Welten mit je zehn kurzen Lektionen. Alles ist offen, du wählst die Reihenfolge.{" "}
+          <Link href="/knowledge">Wissen und Quellen</Link>
         </p>
         <label className={s.search}>
           <span className="visually-hidden">Lektionen durchsuchen</span>

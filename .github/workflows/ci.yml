@@ -27,8 +27,10 @@ jobs:
         run: npm run lint
       - name: Typecheck
         run: npm run typecheck
-      - name: Content validation (100 Lektionen)
+      - name: Content validation (100 Lektionen + Science-Layer)
         run: npm run content:validate
+      - name: Science cross-check (unabhängiges Prüfskript S11)
+        run: npm run content:science
       - name: Unit tests
         run: npm test
       - name: Build

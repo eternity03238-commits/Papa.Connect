@@ -180,3 +180,27 @@
 .onboardTitle {
   font-size: var(--fs-16);
 }
+
+/* Quick Coach links (S09) */
+.quickLinks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8) var(--s-12);
+}
+.quickLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--s-16);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 650;
+  text-decoration: none;
+}
+.quickLinks a:hover {
+  background: var(--surface-sunken);
+}

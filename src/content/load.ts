@@ -3,6 +3,7 @@ import { safety } from "./safety";
 import path from "node:path";
 import { ContentFileV1, LessonV2, WorldsFile } from "./schema";
 import { normalizeV1, normalizeV2, type Lesson } from "./normalize";
+import { loadScience, type LessonScience, type ScienceBundle } from "./science/load";
 
 /**
  * Server-only content loader. Reads v1 (`content/lessons.json`) and overlays any
@@ -22,6 +23,8 @@ export interface World {
 export interface ContentBundle {
   worlds: World[];
   lessons: Lesson[];
+  /** Optional Science & Connection layer (content/science/v1). */
+  science: ScienceBundle;
 }
 
 let cache: ContentBundle | null = null;
@@ -80,11 +83,17 @@ export function loadContent(root = contentRoot()): ContentBundle {
       };
     }),
     lessons: [...byId.values()].sort((a, b) => a.id - b.id),
+    science: undefined as unknown as ScienceBundle,
   };
+  bundle.science = loadScience(root, bundle.lessons);
   if (root === contentRoot()) cache = bundle;
   return bundle;
 }
 
 export function getLesson(id: number): Lesson | undefined {
   return loadContent().lessons.find((l) => l.id === id);
+}
+
+export function getLessonScience(id: number): LessonScience | undefined {
+  return loadContent().science.byLesson.get(id);
 }

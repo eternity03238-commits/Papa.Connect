@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { Lesson } from "@/content/normalize";
+import type { LessonScience } from "@/content/science/load";
+import { AhaInsight, MissionPlan, PerspectiveLab, type MissionChoice } from "@/components/science";
 import { safety } from "@/content/safety";
 import { SKILL_LABELS } from "@/content/schema";
 import { Button, Chip, Dialog, DraftChip } from "@/components/ui";
@@ -24,7 +26,16 @@ const STEPS = [
 ] as const;
 type StepKey = (typeof STEPS)[number]["key"];
 
-export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle: string }) {
+export function LessonFlow({
+  lesson,
+  worldTitle,
+  science,
+}: {
+  lesson: Lesson;
+  worldTitle: string;
+  /** optional Science & Connection add-on; without it the lesson runs unchanged */
+  science?: LessonScience | null;
+}) {
   const sosMoment = lesson.safetyRef
     ? safety.sos.categories.find((c) => c.id === lesson.safetyRef)
     : undefined;
@@ -33,7 +44,11 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
   const [step, setStep] = useState<StepKey>("intro");
   const [choice, setChoice] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState<string | null>(null);
-  const [missionAccepted, setMissionAccepted] = useState(false);
+  const [missionChecked, setMissionChecked] = useState(false);
+  const [missionChoice, setMissionChoice] = useState<MissionChoice>(null);
+  // Only "Ausprobieren" maps to the existing mission_accepted event; fictional practice and
+  // "Später" record nothing (no new event type, S07 sync contract).
+  const missionAccepted = science ? missionChoice === "try" : missionChecked;
   const [leaveOpen, setLeaveOpen] = useState(false);
   const [finishing, setFinishing] = useState(false);
   const started = useRef(false);
@@ -194,6 +209,8 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
           {step === "feedback" && option && (
             <>
               <FeedbackPanel option={option} objective={lesson.objective} />
+              {science && <AhaInsight science={science} />}
+              {science && <PerspectiveLab science={science} options={lesson.options} />}
               <details className={s.compare}>
                 <summary>Alle drei Reaktionen vergleichen</summary>
                 <ul>
@@ -292,23 +309,27 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
 
           {step === "mission" && (
             <>
-              <div className={s.missionCard}>
-                <p className={s.missionLabel}>Mission für die nächsten Tage, freiwillig</p>
-                <p className={s.missionText}>{lesson.mission}</p>
-                <label className={s.toggle}>
-                  <input
-                    type="checkbox"
-                    checked={missionAccepted}
-                    onChange={(e) => setMissionAccepted(e.target.checked)}
-                  />
-                  <span>Mission übernehmen und später reflektieren</span>
-                </label>
-                <p className={s.missionNote}>
-                  Du kannst die Mission auch für dich an einem ausgedachten Beispiel üben. Punkte
-                  gibt es für deine Reflexion, nie für einen Kontakt oder die Reaktion deines
-                  Kindes.
-                </p>
-              </div>
+              {science ? (
+                <MissionPlan science={science} value={missionChoice} onChange={setMissionChoice} />
+              ) : (
+                <div className={s.missionCard}>
+                  <p className={s.missionLabel}>Mission für die nächsten Tage, freiwillig</p>
+                  <p className={s.missionText}>{lesson.mission}</p>
+                  <label className={s.toggle}>
+                    <input
+                      type="checkbox"
+                      checked={missionChecked}
+                      onChange={(e) => setMissionChecked(e.target.checked)}
+                    />
+                    <span>Mission übernehmen und später reflektieren</span>
+                  </label>
+                  <p className={s.missionNote}>
+                    Du kannst die Mission auch für dich an einem ausgedachten Beispiel üben. Punkte
+                    gibt es für deine Reflexion, nie für einen Kontakt oder die Reaktion deines
+                    Kindes.
+                  </p>
+                </div>
+              )}
               <ReflectionField prompt={lesson.reflection} />
               <Actions>
                 <Button onClick={finish} loading={finishing}>
@@ -345,6 +366,12 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
               ))}
             </ul>
           </details>
+        )}
+        {science && (
+          <p className="small">
+            <Link href={`/knowledge/${lesson.id}`}>Mehr Wissen zu dieser Lektion</Link>: Aha,
+            Perspektivlabor, neue Übungsvariante und Quellen.
+          </p>
         )}
         {lesson.critical && (
           <p className={s.helpNote}>

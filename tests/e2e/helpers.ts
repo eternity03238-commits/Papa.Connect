@@ -50,7 +50,8 @@ export async function completeLesson62(
   await page.getByRole("button", { name: "Ich möchte weiter üben" }).click();
 
   await expect(page.getByRole("heading", { name: "Mitnehmen in den Alltag" })).toBeVisible();
-  if (opts.mission) await page.getByRole("checkbox", { name: /Mission übernehmen/ }).check();
+  // Lesson 62 carries a Science & Connection add-on: Wenn-dann-Mission with explicit modes.
+  if (opts.mission) await page.getByRole("radio", { name: "Ausprobieren" }).check();
   await page.getByRole("button", { name: "Lektion abschließen" }).click();
   await expect(page).toHaveURL(/\/lesson\/62\/finish\/?$/);
 }

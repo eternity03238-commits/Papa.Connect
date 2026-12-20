@@ -6,6 +6,7 @@ import type { LessonSummary } from "@/content/summaries";
 import { Button, ButtonLink, EmptyState, ProgressRing, useToast } from "@/components/ui";
 import { MAX_REVIEWS_PER_SESSION } from "@/lib/engine/planner";
 import { progressFor } from "@/lib/engine/progress";
+import { reviewCardFor } from "@/lib/engine/variation";
 import { XP } from "@/lib/engine/xp";
 import { useLearning } from "@/lib/progress/LearningProvider";
 import { ui } from "@/content/ui";
@@ -78,7 +79,10 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
 
   const lesson = byId.get(queue[position]!)!;
   const p = progressFor(progress, lesson.id);
-  const recall = lesson.recall[p.review?.cycle ? p.review.cycle % lesson.recall.length : 0]!;
+  // S07: deterministic rotation through the three recall cards and the new practice variant.
+  const card = reviewCardFor(p.review?.cycle ?? 0, lesson.recall.length, Boolean(lesson.variant));
+  const variant = card.kind === "variant" ? lesson.variant : null;
+  const recall = card.kind === "recall" ? lesson.recall[card.index]! : null;
 
   const grade = (g: "sure" | "unsure" | "skipped") => {
     if (p.review)
@@ -105,9 +109,16 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
 
       <article key={lesson.id} className={s.card} aria-labelledby={`card-${lesson.id}`}>
         <p className={s.from}>Aus „{lesson.title}“</p>
-        {lesson.recallStandalone ? (
+        {variant ? (
+          <>
+            <p className={s.from}>Neue Variante</p>
+            <h2 id={`card-${lesson.id}`} className={s.situation}>
+              <label htmlFor={answerId}>{variant.prompt}</label>
+            </h2>
+          </>
+        ) : lesson.recallStandalone ? (
           <h2 id={`card-${lesson.id}`} className={s.situation}>
-            <label htmlFor={answerId}>{recall.prompt}</label>
+            <label htmlFor={answerId}>{recall!.prompt}</label>
           </h2>
         ) : (
           <>
@@ -115,7 +126,7 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
               {lesson.transferScenario}
             </h2>
             <label htmlFor={answerId} className={s.prompt}>
-              {recall.prompt}
+              {recall!.prompt}
             </label>
           </>
         )}
@@ -129,7 +140,9 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
 
         {!revealed ? (
           <div className={s.actions}>
-            <Button onClick={() => setRevealed(true)}>Aufdecken</Button>
+            <Button onClick={() => setRevealed(true)}>
+              {variant ? "Beispiel ansehen" : "Aufdecken"}
+            </Button>
             <Button variant="ghost" onClick={() => grade("skipped")}>
               Überspringen
             </Button>
@@ -137,10 +150,16 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
         ) : (
           <>
             <div className={s.answer}>
-              {recall.answer ? (
+              {variant ? (
+                <>
+                  <p className={s.answerLabel}>Ein mögliches Beispiel</p>
+                  <p className={s.answerQuote}>„{variant.modelAnswer}“</p>
+                  <p className="muted small">Deine Worte dürfen anders klingen.</p>
+                </>
+              ) : recall!.answer ? (
                 <>
                   <p className={s.answerLabel}>Eine mögliche Antwort</p>
-                  <p className={s.answerText}>{recall.answer}</p>
+                  <p className={s.answerText}>{recall!.answer}</p>
                 </>
               ) : (
                 <>

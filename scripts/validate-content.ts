@@ -5,8 +5,8 @@ import { ui } from "../src/content/ui";
 import { safety } from "../src/content/safety";
 
 try {
-  const { lessons, worlds } = loadContent();
-  const findings = auditContent(lessons);
+  const { lessons, worlds, science } = loadContent();
+  const findings = [...auditContent(lessons), ...science.findings];
   const blockers = findings.filter((f) => f.severity === "blocker");
   const v2 = lessons.filter((l) => l.sourceFormat === 2).length;
 
@@ -18,6 +18,9 @@ try {
   );
   console.log(
     `✔ Schema gültig: ${lessons.length} Lektionen in ${worlds.length} Welten (v2: ${v2}, v1: ${lessons.length - v2})`,
+  );
+  console.log(
+    `✔ Science-Layer gültig: ${science.byLesson.size} Add-ons, ${science.sources.length} Quellen, ${science.relations} Zuordnungen, ${science.quick.length} Quick-Karten, ${science.scenes.length} Szenen, ${science.aiTestCount} KI-Sollfälle (alle needs_expert_review)`,
   );
   for (const f of findings) {
     const ids =

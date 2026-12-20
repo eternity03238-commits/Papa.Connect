@@ -1,0 +1,279 @@
+/* Science & Connection 2.0 – Quiet Confidence, existing tokens only (S10). */
+
+.card {
+  display: grid;
+  gap: var(--s-12);
+  padding: var(--s-16) var(--s-24);
+  border-radius: var(--r-20);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: var(--s-8);
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--accent-ink);
+}
+.kicker svg {
+  flex: none;
+}
+
+.ahaText {
+  font-size: var(--fs-20);
+  font-weight: 650;
+  line-height: 1.3;
+  max-width: 40ch;
+}
+
+.expand {
+  justify-self: start;
+  min-height: 44px;
+  padding: 0 var(--s-16);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: none;
+  color: var(--primary);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.expand:hover {
+  background: var(--surface-sunken);
+}
+
+.accordion summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: 650;
+  color: var(--primary);
+  cursor: pointer;
+}
+.accordion[open] > summary {
+  margin-bottom: var(--s-8);
+}
+.accordionBody {
+  display: grid;
+  gap: var(--s-12);
+}
+
+.note {
+  font-size: var(--fs-14);
+  color: var(--muted);
+}
+
+.sourceList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-12);
+}
+.source {
+  display: grid;
+  gap: var(--s-4);
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--surface-sunken);
+}
+.sourceMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4) var(--s-12);
+  font-size: var(--fs-14);
+  color: var(--muted);
+}
+.sourceCitation {
+  font-weight: 650;
+}
+.dl {
+  display: grid;
+  gap: var(--s-4);
+  margin: 0;
+}
+.dl dt {
+  font-size: var(--fs-14);
+  font-weight: 700;
+}
+.dl dd {
+  margin: 0 0 var(--s-4);
+}
+.relation {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* ------------------------------------------------------ perspective lab */
+.lab {
+  container-type: inline-size;
+}
+.labGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s-12);
+}
+@container (min-width: 560px) {
+  .labGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.labCol {
+  display: grid;
+  align-content: start;
+  gap: var(--s-8);
+  padding: var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--surface-sunken);
+  border-top: 3px solid var(--border);
+}
+.labCol[data-tone="helpful"] {
+  border-top-color: var(--primary);
+}
+.labCol[data-tone="unhelpful"] {
+  border-top-color: var(--danger);
+}
+.labHead {
+  display: flex;
+  align-items: center;
+  gap: var(--s-8);
+  font-weight: 700;
+}
+.labQuote {
+  font-weight: 600;
+}
+.labLabel {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------ mission */
+.mission {
+  display: grid;
+  gap: var(--s-16);
+  padding: var(--s-24);
+  border-radius: var(--r-28);
+  background: var(--surface);
+  border-left: 4px solid var(--accent);
+  box-shadow: var(--shadow-1);
+}
+.ifThen {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s-12);
+  container-type: inline-size;
+}
+@media (min-width: 720px) {
+  .ifThen {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.ifThenCard {
+  display: grid;
+  gap: var(--s-4);
+  padding: var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--surface-sunken);
+}
+.ifThenLabel {
+  font-size: var(--fs-14);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+.ifThenText {
+  font-weight: 650;
+  line-height: 1.35;
+}
+.modes {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-8);
+}
+.modes legend {
+  font-weight: 650;
+  margin-bottom: var(--s-8);
+}
+.mode {
+  display: flex;
+  align-items: center;
+  gap: var(--s-12);
+  min-height: 44px;
+  padding: 0 var(--s-16);
+  border: 1px solid var(--border);
+  border-radius: var(--r-12);
+  cursor: pointer;
+}
+.mode:has(input:checked) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.mode:has(input:focus-visible) {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+.mode input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary);
+  flex: none;
+}
+.safety {
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--danger-soft);
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------- practice */
+.textarea {
+  width: 100%;
+  min-height: 96px;
+  padding: var(--s-12);
+  border: 1px solid var(--border);
+  border-radius: var(--r-12);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  resize: vertical;
+}
+.textarea:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 1px;
+}
+.prompt {
+  font-weight: 650;
+  display: block;
+}
+.model {
+  padding: var(--s-12) var(--s-16);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--r-12);
+  background: var(--primary-soft);
+  font-weight: 600;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8) var(--s-12);
+  align-items: center;
+}
+.warning {
+  padding: var(--s-8) var(--s-12);
+  border-radius: var(--r-12);
+  background: var(--danger-soft);
+  font-size: var(--fs-14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .mission {
+    animation: none;
+  }
+}
