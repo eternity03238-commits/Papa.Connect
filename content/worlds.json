@@ -8,7 +8,7 @@
       "name": "Raum zum Wachsen",
       "criterion": "Du hast die zehn Lektionen bearbeitet und im Abschlusstraining Autonomie respektiert."
     },
-    "illustration_alt": "Ein Lichtpfad führt zu einem offenen Horizont."
+    "illustration_alt": "Ein goldener Lichtpfad führt zwischen geometrischen Hügeln zur aufgehenden Sonne."
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
       "name": "Offenes Ohr",
       "criterion": "Du hast die zehn Lektionen bearbeitet und aufmerksames Zuhören in der Challenge geübt."
     },
-    "illustration_alt": "Zwei ruhige Lichtwellen treffen sich in einem Kreis."
+    "illustration_alt": "Zwei Lichtwellen treffen sich in einem Kreis."
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
       "name": "Gesprächsfaden",
       "criterion": "Du hast die zehn Lektionen bearbeitet und einen Gesprächsfaden im Training fortgeführt."
     },
-    "illustration_alt": "Ein offenes Tor mit mehreren verbundenen Lichtpfaden."
+    "illustration_alt": "Ein offenes Tor verbindet mehrere Lichtpfade."
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
       "name": "Brücke über Distanz",
       "criterion": "Du hast die zehn Lektionen bearbeitet und eine respektvolle Kontaktaufnahme trainiert."
     },
-    "illustration_alt": "Eine leuchtende Brücke verbindet zwei Ufer."
+    "illustration_alt": "Eine leuchtende Bogenbrücke verbindet zwei Ufer."
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
       "name": "Sicherer Hafen",
       "criterion": "Du hast die zehn Lektionen bearbeitet und eine schwierige Gefühlsäußerung respektvoll beantwortet."
     },
-    "illustration_alt": "Ein geschützter Hafen mit warmem Licht."
+    "illustration_alt": "Ein Leuchtturm strahlt über einem geschützten Hafen."
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
       "name": "Stärkenblick",
       "criterion": "Du hast die zehn Lektionen bearbeitet und konkrete Anerkennung in mehreren Szenarien formuliert."
     },
-    "illustration_alt": "Ein geschliffener Lichtkristall mit mehreren Facetten."
+    "illustration_alt": "Ein Lichtkristall zeigt mehrere geometrische Facetten."
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
       "name": "Lernbegleitung",
       "criterion": "Du hast die zehn Lektionen bearbeitet und ein Notengespräch ohne Abwertung trainiert."
     },
-    "illustration_alt": "Ein gewundener Pfad steigt in sanften Stufen an."
+    "illustration_alt": "Ein Lichtpfad steigt über geometrische Stufen an."
   },
   {
     "id": 8,
@@ -96,7 +96,7 @@
       "name": "Verlässlicher Anker",
       "criterion": "Du hast die zehn Lektionen bearbeitet und eine kindzentrierte Patchwork-Situation trainiert."
     },
-    "illustration_alt": "Zwei Inseln mit eigenem Licht sind durch einen Weg verbunden."
+    "illustration_alt": "Zwei Inseln mit eigenem Licht sind durch eine Brücke verbunden."
   },
   {
     "id": 10,
@@ -107,6 +107,6 @@
       "name": "Verbindung fürs Leben",
       "criterion": "Du hast die zehn Lektionen bearbeitet und in einer kombinierten Challenge mehrere Kompetenzen angewandt."
     },
-    "illustration_alt": "Ein goldener Kompass über einem weiten Horizont."
+    "illustration_alt": "Ein goldener Kompass steht über einem weiten Horizont."
   }
 ]
