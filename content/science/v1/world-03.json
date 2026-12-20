@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "world": 3,
+  "lessons": [
+    {
+      "lesson_id": 21,
+      "base_version": 2,
+      "title": "Die Gut-Falle",
+      "world": 3,
+      "skill_tags": [
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Eine allgemeine Frage erzeugt nicht automatisch eine ausführliche Antwort.",
+      "theory": "Konkrete Erlebnisfragen können das Erinnern erleichtern, doch das Kind darf auch knapp antworten. Eine einzige passende Frage reicht als Versuch.",
+      "perspective": {
+        "unhelpful_option_id": "interrogate",
+        "helpful_option_id": "specific"
+      },
+      "practice_variant": {
+        "prompt": "Nach dem Sport hört man nur gut. Welche Frage öffnet einen Faden?",
+        "model_answer": "Gab es heute beim Training einen Moment, der dir Spaß gemacht hat?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn auf Wie war es nur gut kommt",
+        "action": "Eine Erlebniseinladung anbieten, dann nicht weiter bohren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche meiner Fragen klingen eher wie eine Pflicht?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 22,
+      "base_version": 2,
+      "title": "Offene und geschlossene Fragen",
+      "world": 3,
+      "skill_tags": [
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Offene und geschlossene Fragen haben verschiedene Aufgaben.",
+      "theory": "Eine geschlossene Frage ermöglicht eine schnelle Wahl, eine offene lädt zur eigenen Beschreibung ein. Die passende Form hängt von Situation und Gesprächsbereitschaft ab.",
+      "perspective": {
+        "unhelpful_option_id": "rapid",
+        "helpful_option_id": "open"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat ein neues Buch angefangen. Formuliere eine offene Frage.",
+        "model_answer": "Was gefällt dir bisher daran?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein neues Spiel erwähnt wird",
+        "action": "Eine offene Frage statt mehrerer Kontrollfragen stellen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann ist eine kurze Ja-Nein-Frage sogar passender?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 23,
+      "base_version": 2,
+      "title": "Fragen mit Erlebnisbezug",
+      "world": 3,
+      "skill_tags": [
+        "conversation",
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E13",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Konkrete Erinnerungsanker können einen Einstieg erleichtern.",
+      "theory": "Ein Ereignis, Gegenstand oder Moment ist leichter zu beschreiben als eine globale Tagesbilanz. Das ist eine plausible redaktionelle Ableitung aus Lern- und Gesprächsforschung, kein erprobtes Gesprächsrezept.",
+      "perspective": {
+        "unhelpful_option_id": "force",
+        "helpful_option_id": "anchor"
+      },
+      "practice_variant": {
+        "prompt": "Was fragst du nach einem regnerischen Ausflug?",
+        "model_answer": "Was ist euch beim Regen als Erstes eingefallen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn nichts Besonderes erzählt wird",
+        "action": "Nach einem einzigen konkreten Moment fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche konkreten Anknüpfungspunkte kenne ich tatsächlich?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 24,
+      "base_version": 2,
+      "title": "Was wäre, wenn?",
+      "world": 3,
+      "skill_tags": [
+        "conversation",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Ein spielerisches Gedankenexperiment kann Austausch ermöglichen.",
+      "theory": "Hypothetische Fragen geben dem Kind Gestaltungsspielraum. Sie sollen Spaß machen, nicht heimlich Fähigkeiten oder Einstellungen prüfen.",
+      "perspective": {
+        "unhelpful_option_id": "quiz",
+        "helpful_option_id": "play"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind langweilt sich im Zug. Was fragst du?",
+        "model_answer": "Wenn wir am nächsten Bahnhof irgendwas erfinden könnten, was wäre es?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn gerade Langeweile Thema ist",
+        "action": "Eine freiwillige fantasievolle Frage stellen und selbst eine Idee beisteuern.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Kann ich eine Antwort stehen lassen, selbst wenn sie absurd ist?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 25,
+      "base_version": 2,
+      "title": "Die Warum-Falle",
+      "world": 3,
+      "skill_tags": [
+        "conversation",
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Das Wort warum ist nicht grundsätzlich falsch, der Ton entscheidet mit.",
+      "theory": "Bei einem Fehler kann eine Warum-Frage wie eine Begründungspflicht wirken. Eine sachliche Frage nach Ablauf oder Unterstützung eröffnet Alternativen, ohne Verantwortung abzunehmen.",
+      "perspective": {
+        "unhelpful_option_id": "accuse",
+        "helpful_option_id": "neutral"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat das Arbeitsblatt nicht eingepackt. Was fragst du?",
+        "model_answer": "Was würde dir morgen beim Einpacken helfen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine Kleinigkeit vergessen wurde",
+        "action": "Nach dem Ablauf oder einer konkreten Hilfe fragen statt Schuld zu suchen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann suche ich eine Ursache und wann eine Rechtfertigung?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 26,
+      "base_version": 2,
+      "title": "Anknüpfen statt Themenwechsel",
+      "world": 3,
+      "skill_tags": [
+        "conversation",
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Das nächste Thema steckt oft schon in der letzten Antwort.",
+      "theory": "Anschlussfragen bleiben nahe am Interesse des Kindes. Ein schneller Wechsel zur Schule kann einen gerade begonnenen Gesprächsfaden beenden, auch wenn beide Themen berechtigt sind.",
+      "perspective": {
+        "unhelpful_option_id": "school",
+        "helpful_option_id": "follow"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat eine Fahrradpanne behoben. Welche Anschlussfrage passt?",
+        "model_answer": "Wie hast du herausgefunden, was kaputt war?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind von einem Erfolg erzählt",
+        "action": "Eine konkrete Einzelheit daraus aufgreifen, bevor ich ein anderes Thema beginne.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Themen bringe ich zu früh ins Gespräch?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 27,
+      "base_version": 2,
+      "title": "Erzähle auch von dir",
+      "world": 3,
+      "skill_tags": [
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Ein Gespräch ist kein Interview.",
+      "theory": "Eine kurze eigene Geschichte kann Wechselseitigkeit ermöglichen. Sie bleibt ein Angebot, nicht eine indirekte Belehrung oder ein Anlass für das Kind, Erwachsenenprobleme zu tragen.",
+      "perspective": {
+        "unhelpful_option_id": "defend",
+        "helpful_option_id": "share"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind fragt, warum du so viel wissen willst. Was sagst du?",
+        "model_answer": "Stimmt, ich habe viel gefragt. Bei mir gab es heute einen lustigen Moment, magst du ihn hören?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich drei Fragen hintereinander gestellt habe",
+        "action": "Eine kleine neutrale Alltagserfahrung erzählen und Raum für Reaktion lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Geschichten aus meinem Alltag kann ich unbelastet teilen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 28,
+      "base_version": 2,
+      "title": "Humor auf Augenhöhe",
+      "world": 3,
+      "skill_tags": [
+        "emotional_safety",
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E08",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Gemeinsames Lachen unterscheidet sich vom Lachen auf Kosten eines anderen.",
+      "theory": "Der Wunsch, einen Witz nicht weiterzuerzählen, ist eine Grenze. Auch wenn der Witz harmlos gemeint war, darf die andere Person entscheiden, ob sie darüber lachen möchte.",
+      "perspective": {
+        "unhelpful_option_id": "mock",
+        "helpful_option_id": "respect"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte keinen Spitznamen vor seinen Freunden hören. Was antwortest du?",
+        "model_answer": "Okay, ich lasse den Spitznamen weg.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Witz zurückgewiesen wird",
+        "action": "Aufhören und eine Bitte um Nichtweitergabe respektieren, soweit keine Schutzpflicht entgegensteht.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Kann ich Humor genießen, ohne jemanden zum Gegenstand zu machen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "critical_accessible"
+    },
+    {
+      "lesson_id": 29,
+      "base_version": 2,
+      "title": "Wenn er keine Lust hat",
+      "world": 3,
+      "skill_tags": [
+        "contact",
+        "development_autonomy",
+        "emotional_safety"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine Kontaktabsage ist keine automatische Beziehungsabsage.",
+      "theory": "Kontakt kann angeboten werden, aber ein Nein muss ohne Schuldzuweisung möglich bleiben. Ob eine Absage mit Müdigkeit oder anderen Gründen zusammenhängt, lässt sich nicht aus ihr allein ableiten.",
+      "perspective": {
+        "unhelpful_option_id": "guilt",
+        "helpful_option_id": "accept"
+      },
+      "practice_variant": {
+        "prompt": "Heute möchte das Kind keine Videonachricht senden. Wie reagierst du?",
+        "model_answer": "Alles klar, dann nicht heute.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein gewöhnliches Telefonat abgelehnt wird",
+        "action": "Das Nein akzeptieren und keine Ersatzleistung verlangen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Gedanken entstehen bei mir, wenn Kontakt ausfällt?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "critical_accessible"
+    },
+    {
+      "lesson_id": 30,
+      "base_version": 2,
+      "title": "Gesprächsabenteuer – Challenge",
+      "world": 3,
+      "skill_tags": [
+        "conversation",
+        "listening",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Ein guter Gesprächseinstieg muss keine Geschichte hervorbringen.",
+      "theory": "Ein Einstieg kann aus einer eigenen kurzen Beobachtung, einer Frage oder gemeinsamem Schweigen bestehen. Die Qualität lässt sich nicht an der Menge preisgegebener Informationen messen.",
+      "perspective": {
+        "unhelpful_option_id": "press",
+        "helpful_option_id": "choice"
+      },
+      "practice_variant": {
+        "prompt": "Der Anruf beginnt stockend. Formuliere ein Angebot.",
+        "model_answer": "Sollen wir kurz ein Rätsel machen, oder sprechen wir ein anderes Mal?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn jemand keine Erzählidee hat",
+        "action": "Eine von zwei lockeren Kontaktformen anbieten und Nein akzeptieren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ein schönes Gespräch aussehen, wenn wenig gesprochen wird?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}

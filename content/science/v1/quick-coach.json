@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "Q01",
+      "phase": "before",
+      "title": "Aufmerksamkeit",
+      "check": "Ich kann jetzt wirklich zuhören.",
+      "next": "Wenn nicht: eine passende Zeit anbieten.",
+      "say": "Was möchtest du mir heute zeigen oder erzählen?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q02",
+      "phase": "before",
+      "title": "Interesse",
+      "check": "Ich stelle eine anschlussfähige Frage statt einer Fragenserie.",
+      "next": "Eine Antwort abwarten, auch wenn sie kurz ist.",
+      "say": "Was war heute ein unerwarteter Moment?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q03",
+      "phase": "before",
+      "title": "Schule",
+      "check": "Ich muss nicht als Erstes nach Schule fragen.",
+      "next": "Frage nach Interessen, falls das Kind darüber sprechen mag.",
+      "say": "Womit hast du dich heute gern beschäftigt?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q04",
+      "phase": "before",
+      "title": "Autonomie",
+      "check": "Ich lasse Kamera und Gesprächsdauer freiwillig.",
+      "next": "Ein Nein ohne Rückrufpflicht akzeptieren.",
+      "say": "Passt es gerade, oder lieber ein anderes Mal?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q05",
+      "phase": "before",
+      "title": "Stärken",
+      "check": "Ich suche keine Gelegenheit, um Leistung zu bewerten.",
+      "next": "Nur eine echte beobachtete Handlung anerkennen.",
+      "say": "Was ist dir an deinem Projekt besonders wichtig?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q06",
+      "phase": "before",
+      "title": "Ruhe",
+      "check": "Ich nehme meine Stimmung wahr.",
+      "next": "Bei starker Anspannung nicht aus Pflicht telefonieren; bei Gefahr C04.",
+      "say": "Ich bin gerade etwas abgelenkt. Passt dir später besser?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q07",
+      "phase": "after",
+      "title": "Zuhören",
+      "check": "Habe ich wirklich aufgenommen, was erzählt wurde?",
+      "next": "Beim nächsten Gespräch ein Detail neutral aufgreifen, ohne private Notiz.",
+      "say": "Danke für die Korrektur, ich hatte das anders im Kopf.",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q08",
+      "phase": "after",
+      "title": "Ratschlag",
+      "check": "Habe ich nach gewünschter Hilfe gefragt?",
+      "next": "Einen ungefragten Rat beim nächsten Mal zunächst zurückhalten.",
+      "say": "Möchtest du Ideen oder soll ich einfach zuhören?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q09",
+      "phase": "after",
+      "title": "Emotion",
+      "check": "Habe ich Gefühle anerkannt, ohne sie zu unterstellen?",
+      "next": "Eine offene Frage zum Erleben üben.",
+      "say": "Wie war das für dich?",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q10",
+      "phase": "after",
+      "title": "Grenzen",
+      "check": "Habe ich den Abschied oder die Absage respektiert?",
+      "next": "Ein Gespräch künftig ohne letzte Kontrollfrage beenden.",
+      "say": "Alles klar, schön dich gehört zu haben.",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q11",
+      "phase": "after",
+      "title": "Reparatur",
+      "check": "Möchte ich etwas aus meinem Verhalten korrigieren?",
+      "next": "Nur eine konkrete eigene Handlung entschuldigen, keine Vergebung fordern.",
+      "say": "Das war nicht fair von mir. Tut mir leid.",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "Q12",
+      "phase": "after",
+      "title": "Fortsetzung",
+      "check": "Was möchte ich selbst weiter üben?",
+      "next": "Eine kleine fiktive oder freiwillige Mission wählen.",
+      "say": "Wenn ich wieder abgelenkt bin, biete ich eine neue Zeit an.",
+      "optional": true,
+      "persist": false,
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

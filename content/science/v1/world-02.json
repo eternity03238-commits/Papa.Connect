@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "world": 2,
+  "lessons": [
+    {
+      "lesson_id": 11,
+      "base_version": 2,
+      "title": "Zuhören statt antworten",
+      "world": 2,
+      "skill_tags": [
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Zuhören beginnt vor der eigenen Antwort.",
+      "theory": "Eine Geschichte kann ihren Sinn erst im Verlauf entfalten. Wer vorschnell ergänzt, erhält womöglich weniger Informationen und kann irrelevanten Rat geben.",
+      "perspective": {
+        "unhelpful_option_id": "judgment",
+        "helpful_option_id": "listen"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind berichtet über Streit im Bus. Was fragst du, nachdem es fertig ist?",
+        "model_answer": "Was ist danach passiert?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine Geschichte beginnt",
+        "action": "Bis zu einer natürlichen Pause warten und einen gehörten Punkt aufgreifen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann suche ich beim Zuhören bereits nach meiner Antwort?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 12,
+      "base_version": 2,
+      "title": "Multitasking-Falle",
+      "world": 2,
+      "skill_tags": [
+        "listening",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Aufmerksamkeit ist auch über Distanz wahrnehmbar.",
+      "theory": "Gleichzeitige Beschäftigungen können den Gesprächsfaden erschweren. Es ist respektvoller, eine Unterbrechung anzukündigen oder eine andere Zeit anzubieten als Aufmerksamkeit vorzutäuschen.",
+      "perspective": {
+        "unhelpful_option_id": "pretend",
+        "helpful_option_id": "focus"
+      },
+      "practice_variant": {
+        "prompt": "Während eines Telefonats klappert Geschirr. Das Kind fragt nach. Was sagst du?",
+        "model_answer": "Ich räume gerade auf und war abgelenkt. Einen Moment, dann bin ich bei dir.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich während eines Anrufs eine andere Aufgabe bemerke",
+        "action": "Sie beenden oder das Unterbrechen ehrlich ansprechen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Tätigkeit unterbricht meine Aufmerksamkeit am häufigsten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 13,
+      "base_version": 2,
+      "title": "Drei Sekunden Stille",
+      "world": 2,
+      "skill_tags": [
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Eine Pause ist keine Einladung zur nächsten Frage.",
+      "theory": "Manche Menschen benötigen Zeit, um Worte zu finden. Ein kurzes Warten oder ein freundliches Ende ist oft passender als das Füllen jeder Lücke. Drei Sekunden sind eine Übung, kein Forschungswert.",
+      "perspective": {
+        "unhelpful_option_id": "fill",
+        "helpful_option_id": "pause"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sucht auf die Frage nach einem Erlebnis nach Worten. Was machst du?",
+        "model_answer": "Ich warte; wenn nichts kommt, sage ich, wir können später darüber reden.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine Antwort stockt",
+        "action": "Eine ruhige Pause zulassen und nicht sofort nachfragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Was macht Schweigen für mich unangenehm?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 14,
+      "base_version": 2,
+      "title": "Was wurde wirklich gesagt?",
+      "world": 2,
+      "skill_tags": [
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Beobachtung und Schlussfolgerung gehören getrennt.",
+      "theory": "Eine sachliche Rückfrage klärt, ob ich eine Information verstanden habe. Vermutungen über Absichten oder Beziehungen sind keine gehörten Fakten.",
+      "perspective": {
+        "unhelpful_option_id": "invent",
+        "helpful_option_id": "facts"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt erst Bus, dann Training. Wie prüfst du eine unklare Reihenfolge?",
+        "model_answer": "Warst du zuerst beim Training oder im Bus? Ich habe das nicht ganz mitbekommen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich mehrere Details höre",
+        "action": "Ein relevantes Detail neutral wiedergeben und korrigieren lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Details ergänze ich manchmal aus Gewohnheit?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 15,
+      "base_version": 2,
+      "title": "Spiegeln statt interpretieren",
+      "world": 2,
+      "skill_tags": [
+        "listening",
+        "emotional_safety"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Spiegeln zeigt, was angekommen ist, ohne die Deutung festzulegen.",
+      "theory": "Eine vorsichtige Paraphrase gibt dem Gegenüber Raum, das Gehörte zu präzisieren. Sie unterscheidet sich von einem Urteil über Lehrer oder Mitschüler.",
+      "perspective": {
+        "unhelpful_option_id": "mindread",
+        "helpful_option_id": "mirror"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, die Sitzordnung sei blöd. Was könnte ein Spiegel sein?",
+        "model_answer": "Du hättest lieber woanders gesessen, stimmt das?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind einen Vorfall bewertet",
+        "action": "Die Aussage in eigenen Worten zurückgeben, ohne Schuld zu verteilen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ich Verständnis zeigen, ohne automatisch derselben Meinung zu sein?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 16,
+      "base_version": 2,
+      "title": "Emotionen wahrnehmen",
+      "world": 2,
+      "skill_tags": [
+        "emotional_safety",
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Gefühle vorsichtig ansprechen statt festlegen.",
+      "theory": "Emotionscoaching bedeutet, Erleben zu erkunden und ernst zu nehmen. Tonfall oder Wartezeit erlauben jedoch keine sichere Aussage darüber, was jemand empfindet.",
+      "perspective": {
+        "unhelpful_option_id": "label",
+        "helpful_option_id": "ask"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat lange auf eine Rückmeldung gewartet. Was fragst du?",
+        "model_answer": "Wie war das Warten für dich?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Ereignis emotional klingt",
+        "action": "Eine offene Frage zum Erleben stellen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Gefühle nehme ich bei anderen vorschnell an?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 17,
+      "base_version": 2,
+      "title": "Nicht immer eine Lösung",
+      "world": 2,
+      "skill_tags": [
+        "listening",
+        "emotional_safety"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Hilfe ist nicht in jedem Moment gleich hilfreich.",
+      "theory": "Eine Lösung kann wertvoll sein, sobald Unterstützung erwünscht oder notwendig ist. Zunächst zuzuhören kann Klärung ermöglichen, ohne das Problem zu übernehmen.",
+      "perspective": {
+        "unhelpful_option_id": "fix",
+        "helpful_option_id": "listen"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind wurde beim Gruppenprojekt übergangen. Was fragst du?",
+        "model_answer": "Soll ich dir einfach zuhören oder möchtest du Ideen sammeln?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine Alltagsenttäuschung erzählt wird",
+        "action": "Nachfragen, ob Zuhören oder gemeinsames Überlegen gewünscht ist.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Was spüre ich, wenn ich ein Problem nicht sofort lösen kann?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 18,
+      "base_version": 2,
+      "title": "Erinnern ohne Verdrehen",
+      "world": 2,
+      "skill_tags": [
+        "listening",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine Korrektur ist eine Gelegenheit, die gemeinsame Wirklichkeit zu klären.",
+      "theory": "Eigene Erinnerungen können fehlerhaft sein. Bei unwichtigen Details ist Anerkennen der Korrektur oft sinnvoller als ein Streit; wesentliche Fakten lassen sich neutral verifizieren.",
+      "perspective": {
+        "unhelpful_option_id": "argue",
+        "helpful_option_id": "admit"
+      },
+      "practice_variant": {
+        "prompt": "Du verwechselst zwei Ausflüge. Wie reagierst du?",
+        "model_answer": "Stimmt, das hatte ich durcheinandergebracht. Erzähl weiter.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Name korrigiert wird",
+        "action": "Danke sagen und die Geschichte fortsetzen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Warum fällt mir ein Irrtum gelegentlich schwer?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 19,
+      "base_version": 2,
+      "title": "Unterbrechen erkennen",
+      "world": 2,
+      "skill_tags": [
+        "listening",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine Unterbrechung lässt sich im Gespräch reparieren.",
+      "theory": "Das Eingestehen eines konkreten Verhaltens eröffnet die Möglichkeit, den Gesprächsfaden zurückzugeben. Die Entschuldigung braucht keine Gegenleistung.",
+      "perspective": {
+        "unhelpful_option_id": "excuse",
+        "helpful_option_id": "repair"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, lass mich fertig erzählen. Was sagst du?",
+        "model_answer": "Du hast recht, ich bin dir ins Wort gefallen. Weiter bitte.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich ins Wort falle",
+        "action": "Stoppen, den Fehler benennen und die andere Person ausreden lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann unterbreche ich am häufigsten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 20,
+      "base_version": 2,
+      "title": "Zuhör-Labor – Challenge",
+      "world": 2,
+      "skill_tags": [
+        "listening",
+        "contact",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Verfügbarkeit ist hilfreicher als vorgetäuschte Aufmerksamkeit.",
+      "theory": "Ein ehrlicher Neustart kombiniert Verantwortung für die Ablenkung, Wahl einer passenden Zeit und echtes Interesse. Ein Kind muss das Gespräch danach nicht fortsetzen.",
+      "perspective": {
+        "unhelpful_option_id": "deny",
+        "helpful_option_id": "choose"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind wollte etwas zeigen, du musst aber arbeiten. Wie reparierst du den Moment?",
+        "model_answer": "Ich kann gerade nicht gut zuhören. Wollen wir heute Abend schauen, oder passt dir etwas anderes?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich beim Zuhören nicht verfügbar bin",
+        "action": "Meine Ablenkung benennen und eine spätere Gelegenheit anbieten.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ich eine Unterbrechung ankündigen, statt sie zu verstecken?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}

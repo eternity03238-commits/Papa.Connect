@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "world": 1,
+  "lessons": [
+    {
+      "lesson_id": 1,
+      "base_version": 2,
+      "title": "Kein kleines Kind mehr",
+      "world": 1,
+      "skill_tags": [
+        "development_autonomy",
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Zutrauen heißt nicht, Verantwortung abzugeben.",
+      "theory": "Kinder übernehmen Entscheidungen schrittweise. Ein konkreter Sicherheitsrahmen und freiwillige Hilfe lassen Übungsraum, ohne Aufsicht zu vernachlässigen.",
+      "perspective": {
+        "unhelpful_option_id": "takeover",
+        "helpful_option_id": "trust"
+      },
+      "practice_variant": {
+        "prompt": "Beim Backen will das Kind selbst dekorieren. Wie reagierst du?",
+        "model_answer": "Die heißen Bleche übernehme ich, das Dekorieren entscheidest du.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Beim nächsten eigenständigen Packen",
+        "action": "Nur notwendige Dinge nennen und das Kind den Rest entscheiden lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wo verwechsle ich Schnelligkeit mit notwendiger Hilfe?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 2,
+      "base_version": 2,
+      "title": "Intelligenz ist nicht Reife",
+      "world": 1,
+      "skill_tags": [
+        "development_autonomy",
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine gute Matheleistung sagt wenig über die Fähigkeit, den Schulalltag zu organisieren.",
+      "theory": "Planung, Aufmerksamkeit und fachliches Wissen sind unterschiedliche Anforderungen. Ein vergessener Gegenstand ist keine Aussage über Intelligenz oder Charakter.",
+      "perspective": {
+        "unhelpful_option_id": "shame",
+        "helpful_option_id": "strategy"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind kennt den Weg, vergisst aber die Buskarte. Was wäre hilfreich?",
+        "model_answer": "Wollen wir einen festen Platz für die Karte finden?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn etwas vergessen wurde",
+        "action": "Eine kleine organisatorische Hilfe anbieten, bevor ich über Motivation urteile.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Fähigkeit setze ich voraus, nur weil etwas anderes gut klappt?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 3,
+      "base_version": 2,
+      "title": "Der Wechsel aufs Gymnasium",
+      "world": 1,
+      "skill_tags": [
+        "development_autonomy",
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Schulwechsel verändert mehr als nur den Stundenplan.",
+      "theory": "Neue Räume, Beziehungen und Regeln können gleichzeitig Aufmerksamkeit beanspruchen. Die Erfahrung des Kindes ist wichtiger als meine Erinnerung an die eigene Schulzeit.",
+      "perspective": {
+        "unhelpful_option_id": "dismiss",
+        "helpful_option_id": "explore"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat den Fachraum nicht gefunden. Frage nach dem Erleben.",
+        "model_answer": "Wie hast du dich dann zurechtgefunden?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn der Schultag unübersichtlich war",
+        "action": "Ein Detail erfragen und keine Bewertung anschließen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Was habe ich an einer neuen Umgebung selbst als anstrengend erlebt?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 4,
+      "base_version": 2,
+      "title": "Freunde werden wichtiger",
+      "world": 1,
+      "skill_tags": [
+        "development_autonomy",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Freundschaften und Elternbeziehung müssen nicht konkurrieren.",
+      "theory": "Mit zunehmender Selbstständigkeit können gleichaltrige Beziehungen wichtiger werden. Interesse an gemeinsamen Plänen bleibt möglich, ohne einen Loyalitätsbeweis einzufordern.",
+      "perspective": {
+        "unhelpful_option_id": "compete",
+        "helpful_option_id": "plan"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind will zum Sportfest statt gemeinsam Eis essen. Wie antwortest du?",
+        "model_answer": "Das klingt dir wichtig. Lass uns schauen, wie wir das organisieren können.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Freundetreffen am Besuchstag ansteht",
+        "action": "Den Wunsch ernst nehmen und die Planung mit den beteiligten Erwachsenen klären.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Was löst es in mir aus, wenn eine andere Verabredung Priorität hat?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 5,
+      "base_version": 2,
+      "title": "Freiheit und Unterstützung",
+      "world": 1,
+      "skill_tags": [
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Mitbestimmung ist auch innerhalb klarer Grenzen möglich.",
+      "theory": "Die Entscheidung über Geschmack unterscheidet sich von notwendigen Schutzanforderungen. Erkläre den Grund einer Grenze und ermögliche Wahl innerhalb des Rahmens.",
+      "perspective": {
+        "unhelpful_option_id": "dictate",
+        "helpful_option_id": "boundary"
+      },
+      "practice_variant": {
+        "prompt": "Es ist kalt, das Kind möchte den Lieblingspulli tragen. Wie setzt du den Rahmen?",
+        "model_answer": "Heute brauchen wir etwas Warmes. Welche Jacke passt für dich dazu?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn wir uns über Kleidung uneinig sind",
+        "action": "Eine konkrete Wetteranforderung nennen und die Auswahl offenlassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche meiner Regeln beruhen eher auf Geschmack als auf Bedarf?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 6,
+      "base_version": 2,
+      "title": "Warum das Kind wenig erzählt",
+      "world": 1,
+      "skill_tags": [
+        "conversation",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Wenig erzählen ist nicht dasselbe wie wenig Vertrauen.",
+      "theory": "Knappe Antworten können viele Gründe haben. Interesse zeigt sich auch darin, dass Gesprächsangebote nicht mit einer Auskunftspflicht verbunden werden.",
+      "perspective": {
+        "unhelpful_option_id": "accuse",
+        "helpful_option_id": "allow"
+      },
+      "practice_variant": {
+        "prompt": "Auf die Frage nach dem Wochenende kommt nur okay. Was sagst du?",
+        "model_answer": "Willst du mir ein Highlight erzählen oder lieber später quatschen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn nur ein Wort zurückkommt",
+        "action": "Eine konkrete Einladung machen und danach Raum lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie reagiere ich innerlich auf Stille?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 7,
+      "base_version": 2,
+      "title": "Die Interessen des Kindes",
+      "world": 1,
+      "skill_tags": [
+        "conversation",
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Hobby ist eine Gelegenheit, die Perspektive des Kindes kennenzulernen.",
+      "theory": "Interesse braucht kein Expertenwissen. Lass dir zeigen, was dem Kind daran gefällt, ohne daraus sofort eine Leistungsprüfung zu machen.",
+      "perspective": {
+        "unhelpful_option_id": "dismiss",
+        "helpful_option_id": "interest"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind erklärt ein Kartenspiel, das du nicht kennst. Wie bleibst du neugierig?",
+        "model_answer": "Welche Karte findest du am spannendsten und warum?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Projekt erwähnt wird",
+        "action": "Nach einer selbst gewählten Einzelheit fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Bei welchem Hobby möchte ich lieber beraten als zuhören?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 8,
+      "base_version": 2,
+      "title": "Unsichtbare Unsicherheit",
+      "world": 1,
+      "skill_tags": [
+        "emotional_safety",
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E08",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Hinter einem scheinbar gleichgültigen Satz können unterschiedliche Gefühle stehen.",
+      "theory": "Unsicherheit ist eine Möglichkeit, keine sichere Deutung. Eine offene Nachfrage kann Raum eröffnen, während eine Festlegung das Erleben überschreiben kann.",
+      "perspective": {
+        "unhelpful_option_id": "declare",
+        "helpful_option_id": "open"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, es sei egal, dass die Einladung ausblieb. Wie antwortest du?",
+        "model_answer": "Okay. Wenn es dich doch beschäftigt, bin ich da.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind scheinbar gleichgültig wirkt",
+        "action": "Eine vorsichtige Einladung machen, ohne ein Gefühl zu behaupten.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie schnell erkläre ich mir, warum jemand etwas sagt?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 9,
+      "base_version": 2,
+      "title": "Absicht und Wirkung",
+      "world": 1,
+      "skill_tags": [
+        "conversation",
+        "emotional_safety"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Absicht und Wirkung sind zwei verschiedene Informationen.",
+      "theory": "Eine Empfehlung kann aus Fürsorge entstehen und zugleich unerwünschten Druck vermitteln. Die Rückmeldung des Gegenübers ist ein Anlass zur Anpassung, nicht zum Beweis guter Absichten.",
+      "perspective": {
+        "unhelpful_option_id": "defend",
+        "helpful_option_id": "curious"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, ich wollte es nur erzählen. Was antwortest du?",
+        "model_answer": "Danke für den Hinweis. Ich höre jetzt einfach zu.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn mein Rat zurückgewiesen wird",
+        "action": "Erst den Einwand anerkennen und kurz fragen, welche Unterstützung erwünscht war.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche gute Absicht verteidige ich manchmal statt auf die Wirkung zu achten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 10,
+      "base_version": 2,
+      "title": "Die Welt mit elf – Challenge",
+      "world": 1,
+      "skill_tags": [
+        "development_autonomy",
+        "listening",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Nähe kann durch Respekt vor Eigenständigkeit entstehen.",
+      "theory": "Ein herausfordernder Schultag und Freizeitwünsche können gleichzeitig vorkommen. Eine gute Antwort lässt beide Themen nebeneinander bestehen und vermeidet ein Pflichtgespräch.",
+      "perspective": {
+        "unhelpful_option_id": "pressure",
+        "helpful_option_id": "combine"
+      },
+      "practice_variant": {
+        "prompt": "Nach einem langen Tag möchte das Kind zum Freund, nicht reden. Wie beendest du das Gespräch?",
+        "model_answer": "Klingt nach einem langen Tag. Viel Spaß, wir können später sprechen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn Schule und Freizeit im selben Gespräch auftauchen",
+        "action": "Eine Frage anbieten und anschließend einen Freizeitwunsch respektieren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Woran merke ich, ob meine Kontaktidee gerade zum Kind passt?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}

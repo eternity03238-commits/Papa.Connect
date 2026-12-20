@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "review_status": "needs_expert_review",
+  "sources": [
+    {
+      "id": "E01",
+      "citation": "National Academies of Sciences, Engineering, and Medicine (2019): The Promise of Adolescence",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545481/",
+      "design": "expert_synthesis",
+      "population": "Adoleszenz, breite Altersgruppe",
+      "finding": "Adoleszenz ist eine Entwicklungsphase mit zunehmender Eigenständigkeit, Identitätsentwicklung und neuen sozialen Beziehungen.",
+      "limits": "Kein fixes Alter für einzelne Fähigkeiten; keine Erklärung individueller Symptome.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E02",
+      "citation": "Vasquez et al. (2016): Parent Autonomy Support, Academic Achievement, and Psychosocial Functioning",
+      "url": "https://doi.org/10.1007/s10648-015-9329-z",
+      "design": "meta_analysis",
+      "population": "36 Studien, Kinder und Jugendliche",
+      "finding": "Autonomieunterstützung hängt mit Motivation, Kompetenzwahrnehmung, Wohlbefinden und schulischen Ergebnissen zusammen.",
+      "limits": "Überwiegend Zusammenhänge; keine Garantie für Noten oder Wirkung einzelner Sätze.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E03",
+      "citation": "Bradshaw et al. (2025): Disentangling autonomy-supportive and psychologically controlling parenting",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39052356/",
+      "design": "meta_analysis",
+      "population": "238 Stichproben, kulturübergreifend",
+      "finding": "Autonomieunterstützung und psychologische Kontrolle zeigen unterschiedliche Zusammenhänge mit Wohlbefinden und Belastung.",
+      "limits": "Keine individuelle Prognose; Autonomie bedeutet nicht fehlende Grenzen.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E04",
+      "citation": "Zapf et al. (2024): A systematic review of the association between parent-child communication and adolescent mental health",
+      "url": "https://doi.org/10.1002/jcv2.12205",
+      "design": "systematic_review",
+      "population": "37 Studien; von Jugendlichen bewertete Kommunikation",
+      "finding": "Kommunikationsqualität und psychisches Wohlbefinden sind miteinander verknüpft.",
+      "limits": "Meist keine Kausalbelege; spezifische Gesprächstechniken wurden nicht einzeln validiert.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E05",
+      "citation": "Adamsons & Johnson (2013): An updated and expanded meta-analysis of nonresident fathering and child well-being",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23978321/",
+      "design": "meta_analysis",
+      "population": "52 Studien; getrennt lebende Väter",
+      "finding": "Positive Formen väterlicher Beteiligung zeigten kleine Zusammenhänge mit Wohlbefinden; reine Kontaktmenge nicht.",
+      "limits": "Kein Beleg optimaler Kontaktfrequenz, digitaler Gesprächsform oder bestimmter Besuchsregel.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E06",
+      "citation": "Havighurst, Kehoe & Harley (2015): Tuning in to teens: Improving parental responses to anger and reducing youth externalizing behavior problems",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26005933/",
+      "design": "randomized_program_trial",
+      "population": "Eltern und Heranwachsende am Schulübergang",
+      "finding": "Das mehrteilige Programm untersucht und trainiert elterlichen Umgang mit Emotionen, insbesondere Wut.",
+      "limits": "Programmbezogene Evidenz, keine Wirksamkeitsprüfung der hier entworfenen Einzelübungen.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E07",
+      "citation": "Pinquart (2017): Associations of parenting dimensions and styles with externalizing problems of children and adolescents",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28459276/",
+      "design": "meta_analysis",
+      "population": "1.435 Studien; Kinder und Jugendliche",
+      "finding": "Wärme, angemessene Verhaltensorientierung und Autonomie zeigen kleine günstige, harte bzw. psychologische Kontrolle ungünstige Zusammenhänge.",
+      "limits": "Teils bidirektional; keine Diagnose und keine Erfolgsversprechen.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E08",
+      "citation": "Pinquart (2017): Associations of Parenting Dimensions and Styles with Internalizing Symptoms in Children and Adolescents",
+      "url": "https://doi.org/10.1080/01494929.2016.1247761",
+      "design": "meta_analysis",
+      "population": "1.015 Studien; Kinder und Jugendliche",
+      "finding": "Erziehungsmerkmale zeigen kleine Zusammenhänge mit internalisierenden Symptomen; Wärme und psychologische Kontrolle auch wechselseitig.",
+      "limits": "Keine Vorhersage einzelner Angstreaktionen; keine Therapieanleitung.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E09",
+      "citation": "Hattie & Timperley (2007): The Power of Feedback",
+      "url": "https://doi.org/10.3102/003465430298487",
+      "design": "research_review",
+      "population": "Pädagogisches Feedback, schulischer Kontext",
+      "finding": "Rückmeldungen zu Aufgabe, Strategie und Selbstregulation können lernrelevanter sein als globale Personenurteile.",
+      "limits": "Übertragung auf Familienkommunikation indirekt; Anerkennung und Zuneigung sind nicht bloß Lernfeedback.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E10",
+      "citation": "Mueller & Dweck (1998): Praise for intelligence can undermine children's motivation and performance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9686450/",
+      "design": "experimental_studies",
+      "population": "Sechs Untersuchungen; unter anderem Fünftklässler",
+      "finding": "In Aufgabenexperimenten war Intelligenzlob gegenüber Anstrengungslob mit weniger günstigen Reaktionen auf Misserfolg verbunden.",
+      "limits": "Keine Regel, immer Anstrengung zu loben; nicht alle Lobsituationen generalisierbar.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E11",
+      "citation": "Robichaud et al. (2025): Should parents apologize to their adolescents to mend their parent–adolescent relationship?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40235069/",
+      "design": "multi_method_study",
+      "population": "288 Jugendliche; drei Untersuchungsphasen",
+      "finding": "Verletztenorientierte Entschuldigungen schnitten gegenüber defensiven oder fehlenden günstiger ab.",
+      "limits": "Keine Verpflichtung zu Vergebung; keine Einzelgarantie für Vertrauen oder Sicherheit.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E12",
+      "citation": "van Dijk et al. (2020): A meta-analysis on interparental conflict, parenting, and child adjustment in divorced families",
+      "url": "https://doi.org/10.1016/j.cpr.2020.101861",
+      "design": "meta_analysis",
+      "population": "Trennungsfamilien; 115 Stichproben",
+      "finding": "Elternkonflikte, Erziehungsverhalten und Anpassung der Kinder stehen in kleinen Zusammenhängen; Rollenvermischung ist relevant.",
+      "limits": "Kein individueller Sorgerechtsrat; Sicherheit und bestehende Schutzregelungen haben Vorrang.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E13",
+      "citation": "Dunlosky et al. (2013): Improving Students' Learning With Effective Learning Techniques",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+      "design": "research_review",
+      "population": "Lernende; diverse Lernaufgaben",
+      "finding": "Aktives Abrufen und verteiltes Üben sind breit gestützte Lerntechniken.",
+      "limits": "Kein direkter Beleg für Veränderung elterlicher Kommunikation.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E14",
+      "citation": "Cepeda et al. (2006): Distributed practice in verbal recall tasks",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+      "design": "meta_analysis",
+      "population": "317 Experimente; verbale Erinnerungsaufgaben",
+      "finding": "Die günstige Verteilung von Lernzeit hängt auch vom gewünschten Behaltenszeitraum ab.",
+      "limits": "Keine universell optimalen App-Intervalle.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E15",
+      "citation": "Yang et al. (2021): Testing (quizzing) boosts classroom learning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33683913/",
+      "design": "meta_analysis",
+      "population": "222 Studien; 48.478 Lernende im Unterricht",
+      "finding": "Abrufübungen können schulische Lernleistungen fördern; Feedback und Aufgabenformat beeinflussen die Wirkung.",
+      "limits": "Keine Evaluation von Elterncoaching oder realem Verhalten.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E16",
+      "citation": "Gollwitzer & Sheeran (2006): Implementation Intentions and Goal Achievement",
+      "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+      "design": "meta_analysis",
+      "population": "94 unabhängige Tests; verschiedene Ziele",
+      "finding": "Konkrete Wenn-dann-Pläne können Zielumsetzung unterstützen.",
+      "limits": "Nicht alle Pläne sind hilfreich, kein Beleg für die Wirksamkeit einer bestimmten Elternmission.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E17",
+      "citation": "Kaminski et al. (2008): A meta-analytic review of components associated with parent training program effectiveness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18205039/",
+      "design": "component_meta_analysis",
+      "population": "77 Evaluationen; Kinder 0–7 Jahre",
+      "finding": "Positive Interaktionen, emotionale Kommunikation und praktische Übung waren mit größeren Programmeffekten verbunden.",
+      "limits": "Jüngere Altersgruppe; Komponentenbeziehungen nicht zwingend kausal, keine direkte Übertragung.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E18",
+      "citation": "Spencer, Topham & King (2020): Do online parenting programs create change?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31697102/",
+      "design": "meta_analysis",
+      "population": "Online-Elternprogramme, heterogene Gruppen",
+      "finding": "Untersucht Veränderungen durch digitale Elterntrainings.",
+      "limits": "Andere Programme und Populationen; keine Evaluation von Papa Connect.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E19",
+      "citation": "England-Mason et al. (2023): Emotion socialization parenting interventions targeting emotional competence in young children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36706555/",
+      "design": "meta_analysis",
+      "population": "15 randomisierte Studien; Kinder 18 Monate bis 6 Jahre 11 Monate",
+      "finding": "Emotionsbezogene Elterninterventionen zeigten günstige Effekte auf elterliche Praxis und emotionale Kompetenz.",
+      "limits": "Vorschulalter; für 10–13 nur indirekter Hintergrund, nicht als Hauptbeleg nutzen.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E20",
+      "citation": "Norwegian Institute of Public Health (2019): Digital interventions for parenting support",
+      "url": "https://www.fhi.no/en/publ/2019/Digital-interventions-for-parenting-support/",
+      "design": "systematic_review",
+      "population": "30 Wirkungsstudien; verschiedene Altersgruppen",
+      "finding": "Digitale Elternangebote zeigten Hinweise auf Veränderungen elterlicher Praxis.",
+      "limits": "Unterschiedliche Formate, häufig belastete Familien; keine App-spezifische Wirkungsaussage.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E21",
+      "citation": "UNICEF: 11 tips for communicating with your teen",
+      "url": "https://www.unicef.org/eca/11-tips-communicating-your-teen",
+      "design": "practice_guidance",
+      "population": "Eltern von Jugendlichen",
+      "finding": "Praxisorientierung für respektvolle, zugewandte Kommunikation.",
+      "limits": "Empfehlung, keine Primärstudie; konkrete Formulierungen sind redaktionell.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E22",
+      "citation": "CDC: Tips for Encouraging Independence",
+      "url": "https://www.cdc.gov/parenting-teens/tips-encouraging-independence/",
+      "design": "practice_guidance",
+      "population": "Eltern von Jugendlichen",
+      "finding": "Altersgerechte Eigenständigkeit und Orientierung unterstützen.",
+      "limits": "Empfehlung, keine Prüfung der konkreten Übung.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "E23",
+      "citation": "Gunderson et al. (2013): Parent Praise to 1–3 Year-Olds Predicts Children’s Motivational Frameworks 5 Years Later",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3655123/",
+      "design": "longitudinal_observational",
+      "population": "Lob im Kleinkindalter, spätere Motivation",
+      "finding": "Frühe prozessbezogene Anerkennung war mit späteren motivationalen Vorstellungen verbunden.",
+      "limits": "Beobachtungsstudie, jüngere Ausgangsgruppe; keine Kausalität oder Übertragung auf alle Situationen.",
+      "verification": "bibliographic_and_summary_review",
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

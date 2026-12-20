@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "world": 10,
+  "lessons": [
+    {
+      "lesson_id": 91,
+      "base_version": 2,
+      "title": "Mein Vater-Leitbild",
+      "world": 10,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Ein Leitbild wird durch konkrete Entscheidungen sichtbar.",
+      "theory": "Breite Werte wie Respekt sind eine Orientierung. Eine spezifische Wenn-dann-Regel hilft, einen Wert in einer passenden Alltagssituation umzusetzen. Sie ist kein Maß für den Wert als Person.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Wie machst du aus Ich möchte aufmerksam sein einen Plan?",
+        "model_answer": "Wenn das Telefon klingelt und ich arbeite, biete ich einen passenden Zeitpunkt an, statt nebenbei zuzuhören.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich eine neue Woche plane",
+        "action": "Einen Wert und eine dazu passende kleine Handlung auswählen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welcher Wert soll in meiner nächsten kleinen Handlung sichtbar werden?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 92,
+      "base_version": 2,
+      "title": "Erinnerungen schaffen",
+      "world": 10,
+      "skill_tags": [
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Gemeinsame Erinnerungen sind Einladungen, keine Beweise.",
+      "theory": "Ein geteiltes Erlebnis kann einen Gesprächsfaden öffnen. Das Kind darf es anders erinnern und auch kein Interesse an einer Wiederholung haben.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ihr erinnert ein Spiel unterschiedlich. Was sagst du?",
+        "model_answer": "Ich hab es anders in Erinnerung. Wie war es denn für dich?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine gemeinsame Erinnerung auftaucht",
+        "action": "Die eigene Erinnerung als solche erzählen und die andere Version gelten lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Erinnerungen teilen wir gern, ohne daraus Erwartungen zu machen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 93,
+      "base_version": 2,
+      "title": "Versprechen und Verlässlichkeit",
+      "world": 10,
+      "skill_tags": [
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Eine kleinere verlässliche Zusage ist sinnvoller als ein unrealistisches Versprechen.",
+      "theory": "Ein konkreter Plan kann die Umsetzung erleichtern. Bei unsicherer Zeit gehört eine ehrliche Alternative dazu; keine App kann die Durchführung im Alltag garantieren.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Du weißt nicht, ob dein Termin morgen pünktlich endet. Was sagst du?",
+        "model_answer": "Ich weiß noch nicht, ob ich um sechs fertig bin. Ich melde mich, sobald ich es weiß.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich eine Kontaktzusage machen möchte",
+        "action": "Nur eine realistische Zeit anbieten und bei Änderungen selbst informieren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche wiederholten Zusagen sollte ich realistischer planen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 94,
+      "base_version": 2,
+      "title": "Gemeinsame Interessen",
+      "world": 10,
+      "skill_tags": [
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein gemeinsames Interesse muss nicht von mir vorgegeben werden.",
+      "theory": "Eigeninitiative des Kindes eröffnet Möglichkeiten geteilter Tätigkeit. Interesse kann durch Mitspielen oder Nachfragen gezeigt werden, ohne das Projekt zu übernehmen oder seine Qualität zu bewerten.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind baut eine Fantasiewelt. Wie machst du mit?",
+        "model_answer": "Magst du mich als Mitspieler dabeihaben oder soll ich erst mal zuschauen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind ein neues Projekt vorschlägt",
+        "action": "Nach einer Aufgabe fragen, die es mir freiwillig geben möchte.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Kann ich auch die Rolle des Lernenden einnehmen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 95,
+      "base_version": 2,
+      "title": "Das Kind wird älter",
+      "world": 10,
+      "skill_tags": [
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Wachsende Eigenständigkeit erfordert manchmal neue Absprachen.",
+      "theory": "Fähigkeiten und Bedürfnisse verändern sich individuell. Verantwortung lässt sich in angemessenen Bereichen abgeben, während echte Schutzanforderungen klar bleiben.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind will die Freizeitplanung selbst organisieren. Was fragst du?",
+        "model_answer": "Was möchtest du selbst übernehmen? Wo brauchst du noch Hilfe bei den Absprachen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind eine bisher gemeinsame Aufgabe selbst erledigen möchte",
+        "action": "Den Bedarf an Orientierung prüfen und unnötige Kontrolle weglassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Verantwortung kann ich inzwischen abgeben?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 96,
+      "base_version": 2,
+      "title": "Unaufgeforderte Wertschätzung",
+      "world": 10,
+      "skill_tags": [
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Zuwendung ist ein Angebot ohne Erwartung einer Gegenleistung.",
+      "theory": "Ein Gruß oder eine geteilte Erinnerung kann ein Kontaktmoment sein. Wird eine Antwort erwartet, kann daraus Druck werden. Die App misst keine empfangene Reaktion.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Du siehst eine lustige Figur, die euch beide interessiert. Was schreibst du?",
+        "model_answer": "Die Figur hat mich an unser Spiel erinnert. Wollte sie dir zeigen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich etwas Passendes teilen möchte",
+        "action": "Eine freiwillige Nachricht ohne Antwortaufforderung schicken, sofern Kontakt erwünscht ist.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Kann ich auch einen unbeantworteten Gruß als vollständige Handlung betrachten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 97,
+      "base_version": 2,
+      "title": "Rückfälle erkennen",
+      "world": 10,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Ein Rückfall in eine Gewohnheit lässt sich bemerken und unterbrechen.",
+      "theory": "Verhaltensänderung verläuft nicht immer linear. Eine konkrete Reparatur plus eine kleine Wenn-dann-Planung ermöglicht erneutes Üben, ohne das Kind für die Veränderung verantwortlich zu machen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, du beginnst wieder mit denselben Kontrollen. Was sagst du?",
+        "model_answer": "Danke für den Hinweis. Ich lasse das jetzt. Möchtest du über etwas anderes reden?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich merke, dass ich wieder ungefragt belehre",
+        "action": "Aufhören, den eigenen Anteil benennen und die Gesprächsrichtung freigeben.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welcher Auslöser hat die alte Gewohnheit diesmal gestartet?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 98,
+      "base_version": 2,
+      "title": "Feedback annehmen",
+      "world": 10,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Feedback des Kindes ist eine Information, keine Autoritätsprüfung.",
+      "theory": "Ein direkt formulierter Wunsch kann genutzt werden, um eine konkrete Handlung zu verändern. Dank für den Hinweis bedeutet nicht, dass jede Forderung erfüllbar ist; bei einem unverbindlichen Spitznamen ist Änderung meist einfach.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte vor Freunden nicht mit einem Kosenamen angesprochen werden. Was sagst du?",
+        "model_answer": "Verstanden, ich nenne dich dort einfach bei deinem Namen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein unerwünschter Spitzname oder Ton angesprochen wird",
+        "action": "Den Wunsch anerkennen und die angesprochene Form weglassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ich kritikfähig bleiben, ohne mich abwerten zu müssen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 99,
+      "base_version": 2,
+      "title": "Mein 30-Tage-Plan",
+      "world": 10,
+      "skill_tags": [
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E14",
+          "relation": "learning_or_behavior_method"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Ein Übungsplan soll mein Verhalten unterstützen, nicht das Kind verpflichten.",
+      "theory": "Verteiltes Lernen kann Erinnern fördern, und konkrete Handlungspläne können Umsetzung erleichtern. Eine Kontaktfrequenz ist davon unabhängig; ein Plan muss ohne Mitwirkung des Kindes funktionieren.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Wie übst du Zuhören in einer Woche ohne Telefonat?",
+        "model_answer": "Ich trainiere zwei fiktive Dialoge und lasse den Kontaktplan unverändert.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich meine nächste Übungswoche plane",
+        "action": "Ein eigenes Verhaltensziel wählen und eine fiktive Alternative für kontaktfreie Tage festlegen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Woran merke ich Fortschritt bei mir, ohne Reaktionen meines Kindes zu zählen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 100,
+      "base_version": 2,
+      "title": "Masterclass – Challenge",
+      "world": 10,
+      "skill_tags": [
+        "listening",
+        "emotional_safety",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Verbindung ist eine Haltung in kleinen konkreten Entscheidungen.",
+      "theory": "Aufmerksames Zuhören, Respekt vor einer Absage und Verantwortung für Fehler lassen sich in einer Szene kombinieren. Die App kann geübtes Verhalten dokumentieren, aber keine reale Beziehungsqualität nachweisen.",
+      "perspective": {
+        "unhelpful_option_id": "pressure",
+        "helpful_option_id": "combine"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind korrigiert deine Erinnerung und möchte auflegen. Wie reagierst du?",
+        "model_answer": "Danke, dann hatte ich es falsch im Kopf. Klingt, als war es heute schwierig. Wir können später reden, wenn du möchtest.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Kontakt kurz vor dem Ende noch eine schwierige Information enthält",
+        "action": "Eine falsche Erinnerung korrigieren, kurz die Sicht anerkennen und das Ende respektieren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche dieser Handlungen möchte ich in den kommenden vier Wochen bewusst weiter üben?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}

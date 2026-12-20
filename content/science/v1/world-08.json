@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "world": 8,
+  "lessons": [
+    {
+      "lesson_id": 71,
+      "base_version": 2,
+      "title": "Meine Trigger",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Ein eigener Trigger ist ein Warnsignal, keine Handlungsanweisung.",
+      "theory": "Unter Belastung kann eine automatische Reaktion naheliegen. Ein vorher geplanter Umgang mit einem erkennbaren Auslöser kann die Umsetzung einer anderen Reaktion erleichtern; diese Übung ist keine Diagnose.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, du machst unnötig Stress. Was ist eine erste hilfreiche Reaktion?",
+        "model_answer": "Ich merke, dass ich gerade angespannt bin. Ich möchte erst hören, was du meinst.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich Ärger über einen Alltagsfehler bemerke",
+        "action": "Innehalten, meinen nächsten Satz bewusst wählen und bei Gefahr Hilfe nutzen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche körperlichen oder gedanklichen Signale zeigen mir, dass ich gereizt werde?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 72,
+      "base_version": 2,
+      "title": "Die Pause vor der Antwort",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Eine kurze Pause kann eine bewusstere Antwort ermöglichen.",
+      "theory": "Eine Wenn-dann-Regel verbindet eine bemerkbare Situation mit einem konkreten Handlungsschritt. Die Pause ist keine Bestrafung; bei gewöhnlichem Streit bleibt eine Wiederaufnahme möglich.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein wiederholter Fehler ärgert dich. Was sagst du, bevor du reagierst?",
+        "model_answer": "Ich bin gerade gereizt. Ich brauche kurz Ruhe, dann reden wir weiter.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich aufbrausend reagieren möchte",
+        "action": "Nicht sofort antworten, mich sammeln und bei Bedarf eine Pause ankündigen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ich eine Pause ankündigen, ohne Schweigen als Strafe einzusetzen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 73,
+      "base_version": 2,
+      "title": "Recht haben oder Beziehung",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Nicht jedes Faktenproblem braucht einen Gewinner.",
+      "theory": "Unwichtige Erinnerungsdetails können korrigiert und losgelassen werden. Bei relevanten Absprachen ist ein gemeinsames Nachsehen sinnvoll, ohne die Glaubwürdigkeit des Kindes anzugreifen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Du meinst Dienstag, das Kind Mittwoch. Der Tag ist unwichtig. Was sagst du?",
+        "model_answer": "Dann habe ich ihn falsch im Kopf. Was ist danach passiert?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich bei einer Kleinigkeit widersprochen bekomme",
+        "action": "Die Korrektur aufnehmen und zum eigentlichen Thema zurückgehen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Was möchte ich mit Rechtbehalten eigentlich erreichen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 74,
+      "base_version": 2,
+      "title": "Ich kann mich geirrt haben",
+      "world": 8,
+      "skill_tags": [
+        "listening",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine eigene Korrektur zeigt, dass Verantwortung nicht nur vom Kind verlangt wird.",
+      "theory": "Eine auf Verhalten konzentrierte Anerkennung eines Fehlers unterscheidet sich von einer Rechtfertigung. Wenn Informationen wichtig sind, können sie gemeinsam sachlich überprüft werden.",
+      "perspective": {
+        "unhelpful_option_id": "insist",
+        "helpful_option_id": "correct"
+      },
+      "practice_variant": {
+        "prompt": "Die Abholzeit war anders notiert. Wie reagierst du?",
+        "model_answer": "Danke, dann war ich möglicherweise im Irrtum. Ich kläre die Uhrzeit direkt mit den Erwachsenen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein vereinbarter Termin korrigiert wird",
+        "action": "Meine Unsicherheit benennen und bei Bedarf gemeinsam nachsehen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Sätze helfen mir, einen Irrtum ohne Gesichtsverlust einzugestehen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 75,
+      "base_version": 2,
+      "title": "Kritik ohne Angriff",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine Bitte um Veränderung ist keine Aussage über den Charakter.",
+      "theory": "Beschreibe beobachtbares Verhalten, seine konkrete Folge und die machbare nächste Handlung. Das ist eine redaktionelle Anwendung aus Feedback- und Erziehungsforschung, keine starre Satzformel.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Fahrrad steht im Durchgang. Wie sprichst du es an?",
+        "model_answer": "Das Rad steht im Weg. Stell es bitte neben die Wand, damit alle durchkommen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine gemeinsam genutzte Sache liegenbleibt",
+        "action": "Den Gegenstand und die nötige Handlung benennen, ohne Etikett.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche pauschalen Wörter kann ich durch eine Beobachtung ersetzen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 76,
+      "base_version": 2,
+      "title": "Grenzen ohne Demütigung",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine klare Grenze braucht keine Demütigung.",
+      "theory": "Wärme, nachvollziehbare Regeln und respektvolle Sprache lassen sich verbinden. Eine Grenze soll eine konkrete Funktion erfüllen und nicht durch Drohung oder Rückzug von Zuneigung durchgesetzt werden.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind will vor einem frühen Ausflug noch lange spielen. Wie reagierst du?",
+        "model_answer": "Wir stoppen jetzt, weil wir morgen früh losmüssen. Speichere noch kurz deinen Stand.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine vereinbarte Medienzeit endet",
+        "action": "Die Regel mit Grund nennen und eine realistische Übergangsmöglichkeit anbieten.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ich konsequent bleiben, ohne laut oder herablassend zu werden?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 77,
+      "base_version": 2,
+      "title": "Wenn mein Kind widerspricht",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Widerspruch ist nicht automatisch Respektlosigkeit.",
+      "theory": "Eine andere Sichtweise zuzulassen bedeutet nicht, alle Regeln aufzugeben. Eine Grenze kann bestehen bleiben, während eine konkrete Begründung oder spätere Überprüfung möglich ist.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind findet die Abfahrtszeit unfair. Was antwortest du?",
+        "model_answer": "Was stört dich daran? Heute müssen wir rechtzeitig los, aber wir können die Planung fürs nächste Mal besprechen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine Regel kritisiert wird",
+        "action": "Den Einwand anhören und bei Bedarf den sachlichen Grund nennen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann fühle ich mich durch Widerspruch persönlich angegriffen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 78,
+      "base_version": 2,
+      "title": "Richtig entschuldigen",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork",
+        "emotional_safety"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine Entschuldigung braucht keine Gegenforderung.",
+      "theory": "Eine auf den verletzten Menschen ausgerichtete Entschuldigung benennt eigenes Verhalten, erkennt die Wirkung an und lässt Vergebung freiwillig. Die Studie untersucht unterschiedliche Entschuldigungsformen, nicht eine Garantie für sofortige Versöhnung.",
+      "perspective": {
+        "unhelpful_option_id": "excuse",
+        "helpful_option_id": "repair"
+      },
+      "practice_variant": {
+        "prompt": "Du hast ein Geheimnis ohne Schutzgrund weitererzählt. Was sagst du?",
+        "model_answer": "Ich habe etwas weitererzählt, obwohl du mich gebeten hattest, es nicht zu tun. Das war nicht fair. Tut mir leid.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich einen konkreten Fehler gemacht habe",
+        "action": "Mich ohne Aber entschuldigen und eine umsetzbare Veränderung nennen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Rechtfertigung möchte ich bei einer Entschuldigung weglassen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "critical_accessible"
+    },
+    {
+      "lesson_id": 79,
+      "base_version": 2,
+      "title": "Vertrauen wieder aufbauen",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Vertrauen entsteht nicht allein durch eine gute Erklärung.",
+      "theory": "Eine glaubwürdige Entschuldigung kann ein Anfang sein. Ob eine Verhaltensänderung Vertrauen ermöglicht, entscheidet sich nicht in einem einzigen Gespräch; das Kind darf skeptisch bleiben.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Du warst zweimal zu spät. Was sagst du bei der nächsten Absprache?",
+        "model_answer": "Du hast Grund, skeptisch zu sein. Ich sage dir rechtzeitig Bescheid, falls es wieder später wird.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein früheres Versprechen angezweifelt wird",
+        "action": "Den Zweifel anerkennen und nur einen realistisch einhaltbaren Schritt zusagen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche kleine Zusage kann ich zuverlässig einhalten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 80,
+      "base_version": 2,
+      "title": "Konflikt-Labor – Challenge",
+      "world": 8,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E16",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Bei mehreren Konflikten hilft eine Priorität: erst den eigenen Anteil erkennen.",
+      "theory": "Erinnerungsstreit, Ablenkung und Ärger können sich gegenseitig verstärken. Ein konkretes Reparaturangebot ist hilfreicher als eine globale Behauptung, immer aufmerksam zu sein.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, du hast das Gespräch vergessen und widersprichst ihm. Wie reagierst du?",
+        "model_answer": "Ich habe gerade nicht gut zugehört. Tut mir leid. Was wolltest du mir sagen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn mir mangelnde Aufmerksamkeit vorgeworfen wird",
+        "action": "Einen überprüfbaren eigenen Anteil anerkennen, zuhören und erst später sachlich klären.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welches eigene Verhalten kann ich unmittelbar ändern, unabhängig von der Reaktion des Kindes?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}
