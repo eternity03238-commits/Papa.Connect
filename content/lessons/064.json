@@ -98,7 +98,16 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "Donoghue & Hattie (2021): A Meta-Analysis of Ten Learning Techniques",
+      "url": "https://doi.org/10.3389/feduc.2021.581216"
+    },
+    {
+      "title": "Carpenter, Pan & Butler (2022): The science of effective learning with spacing and retrieval practice",
+      "url": "https://www.nature.com/articles/s44159-022-00089-1"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
@@ -109,6 +118,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; fachliche Freigabe offen."
     }
   ]
 }

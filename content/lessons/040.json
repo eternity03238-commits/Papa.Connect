@@ -100,12 +100,26 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "UNICEF: 11 tips for communicating with your teen",
+      "url": "https://www.unicef.org/eca/11-tips-communicating-your-teen"
+    },
+    {
+      "title": "CDC: Tips for Encouraging Independence",
+      "url": "https://www.cdc.gov/parenting-teens/tips-encouraging-independence/"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W4: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; fachliche Freigabe offen."
     }
   ]
 }
