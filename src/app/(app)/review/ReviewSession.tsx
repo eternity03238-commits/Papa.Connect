@@ -45,6 +45,7 @@ function Session({ lessons }: { lessons: LessonSummary[] }) {
       <div className={s.page}>
         <h1>{finished ? "Wiederholung geschafft" : "Wiederholen"}</h1>
         <EmptyState
+          art={finished ? "today-done" : "review-empty"}
           title={finished ? "Für heute ist alles abgerufen." : ui.empty.review_empty.title}
           action={
             <ButtonLink href={finished ? "/today" : "/learn"} variant="secondary">

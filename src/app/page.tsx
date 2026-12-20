@@ -3,6 +3,7 @@ import { LightPath } from "@/components/ui/LightPath";
 import { BrandLogo } from "@/components/brand/Brand";
 import { getSummaries, getWorlds } from "@/content/summaries";
 import { START_PATH } from "@/content/normalize";
+import { asset } from "@/lib/asset";
 import s from "./landing.module.css";
 
 /** Lesson steps as the learner meets them (titles match LessonFlow). */
@@ -42,7 +43,7 @@ const DAILY = [
   },
   {
     term: "Wiederholen",
-    text: "Gelerntes kommt nach 1, 3, 7, 14 und 30 Tagen zurück, jedes Mal leicht verändert. So ist es da, wenn das echte Gespräch kommt.",
+    text: "Gelerntes kommt in wachsenden Abständen zurück (nach 1, 3, 7, 14 und 30 Tagen), jedes Mal leicht verändert. So erinnerst du es leichter und kannst es in neuen Situationen ausprobieren.",
   },
   {
     term: "Lernen",
@@ -106,8 +107,9 @@ export default function Welcome() {
           <p className={s.welcome}>Willkommen bei Papa Connect</p>
           <h1 className={s.claim}>Verbindung statt Kontrolle.</h1>
           <p className={s.lede}>
-            Fünf Minuten Übung am Tag für Erwachsene, deren Kind zwischen zehn und dreizehn ist. Du
-            trainierst, was du sagst, wenn es zählt. Dein Kind braucht dafür nichts zu tun.
+            Etwa fünf Minuten Übung am Tag für Väter und andere Bezugspersonen von Kindern zwischen
+            zehn und dreizehn. Du übst, in herausfordernden Gesprächen zugewandt und klar zu
+            reagieren. Dein Kind muss dafür nichts tun.
           </p>
           <div className={s.cta}>
             <Link href="/today" className={s.primary}>
@@ -117,27 +119,42 @@ export default function Welcome() {
               So funktioniert es
             </a>
           </div>
+          <p className={s.draft}>
+            Erprobungsfassung: Die fachliche Prüfung der Inhalte steht noch aus.{" "}
+            <a href="#wissen">Mehr dazu</a>
+          </p>
         </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          className={s.heroArt}
+          src={asset("/illustrations/hero.svg")}
+          alt=""
+          width={1200}
+          height={900}
+        />
         <div className={s.path}>
           <LightPath
             steps={steps}
             current={6}
             label="Beispiel: der 14-Tage-Startpfad mit sechs erledigten Tagen."
           />
-          <p className={s.pathCaption}>14 Tage für mehr Verbindung: ein Pfad, keine Pflicht.</p>
+          <p className={s.pathCaption}>
+            Beispiel: der Startpfad „14 Tage für mehr Verbindung“. Ein Pfad, keine Pflicht.
+          </p>
         </div>
       </section>
 
       <section className={s.band} aria-labelledby="ziel">
         <div className={s.split}>
           <h2 id="ziel" className={s.statement}>
-            Zwischen zehn und dreizehn ändert sich, wie Kinder reden.
+            Zwischen zehn und dreizehn verändert sich, wie Kinder Nähe und Eigenständigkeit leben.
           </h2>
           <div className={s.prose}>
             <p>
-              Antworten werden kürzer, Türen gehen öfter zu, Telefonate stocken. Das ist ein
-              normaler Schritt zu mehr Eigenständigkeit. Für Erwachsene heißt es: Die Sätze, die
-              früher funktioniert haben, tragen nicht mehr.
+              Manche Antworten werden kürzer, Kinder möchten mehr selbst entscheiden, Gespräche
+              verändern sich. Das kann zur Entwicklung gehören, und nicht jede Veränderung hat
+              dieselbe Ursache. Hilfreich ist, neugierig zu bleiben und die eigenen Reaktionen
+              anzupassen.
             </p>
             <p>
               Papa Connect hilft dir, in solchen Momenten Worte zu finden, die Nähe möglich machen:
@@ -232,20 +249,23 @@ export default function Welcome() {
             <section aria-labelledby="k-was">
               <h3 id="k-was">Was du übst</h3>
               <p>
-                Die Lektionen greifen Empfehlungen auf, wie sie UNICEF und die US-Gesundheitsbehörde
-                CDC für Eltern von Jugendlichen veröffentlichen: Interesse zeigen, offene Fragen
-                stellen, Gehörtes in eigenen Worten wiedergeben, Gefühle anerkennen, konkret loben,
-                Selbstständigkeit unterstützen und erreichbar bleiben, ohne ein Gespräch zu
-                erzwingen.
+                Die Übungen orientieren sich an allgemeinen Empfehlungen von UNICEF und der
+                US-Gesundheitsbehörde CDC zur Kommunikation mit Jugendlichen: Interesse zeigen,
+                offene Fragen stellen, Gehörtes in eigenen Worten wiedergeben, Gefühle anerkennen,
+                konkret loben, Selbstständigkeit unterstützen und erreichbar bleiben, ohne ein
+                Gespräch zu erzwingen. Die konkreten Szenen und Rückmeldungen sind redaktionelle
+                Ableitungen daraus, keine geprüfte Erziehungsintervention. Jede Lektion nennt unten,
+                auf welche Empfehlungen sie sich stützt.
               </p>
             </section>
             <section aria-labelledby="k-wie">
               <h3 id="k-wie">Wie du übst</h3>
               <p>
-                Verteiltes Wiederholen und Abfragen gehören zu den am besten untersuchten
-                Lerntechniken. In einer Meta-Analyse zu zehn Techniken hatten beide die größten
-                Effekte. Deshalb fragt die App Gelerntes zeitversetzt und in neuen Situationen ab,
-                statt es nur noch einmal zu zeigen.
+                Lernforschung zeigt, dass verteiltes Üben und aktives Abrufen das Behalten
+                unterstützen. In einer Meta-Analyse zu zehn Lerntechniken hatten beide die größten
+                Effekte. Deshalb greift die App Inhalte zeitversetzt und in veränderten Übungen
+                wieder auf. Ob gerade diese App Gespräche im Alltag verbessert, ist noch nicht
+                untersucht.
               </p>
             </section>
             <section aria-labelledby="k-wer">
@@ -263,8 +283,9 @@ export default function Welcome() {
               <p>
                 Die Kinder in den Lektionen sind erfunden. Keine Formulierung garantiert eine
                 bestimmte Reaktion, und echte Gespräche verlaufen anders als Übungen. Papa Connect
-                ersetzt keine Beratung. Wenn es zu Hause dauerhaft schwierig ist, ist eine
-                Erziehungs- oder Familienberatung der richtige Ort.
+                ersetzt keine individuelle Beratung oder Behandlung. Bei anhaltenden Schwierigkeiten
+                kann eine Erziehungs- oder Familienberatung helfen. Bei akuter Gefahr geht
+                Sicherheit vor Übung: <Link href="/sos">Hilfe und Notruf</Link>.
               </p>
             </section>
           </div>
@@ -299,8 +320,9 @@ export default function Welcome() {
           <li>
             <h3>Privat</h3>
             <p>
-              Keine Kinderdaten, kein Konto nötig. Deine eigenen Formulierungen werden nicht
-              gespeichert. Mit einem Zugangscode werden nur Lernschritte abgeglichen.{" "}
+              Du brauchst kein Konto. Deine eigenen Formulierungen werden nicht gespeichert. Gib
+              trotzdem keine Namen, Kontaktdaten oder anderen Angaben ein, an denen man dein Kind
+              erkennen könnte. Ein Zugangscode gleicht nur Lernschritte ab.{" "}
               <Link href="/privacy">Datenschutz</Link>
             </p>
           </li>

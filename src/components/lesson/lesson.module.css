@@ -509,3 +509,25 @@
   font-size: var(--fs-20);
   line-height: 1.35;
 }
+.sources {
+  padding-top: var(--s-16);
+  border-top: 1px solid var(--border);
+}
+.sources summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: var(--fs-14);
+  font-weight: 650;
+  color: var(--muted);
+  cursor: pointer;
+}
+.sources ul {
+  margin: var(--s-8) 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: var(--s-4);
+}
+.sources a {
+  overflow-wrap: anywhere;
+}

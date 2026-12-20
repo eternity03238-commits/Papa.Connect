@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ILLUSTRATIONS, type IllustrationName } from "./illustrations";
 import {
   createContext,
   forwardRef,
@@ -280,19 +281,26 @@ export function EmptyState({
   title,
   children,
   action,
+  art,
 }: {
   title: string;
   children: ReactNode;
   action?: ReactNode;
+  /** A06 illustration; decorative */
+  art?: IllustrationName;
 }) {
   return (
     <div className={s.empty}>
-      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden>
-        <circle cx="20" cy="20" r="17" stroke="currentColor" strokeWidth="1.5" opacity="0.35" />
-        <path d="M20 8l4 12-4 12-4-12z" fill="currentColor" opacity="0.85" />
-        <circle cx="20" cy="20" r="2.2" fill="var(--background)" />
-      </svg>
-      <h3>{title}</h3>
+      {art ? (
+        <div className={s.emptyArt} dangerouslySetInnerHTML={{ __html: ILLUSTRATIONS[art] }} />
+      ) : (
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden>
+          <circle cx="20" cy="20" r="17" stroke="currentColor" strokeWidth="1.5" opacity="0.35" />
+          <path d="M20 8l4 12-4 12-4-12z" fill="currentColor" opacity="0.85" />
+          <circle cx="20" cy="20" r="2.2" fill="var(--background)" />
+        </svg>
+      )}
+      <h2 className={s.emptyTitle}>{title}</h2>
       <div className="muted">{children}</div>
       {action}
     </div>

@@ -6,6 +6,7 @@ import type { LessonSummary } from "@/content/summaries";
 import { ProgressRing } from "@/components/ui";
 import { progressFor, type LessonStatus } from "@/lib/engine/progress";
 import { useLearning } from "@/lib/progress/LearningProvider";
+import { asset } from "@/lib/asset";
 import s from "./learn.module.css";
 
 const STATUS_LABEL: Record<LessonStatus, string> = {
@@ -23,7 +24,10 @@ type WorldView = {
   title: string;
   description: string | null;
   learningPromise: string | null;
+  badge: { name: string; criterion: string } | null;
 };
+
+const pad = (n: number) => String(n).padStart(2, "0");
 
 export function LearnView({ lessons, worlds }: { lessons: LessonSummary[]; worlds: WorldView[] }) {
   const { progress } = useLearning();
@@ -118,6 +122,36 @@ export function LearnView({ lessons, worlds }: { lessons: LessonSummary[]; world
                 </button>
                 {open && (
                   <div id={`world-${w.id}`} className={s.worldBody}>
+                    {/* decorative: the world title is right above */}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      className={s.banner}
+                      src={asset(`/worlds/world-${pad(w.id)}@800.webp`)}
+                      srcSet={`${asset(`/worlds/world-${pad(w.id)}@800.webp`)} 800w, ${asset(`/worlds/world-${pad(w.id)}.webp`)} 1600w`}
+                      sizes="(min-width: 760px) 640px, 100vw"
+                      width={800}
+                      height={450}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    {w.badge && (
+                      <div className={s.badge} data-earned={done === 10 || undefined}>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={asset(`/badges/world-${pad(w.id)}.svg`)}
+                          width={56}
+                          height={56}
+                          alt=""
+                        />
+                        <p>
+                          <strong>
+                            Abzeichen „{w.badge.name}“{done === 10 ? ": erreicht" : ""}
+                          </strong>
+                          <span className="muted small">{w.badge.criterion}</span>
+                        </p>
+                      </div>
+                    )}
                     {w.learningPromise && (
                       <p className={s.promise}>
                         <strong>Was du hier übst</strong> {w.learningPromise}
