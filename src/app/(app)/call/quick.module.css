@@ -1,0 +1,101 @@
+.page {
+  display: grid;
+  gap: var(--s-24);
+  max-width: 44rem;
+}
+.intro {
+  display: grid;
+  gap: var(--s-8);
+}
+.pick {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-8);
+}
+.pick legend {
+  font-weight: 650;
+  margin-bottom: var(--s-8);
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--s-12);
+  min-height: 44px;
+  padding: var(--s-8) var(--s-16);
+  border: 1px solid var(--border);
+  border-radius: var(--r-12);
+  background: var(--surface);
+  cursor: pointer;
+}
+.option:has(input:checked) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.option input,
+.check input {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  accent-color: var(--primary);
+}
+.hint {
+  font-size: var(--fs-14);
+  color: var(--muted);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8) var(--s-12);
+}
+.exits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8) var(--s-24);
+}
+.exits a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 650;
+}
+.step {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--muted);
+}
+.card {
+  display: grid;
+  gap: var(--s-16);
+  padding: var(--s-24);
+  border-radius: var(--r-28);
+  background: var(--surface);
+  border-left: 4px solid var(--primary);
+  box-shadow: var(--shadow-1);
+}
+.cardTitle {
+  font-size: var(--fs-24);
+}
+.block {
+  display: grid;
+  gap: var(--s-4);
+}
+.label {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--muted);
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: var(--s-12);
+  min-height: 44px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.say {
+  font-size: var(--fs-20);
+  font-weight: 650;
+  line-height: 1.3;
+}

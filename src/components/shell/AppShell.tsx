@@ -60,7 +60,6 @@ const NAV: NavItem[] = [
     href: "/call",
     label: "Anruf",
     match: /^\/call/,
-    unavailable: "Der 60-Sekunden-Anrufcheck kommt mit Meilenstein M2.",
     icon: icon(
       "M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z",
     ),
@@ -68,7 +67,7 @@ const NAV: NavItem[] = [
   {
     href: "/settings",
     label: "Ich",
-    match: /^\/(settings|privacy)/,
+    match: /^\/(settings|privacy|knowledge)/,
     icon: icon("M12 12a4 4 0 100-8 4 4 0 000 8zM4 21a8 8 0 0116 0"),
   },
 ];

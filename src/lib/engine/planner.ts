@@ -16,6 +16,11 @@ export interface PlanInput {
   startPath?: readonly number[];
   /** lesson ids completed most recently first – for variety and "max two similar in a row" */
   recentLessonIds?: readonly number[];
+  /**
+   * S07: after an unhelpful first choice, suggest a *different* lesson of the same dimension
+   * in the next slot (as next in priority mode, as first alternative on the start path).
+   */
+  followUp?: { lessonId: number; dimensions: readonly SkillDimension[] } | null;
 }
 
 export interface SessionPlan {
@@ -23,6 +28,8 @@ export interface SessionPlan {
   next: number | null; // 1 new lesson
   alternatives: number[]; // user may switch the suggestion
   reason: "start_path" | "priority" | "all_done";
+  /** lesson suggested because it trains the dimension of a recent difficult first choice */
+  followUp: number | null;
 }
 
 export const MAX_REVIEWS_PER_SESSION = 3;
@@ -43,7 +50,15 @@ export function priority(
 }
 
 export function planSession(input: PlanInput): SessionPlan {
-  const { lessons, progress, now, goals = [], startPath = [], recentLessonIds = [] } = input;
+  const {
+    lessons,
+    progress,
+    now,
+    goals = [],
+    startPath = [],
+    recentLessonIds = [],
+    followUp = null,
+  } = input;
   const worldOf = new Map(lessons.map((l) => [l.id, l.world]));
   const recentWorlds = recentLessonIds.map((id) => worldOf.get(id) ?? 0);
 
@@ -74,22 +89,37 @@ export function planSession(input: PlanInput): SessionPlan {
   const varied = twoSame ? ranked.filter((r) => r.l.world !== twoSame) : ranked;
   const pool = varied.length ? varied : ranked;
 
+  const followUpId =
+    followUp &&
+    pool.find(
+      (r) =>
+        r.l.id !== followUp.lessonId &&
+        r.l.id !== pathNext &&
+        r.l.skillTags.some((t) => followUp.dimensions.includes(t)),
+    )?.l.id;
+  const follow = followUpId ?? null;
+
   if (pathNext !== undefined) {
+    const rest = pool.map((r) => r.l.id).filter((id) => id !== pathNext && id !== follow);
     return {
       reviews,
       next: pathNext,
-      alternatives: pool
-        .map((r) => r.l.id)
-        .filter((id) => id !== pathNext)
-        .slice(0, 2),
+      alternatives: (follow !== null ? [follow, ...rest] : rest).slice(0, 2),
       reason: "start_path",
+      followUp: follow,
     };
   }
-  if (!pool.length) return { reviews, next: null, alternatives: [], reason: "all_done" };
+  if (!pool.length)
+    return { reviews, next: null, alternatives: [], reason: "all_done", followUp: null };
+  const order =
+    follow !== null
+      ? [follow, ...pool.map((r) => r.l.id).filter((id) => id !== follow)]
+      : pool.map((r) => r.l.id);
   return {
     reviews,
-    next: pool[0]!.l.id,
-    alternatives: pool.slice(1, 3).map((r) => r.l.id),
+    next: order[0]!,
+    alternatives: order.slice(1, 3),
     reason: "priority",
+    followUp: follow,
   };
 }

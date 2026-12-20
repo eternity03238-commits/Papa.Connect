@@ -61,6 +61,18 @@ export function SettingsView({ lessons }: { lessons: LessonSummary[] }) {
 
       <Compass lessons={lessons} />
 
+      <section className={s.section} aria-labelledby="knowledge">
+        <h2 id="knowledge" className={s.h2}>
+          Wissen
+        </h2>
+        <p className="muted">
+          Aha-Momente, Perspektivlabor, Übungsvarianten und die Quellen mit ihren Grenzen.
+        </p>
+        <p>
+          <Link href="/knowledge">Wissen öffnen</Link>
+        </p>
+      </section>
+
       {codeSync.enabled && (
         <section className={s.section} aria-labelledby="devices">
           <h2 id="devices" className={s.h2}>

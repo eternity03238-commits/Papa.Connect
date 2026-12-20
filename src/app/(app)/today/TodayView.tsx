@@ -8,6 +8,7 @@ import { SKILL_LABELS } from "@/content/schema";
 import { Button, ButtonLink, Dialog, EmptyState, Notice, useToast } from "@/components/ui";
 import { LightPath } from "@/components/ui/LightPath";
 import { planSession } from "@/lib/engine/planner";
+import { recentDifficultDimensions } from "@/lib/engine/variation";
 import { progressFor } from "@/lib/engine/progress";
 import { XP } from "@/lib/engine/xp";
 import { useLearning } from "@/lib/progress/LearningProvider";
@@ -58,6 +59,14 @@ export function TodayView({
         .reverse(),
     [events],
   );
+  const followUp = useMemo(
+    () =>
+      recentDifficultDimensions(events, (id) => {
+        const l = byId.get(id);
+        return l && !l.skillTagsDerived ? l.skillTags : undefined;
+      }),
+    [events, byId],
+  );
   const plan = useMemo(
     () =>
       planSession({
@@ -67,8 +76,9 @@ export function TodayView({
         goals: prefs.goals,
         startPath: START_PATH,
         recentLessonIds: recent,
+        followUp,
       }),
-    [lessons, progress, now, recent, prefs.goals],
+    [lessons, progress, now, recent, prefs.goals, followUp],
   );
 
   const pathSteps = START_PATH.map((id) => ({
@@ -150,6 +160,11 @@ export function TodayView({
             {next.title}
           </h2>
           <p className={s.heroObjective}>{next.objective}</p>
+          {plan.reason === "priority" && plan.followUp === next.id && (
+            <p className={s.heroKicker}>
+              Vorschlag, weil deine letzte Übung schwierig war. Du kannst jederzeit wechseln.
+            </p>
+          )}
           <div className={s.heroActions}>
             <ButtonLink href={`/lesson/${next.id}`} variant="onNight">
               Lektion starten
@@ -174,7 +189,11 @@ export function TodayView({
                   <li key={id}>
                     <Link href={`/lesson/${id}`}>
                       <span>{l.title}</span>
-                      <span className={s.altMeta}>{SKILL_LABELS[l.skillTags[0]!]}</span>
+                      <span className={s.altMeta}>
+                        {id === plan.followUp
+                          ? `Passt zu deiner letzten Übung: ${SKILL_LABELS[l.skillTags.find((t) => followUp?.dimensions.includes(t)) ?? l.skillTags[0]!]}`
+                          : SKILL_LABELS[l.skillTags[0]!]}
+                      </span>
                     </Link>
                   </li>
                 );
@@ -215,6 +234,24 @@ export function TodayView({
               : "Nach deiner ersten Lektion erscheinen hier kurze Abrufkarten, zeitlich verteilt."}
           </p>
         )}
+      </section>
+
+      <section className={s.block} aria-labelledby="quick-title">
+        <h2 id="quick-title" className={s.blockTitle}>
+          Gespräch vorbereiten
+        </h2>
+        <p className="muted">
+          Kurze Karten für vor oder nach einem Gespräch. Freiwillig, ohne Punkte, nichts wird
+          gespeichert. Heute lieber nur üben? Auch gut.
+        </p>
+        <ul className={s.quickLinks}>
+          <li>
+            <Link href="/call">Vor einem Gespräch</Link>
+          </li>
+          <li>
+            <Link href="/call/after">Danach reflektieren</Link>
+          </li>
+        </ul>
       </section>
 
       {openMissions.length > 0 && (

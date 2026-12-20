@@ -1,4 +1,4 @@
-import { loadContent } from "./load";
+import { getLessonScience, loadContent } from "./load";
 import type { Lesson } from "./normalize";
 
 /** Lightweight lesson data for client-side planning and lists (no answers/feedback). */
@@ -18,6 +18,8 @@ export interface LessonSummary {
   /** v2 recall cards are self-contained; v1 needs the transfer scenario as context. */
   recallStandalone: boolean;
   helpfulAnswer: string;
+  /** Science & Connection practice variant, used as rotating review card (S07). */
+  variant: { prompt: string; modelAnswer: string } | null;
 }
 
 export function getSummaries(): LessonSummary[] {
@@ -36,6 +38,7 @@ export function getSummaries(): LessonSummary[] {
     transferScenario: l.transfer.scenario,
     recallStandalone: l.sourceFormat === 2,
     helpfulAnswer: l.options.find((o) => o.quality === "helpful")?.text ?? "",
+    variant: getLessonScience(l.id)?.variant ?? null,
   }));
 }
 

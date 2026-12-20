@@ -19,8 +19,9 @@
     "test:watch": "vitest",
     "e2e": "playwright test",
     "screenshots": "playwright test --project=screenshots",
-    "ci": "npm run lint && npm run typecheck && npm run content:validate && npm run test && npm run build",
-    "export:pages": "bash scripts/export-pages.sh"
+    "ci": "npm run lint && npm run typecheck && npm run content:validate && npm run content:science && npm run test && npm run build",
+    "export:pages": "bash scripts/export-pages.sh",
+    "content:science": "node scripts/science-validate.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",
