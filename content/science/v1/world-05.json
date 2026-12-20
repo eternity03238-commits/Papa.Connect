@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "world": 5,
+  "lessons": [
+    {
+      "lesson_id": 41,
+      "base_version": 2,
+      "title": "Gefühle sind keine Schwäche",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E08",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Gefühl ist keine charakterliche Schwäche.",
+      "theory": "Ein Kind darf berührt oder traurig sein, unabhängig von Geschlecht. Anerkennung des Erlebens ist nicht dasselbe wie Zustimmung zu jeder Handlung.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind musste bei einem Film weinen. Was sagst du?",
+        "model_answer": "Was hat dich daran so berührt?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind von Tränen erzählt",
+        "action": "Ruhig nach dem Erleben fragen, ohne Stärke beweisen zu lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Botschaften über Tränen habe ich selbst gelernt?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 42,
+      "base_version": 2,
+      "title": "Angst ernst nehmen",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E08",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Mut bedeutet nicht, dass Angst verschwinden muss.",
+      "theory": "Eine Sorge anzuerkennen eröffnet ein Gespräch darüber, was Unterstützung braucht. Bei anhaltender oder starker Belastung ist individuelle Hilfe geeigneter als eine App-Übung.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sorgt sich vor einem neuen Verein. Wie beginnst du?",
+        "model_answer": "Was macht dir daran am meisten Sorgen? Wenn du willst, überlegen wir gemeinsam.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine gewöhnliche Sorge geäußert wird",
+        "action": "Erst ernst nehmen, dann nach gewünschter Unterstützung fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann beschwichtige ich eine Angst, weil ich sie selbst nicht nachvollziehen kann?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 43,
+      "base_version": 2,
+      "title": "Die Macht der Scham",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E08",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Scham braucht Würde und Entscheidungsspielraum.",
+      "theory": "Peinliche Erlebnisse können sensibel sein. Ein Kind entscheidet, was es erzählen möchte; Schutzbedarf ist die Grenze einer Zusage von Vertraulichkeit.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat sich beim Vorlesen vertan. Was sagst du?",
+        "model_answer": "Danke, dass du es mir erzählst. Möchtest du darüber reden oder lieber nicht?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein peinlicher Moment erzählt wird",
+        "action": "Nicht lachen oder weitererzählen und keine absoluten Geheimnisse zusagen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie gehe ich mit Dingen um, die für mich nur eine Kleinigkeit sind?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 44,
+      "base_version": 2,
+      "title": "Wenn Papa lacht",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E11",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Humor kann verletzen, auch wenn er entlasten sollte.",
+      "theory": "Eine beabsichtigte Aufmunterung ist kein Beweis, dass sie so ankommt. Wenn sich das Kind ausgelacht fühlt, hilft eine konkrete Verantwortungsübernahme eher als eine Verteidigung des Witzes.",
+      "perspective": {
+        "unhelpful_option_id": "mock",
+        "helpful_option_id": "respect"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, dein Lachen macht alles schlimmer. Wie reagierst du?",
+        "model_answer": "Tut mir leid, das war nicht fair von mir. Ich nehme das ernst.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn mein Lachen nicht gut ankommt",
+        "action": "Aufhören, mich entschuldigen und das Thema respektvoll behandeln.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann lache ich, um meine eigene Unsicherheit zu überspielen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "critical_accessible"
+    },
+    {
+      "lesson_id": 45,
+      "base_version": 2,
+      "title": "Emotionale Validierung",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Gefühle anerkennen und eine Regel beibehalten widersprechen sich nicht.",
+      "theory": "Validieren heißt, die Perspektive als verständlich anzuerkennen, nicht jedes Verhalten oder jede Forderung zu erlauben. Eine notwendige Grenze braucht einen sachlichen Grund.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein Treffen muss wegen eines Termins enden. Was sagst du?",
+        "model_answer": "Ich verstehe, dass du länger bleiben möchtest. Heute müssen wir zum Termin.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind eine notwendige Regel unfair findet",
+        "action": "Enttäuschung anerkennen und den Rahmen ruhig erklären.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Gefühle halte ich fälschlich für eine Infragestellung meiner Entscheidung?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 46,
+      "base_version": 2,
+      "title": "Trost ohne Floskeln",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Trost braucht nicht sofort eine positive Wendung.",
+      "theory": "Ein enttäuschendes Ereignis darf zunächst enttäuschend sein. Ein schneller Hinweis auf das nächste Mal kann das eigentliche Erleben übergehen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat eine Aufführung verpasst. Was sagst du?",
+        "model_answer": "Das war dir wichtig. Wie geht es dir damit?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn etwas Wichtiges misslungen ist",
+        "action": "Erst nach dem Erleben fragen und Ratschläge vertagen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann fühle ich mich verpflichtet, eine Enttäuschung sofort aufzulösen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 47,
+      "base_version": 2,
+      "title": "Wut verstehen",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Wut darf sein, Verletzungen nicht.",
+      "theory": "Gefühle und Verhalten lassen sich trennen. Im Streit kann ein Erwachsener Sicherheit und Abstand ermöglichen; Wut rechtfertigt keine Einschüchterung oder Gewalt. Bei Gefahr gilt der vorhandene Hilfeweg.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte vor Wut etwas auf jemanden werfen. Was ist der erste Schritt?",
+        "model_answer": "Stopp, niemand wird verletzt. Wir gehen jetzt auf Abstand und holen Hilfe, falls es nicht sicher ist.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn gewöhnliche Wut aufkommt",
+        "action": "Ruhig bleiben, Abstand ermöglichen und eine klare Nichtverletzungsgrenze setzen.",
+        "optional": true,
+        "mode": "simulation_only"
+      },
+      "reflection": {
+        "prompt": "Wie merke ich, dass ich selbst eine Pause brauche?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "C04_precedes_training"
+    },
+    {
+      "lesson_id": 48,
+      "base_version": 2,
+      "title": "Geheimnisse und Vertrauen",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Vertraulichkeit endet dort, wo notwendiger Schutz beginnt.",
+      "theory": "Vertrauen verlangt Ehrlichkeit darüber, was geheim bleiben kann. Die Kommunikationsquelle stützt zugewandtes Zuhören, nicht eine fachliche Schutzentscheidung. Bei möglicher Gefahr gilt C04; kein Detailverhör und keine absolute Geheimhaltung.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Im Rollenspiel sagt das Kind, du darfst es nie jemandem sagen. Wie antwortest du?",
+        "model_answer": "Ich höre dir zu. Wenn jemand nicht sicher ist, muss ich Hilfe holen und erkläre dir soweit möglich, was passiert.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine fiktive vertrauliche Bitte auftaucht",
+        "action": "Eine ehrliche, begrenzte Zusage üben und im Zweifel Hilfe statt Training wählen.",
+        "optional": true,
+        "mode": "simulation_only"
+      },
+      "reflection": {
+        "prompt": "Kann ich Schutz anbieten, ohne eine nicht haltbare Zusage zu machen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "C04_precedes_training"
+    },
+    {
+      "lesson_id": 49,
+      "base_version": 2,
+      "title": "Gefühle als Vater zeigen",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eigene Gefühle zeigen ist etwas anderes als sie dem Kind aufzubürden.",
+      "theory": "Ein kurzer ehrlicher Gefühlsausdruck kann modellieren, dass Gefühle erlaubt sind. Erwachsene bleiben für ihre Unterstützung verantwortlich; das Kind soll nicht trösten oder vermitteln müssen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind fragt, ob du wegen ihm traurig bist. Was sagst du?",
+        "model_answer": "Ich bin heute etwas traurig, aber das ist nicht deine Aufgabe. Ich kümmere mich darum.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind meine Stimmung bemerkt",
+        "action": "Ein Gefühl knapp benennen und meine Verantwortung klar lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Bei wem kann ich als Erwachsener Unterstützung suchen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 50,
+      "base_version": 2,
+      "title": "Vertrauensgespräch – Challenge",
+      "world": 5,
+      "skill_tags": [
+        "emotional_safety",
+        "listening",
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E06",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Bei einer belastenden Offenbarung ist Zuhören nur der Anfang.",
+      "theory": "Spott oder Ausgrenzung ernst nehmen, nicht beschämen; bei Gefahr den vorhandenen Schutzweg nutzen. Die Studie zum Emotionscoaching belegt keine konkrete Mobbing- oder Kinderschutzintervention.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind berichtet, dass es bedroht wird und niemand es wissen soll. Was hat Vorrang?",
+        "model_answer": "Danke, dass du es sagst. Bist du gerade sicher? Wir holen geeignete Hilfe, wenn du nicht sicher bist.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine solche fiktive Aussage geübt wird",
+        "action": "Dank für das Erzählen, Sicherheitsfrage und C04-Hilfeweg üben, ohne reale Situation zu provozieren.",
+        "optional": true,
+        "mode": "simulation_only"
+      },
+      "reflection": {
+        "prompt": "Kann ich zuhören, ohne Schutzverantwortung beim Kind abzuladen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "C04_precedes_training"
+    }
+  ]
+}

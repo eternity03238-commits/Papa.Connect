@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "world": 9,
+  "lessons": [
+    {
+      "lesson_id": 81,
+      "base_version": 2,
+      "title": "Zwei Zuhause",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Unterschiedliche Haushalte müssen nicht gegeneinander bewertet werden.",
+      "theory": "Kinder können unterschiedliche Alltagsregeln erleben. Erwachsene klären notwendige gemeinsame Absprachen direkt, ohne das Kind zur Rechtfertigung der anderen Lebenswelt zu machen. Schutzvereinbarungen bleiben verbindlich.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Im anderen Zuhause gibt es eine andere Essenszeit. Was sagst du?",
+        "model_answer": "Hier essen wir heute um sechs. Schön, dass das bei euch anders funktioniert.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine andere Haushaltsgewohnheit erwähnt wird",
+        "action": "Neutral bleiben und eine eigene notwendige Regel erklären.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Unterschiede kann ich stehen lassen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 82,
+      "base_version": 2,
+      "title": "Papa auf Distanz",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Verlässlichkeit beginnt mit ehrlicher Planbarkeit.",
+      "theory": "Ein Kontaktplan kann Orientierung geben, solange er tatsächlich umsetzbar und mit notwendigen Absprachen vereinbar ist. Offene Termine darf man als offen benennen, ohne enttäuschende Zusagen zu machen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Der kommende Termin ist noch nicht sicher. Was antwortest du?",
+        "model_answer": "Das weiß ich noch nicht genau. Ich kläre es und melde mich, sobald ich Bescheid weiß.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn nach einem nächsten Besuch gefragt wird",
+        "action": "Nur bestätigte Informationen geben und selbst die offenen Punkte klären.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Zusage ist wirklich in meiner Kontrolle?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 83,
+      "base_version": 2,
+      "title": "Das Kind ist kein Bote",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Erwachsenenabsprachen gehören zu den Erwachsenen.",
+      "theory": "Rollenvermischung ist in Trennungsfamilien ein relevanter Forschungsbereich. Logistische Informationen können Kinder betreffen, aber das Aushandeln und Vermitteln von Konflikten ist Erwachsenenverantwortung.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind soll eine Änderung des Besuchstermins erklären. Was sagst du?",
+        "model_answer": "Danke, du musst das nicht ausrichten. Ich kläre es direkt.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind eine Nachricht zwischen Haushalten übermitteln soll",
+        "action": "Die Kommunikation selbst übernehmen, soweit sicher und möglich.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche organisatorische Aufgabe kann ich aus der Verantwortung des Kindes nehmen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 84,
+      "base_version": 2,
+      "title": "Loyalitätskonflikte vermeiden",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein schöner Moment im anderen Zuhause nimmt der eigenen Beziehung nichts weg.",
+      "theory": "Zugehörigkeit zu verschiedenen Bezugspersonen muss nicht als Wettbewerb verstanden werden. Elternkonflikte und Rollenvermischung können belasten; ein Kind soll seine Beziehungen ohne Loyalitätsbeweis erleben dürfen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind schwärmt vom Ausflug mit der anderen Familie. Wie reagierst du?",
+        "model_answer": "Das klingt richtig schön. Was hat dir am besten gefallen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn Freude über den anderen Haushalt erzählt wird",
+        "action": "Die Freude unkommentiert teilen oder interessiert nachfragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Gefühle kann ich selbst bearbeiten, statt sie in das Gespräch einzubringen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 85,
+      "base_version": 2,
+      "title": "Vermissen ohne Schuldgefühle",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Vermissen ist ein eigenes Gefühl, keine Schuld des Kindes.",
+      "theory": "Zugewandte Kontaktangebote unterscheiden sich von emotionaler Erpressung. Erwachsene können eigene Sehnsucht ausdrücken und zugleich die Verantwortung für ihre Bedürfnisse behalten.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat sich am Geburtstag verspätet gemeldet. Was sagst du?",
+        "model_answer": "Schön, dass du jetzt anrufst. Wie geht es dir?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein früherer Anruf vergessen wurde",
+        "action": "Freundlich reagieren und keine Schuldzuweisung machen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Formulierung drückt Vermissen aus, ohne eine Rückmeldung zu verlangen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 86,
+      "base_version": 2,
+      "title": "Besuchswochenenden gestalten",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Besuchszeit ist gemeinsame Lebenszeit, nicht automatisch ein Unterhaltungsprogramm.",
+      "theory": "Positive Beteiligung kann viele Formen annehmen. Freiraum, gemeinsame Aktivitäten und notwendige Rahmenbedingungen können nebeneinander bestehen; die konkrete Planung folgt den Möglichkeiten der Beteiligten.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte am Samstag auch lesen. Wie planst du?",
+        "model_answer": "Klar, nimm dir Zeit dafür. Wenn du später etwas zusammen machen möchtest, finden wir etwas.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein eigener Freizeitwunsch am Wochenende auftaucht",
+        "action": "Eine gemeinsam passende Aufteilung vorschlagen, ohne gemeinsame Aktivität als Pflicht zu bewerten.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie viel der Besuchszeit plane ich, bevor ich nach Interessen frage?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 87,
+      "base_version": 2,
+      "title": "Alltag statt Dauerprogramm",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein gewöhnlicher Alltag kann eine Form von Nähe sein.",
+      "theory": "Gemeinsame Tätigkeiten lassen auch beiläufigen Austausch zu. Die Forschung zu Beteiligungsqualität belegt nicht, dass besondere Ausflüge schlechter wären; es geht um passendes Miteinander.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte nach dem Frühstück zuhause bleiben. Was sagst du?",
+        "model_answer": "Okay, dann schauen wir, was wir heute weglassen können.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein volles Programm auf Widerstand stößt",
+        "action": "Einen Programmpunkt zur Diskussion stellen und Ruhezeit ermöglichen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Kann ich gemeinsame Zeit genießen, wenn nichts Besonderes passiert?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 88,
+      "base_version": 2,
+      "title": "Schwierige Abschiede",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Abschied ist kein Test für Zuneigung.",
+      "theory": "Abschiede können sehr verschieden erlebt werden. Ein Kind muss seine Verbundenheit nicht durch Tränen, Umarmung oder verlängerte Zeit beweisen. Praktische Übergänge sollen verlässlich und sicher bleiben.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte keine Umarmung. Wie reagierst du?",
+        "model_answer": "Alles klar, mach's gut. Schön, dass du da warst.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein gewöhnlicher Abschied schnell sein soll",
+        "action": "Einen freundlichen Abschied anbieten und die bevorzugte Form respektieren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Abschiedserwartung ist meine und nicht die des Kindes?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 89,
+      "base_version": 2,
+      "title": "Gemeinsam Eltern bleiben",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Koordination ist Fürsorge, wenn das Kind nicht verhandeln muss.",
+      "theory": "Elternkonflikte können über Erziehungsverhalten mit Belastungen zusammenhängen. Sachliche direkte Absprachen sind eine redaktionelle Konsequenz, kein Rat zur Umgehung von Schutzvorgaben oder Kontaktregelungen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Die Trainingskleidung ist nicht da. Wie antwortest du dem Kind?",
+        "model_answer": "Das ist nicht deine Aufgabe zu klären. Ich kümmere mich um die Absprache.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine unklare Sachabsprache auftaucht",
+        "action": "Die zuständige erwachsene Person auf einem sicheren vereinbarten Weg kontaktieren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Absprachen kann ich zuverlässiger vorbereiten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 90,
+      "base_version": 2,
+      "title": "Patchwork-Labor – Challenge",
+      "world": 9,
+      "skill_tags": [
+        "conflict_patchwork"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Kinderwunsch lässt sich ernst nehmen, ohne sofort jede Planung zu ändern.",
+      "theory": "Besuchstermine, Freundschaften und notwendige Regeln können konkurrieren. Erwachsene tragen die Aufgabe der Abstimmung, während das Kind seine Perspektive äußern darf, ohne sich entscheiden zu müssen, wen es enttäuscht.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind würde gern am Besuchstag auf ein Turnier. Was sagst du?",
+        "model_answer": "Das Turnier ist dir wichtig. Ich schaue mit den Erwachsenen, welche Lösung möglich ist.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Freundetermin mit einem Besuch zusammenfällt",
+        "action": "Den Wunsch anerkennen und die Logistik außerhalb des Kindergesprächs klären.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Planänderung kann ich offen prüfen, ohne eine Zusage zu erzwingen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}

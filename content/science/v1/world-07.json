@@ -1,0 +1,454 @@
+{
+  "version": 1,
+  "world": 7,
+  "lessons": [
+    {
+      "lesson_id": 61,
+      "base_version": 2,
+      "title": "Eine Note ist keine Persönlichkeit",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine Note beschreibt eine bewertete Leistung, nicht den Wert einer Person.",
+      "theory": "Schulnoten verdichten unterschiedliche Aufgaben und Kriterien. Das Kind kann seine Sicht äußern; für Lernhilfe sind konkrete Informationen über Aufgabe und Strategie nützlicher als Charakterurteile.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind bekommt eine Vier in Englisch. Antworte ohne Etikett.",
+        "model_answer": "Wie zufrieden bist du damit? Möchtest du darüber reden?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine unerwartete Note genannt wird",
+        "action": "Zuerst die Einschätzung des Kindes erfragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Bedeutung haben Schulnoten für mein eigenes Selbstbild?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 62,
+      "base_version": 2,
+      "title": "Die berüchtigte Drei",
+      "world": 7,
+      "skill_tags": [
+        "learning_support",
+        "emotional_safety",
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine befriedigende Note braucht nicht automatisch eine Verteidigung.",
+      "theory": "Autonomieunterstützung bedeutet, dass die eigene Einschätzung des Kindes Gewicht hat. Bei Lernbedarf ist der Blick auf eine konkrete Strategie sinnvoller als sofortiges Nachfordern einer besseren Zahl.",
+      "perspective": {
+        "unhelpful_option_id": "expectation",
+        "helpful_option_id": "ask-perspective"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind ist mit einer Drei zufrieden, du hattest anderes erwartet. Was sagst du?",
+        "model_answer": "Okay, du bist zufrieden. Wenn du Unterstützung möchtest, sag Bescheid.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine Note erzählt wird",
+        "action": "Erst fragen, wie das Kind selbst dazu steht; nur bei Bedarf weiter planen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Erwartung ist tatsächlich die des Kindes, welche meine?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "critical_accessible"
+    },
+    {
+      "lesson_id": 63,
+      "base_version": 2,
+      "title": "Anstrengung und Ergebnis",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E13",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Hoher Aufwand und gute Vorbereitung sind nicht automatisch dasselbe.",
+      "theory": "Lernen hängt unter anderem von Strategie, Aufgabe und Kontext ab. Ein enttäuschendes Ergebnis nach ernsthafter Arbeit verdient Anerkennung und bei Wunsch eine Überprüfung der Methode.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat viel gelesen und den Test nicht bestanden. Was fragst du?",
+        "model_answer": "Das ist enttäuschend nach der Arbeit. Magst du schauen, welche Aufgaben schwierig waren?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn trotz Übung ein Ergebnis enttäuscht",
+        "action": "Den Aufwand anerkennen und fragen, was beim Lernen geholfen hat.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Verwechsle ich zusätzliche Lernzeit mit besserer Lernstrategie?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 64,
+      "base_version": 2,
+      "title": "Wie Lernen funktioniert",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E13",
+          "relation": "learning_or_behavior_method"
+        },
+        {
+          "source_id": "E14",
+          "relation": "learning_or_behavior_method"
+        },
+        {
+          "source_id": "E15",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Wiedererkennen beim Lesen ist nicht dasselbe wie selbstständiges Erinnern.",
+      "theory": "Verteiltes Abrufen mit überprüfbarer Rückmeldung unterstützt Lernstoff in vielen untersuchten Kontexten. Für Vokabeln kann ein kurzer Selbsttest hilfreicher sein als bloßes Wiederlesen; die passende Methode hängt vom Lernziel ab.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Wie übst du fünf Begriffe ohne bloßes Wiederlesen?",
+        "model_answer": "Ich sage die Begriffe aus dem Gedächtnis, überprüfe sie und wiederhole später die schwierigen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind freiwillig Lernhilfe möchte",
+        "action": "Einige Wörter abdecken, selbst abrufen lassen und die Lösung gemeinsam prüfen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie prüfe ich bei mir, ob ich etwas tatsächlich noch weiß?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 65,
+      "base_version": 2,
+      "title": "Motivation statt Druck",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Mitbestimmung ist kein Verzicht auf Lernverantwortung.",
+      "theory": "Ein klarer Rahmen und Wahlmöglichkeiten bei Zeitpunkt oder Vorgehen können zusammengehen. Psychologischer Druck ist nicht dasselbe wie eine transparente Vereinbarung.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte vor den Hausaufgaben kurz pausieren. Was schlägst du vor?",
+        "model_answer": "Wir brauchen heute noch Zeit dafür. Magst du nach der Pause oder nach dem Essen anfangen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine vereinbarte Lernaufgabe ansteht und Widerstand kommt",
+        "action": "Nach einem machbaren Zeitpunkt oder einer Methode fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Teile der Lernplanung muss ich tatsächlich selbst bestimmen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 66,
+      "base_version": 2,
+      "title": "Angst vor Fehlern",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E08",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E10",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Fehler darf besprochen werden, ohne daraus ein Persönlichkeitsurteil zu machen.",
+      "theory": "Fähigkeitslob und leistungsbezogene Bewertung können in manchen Aufgabenexperimenten ungünstige Fehlerreaktionen begünstigen. Ein konkretes Übungsangebot ist kein Garant gegen Angst; anhaltende Angst braucht gegebenenfalls geeignete Hilfe.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind traut sich nicht, eine Frage im Kurs zu stellen. Wie reagierst du?",
+        "model_answer": "Was wäre daran für dich schwierig? Gibt es einen Weg, die Frage zu stellen, der sich passend anfühlt?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn die Sorge vor einem Fehler auftaucht",
+        "action": "Das Gefühl anerkennen und einen freiwilligen kleinen nächsten Schritt erfragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie reagiere ich auf meine eigenen Fehler?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 67,
+      "base_version": 2,
+      "title": "Hilfe zur Selbsthilfe",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Unterstützung kann einen Schritt vereinfachen, ohne die ganze Aufgabe zu übernehmen.",
+      "theory": "Hilfreiche Rückmeldungen richten sich auf den nächsten machbaren Prozess. Wenn eine Aufgabe zu schwer ist, darf Unterstützung angepasst werden; Selbstständigkeit heißt nicht Alleinlassen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Die Bastelanleitung ist unklar. Das Kind bittet dich, alles zu bauen. Was sagst du?",
+        "model_answer": "Lass uns die erste Abbildung zusammen anschauen, dann probierst du den nächsten Schritt.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich gebeten werde, eine Aufgabe zu erledigen",
+        "action": "Einen ersten Hinweis anbieten und die nächste Handlung beim Lernenden lassen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann ist ein Hinweis hilfreicher als die vollständige Lösung?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 68,
+      "base_version": 2,
+      "title": "Erwartungen überprüfen",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eigene Erwartungen lassen sich von gemeinsamen Zielen unterscheiden.",
+      "theory": "Eine differenzierte Motivation bleibt an realistischen Anforderungen und der Perspektive des Kindes orientiert. Eine Note ist nicht automatisch ein Ziel, das beide teilen müssen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte nicht am zusätzlichen Wettbewerb teilnehmen. Wie antwortest du?",
+        "model_answer": "Okay. Was ist dir an der Sache wichtig?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn meine Erwartung höher ist als die des Kindes",
+        "action": "Die Sicht anhören und bei echtem Bedarf Sachinformationen klären.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wessen Wunsch nach Verbesserung steht hier im Vordergrund?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 69,
+      "base_version": 2,
+      "title": "Schule ist nicht alles",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Väterliche Beteiligung besteht aus mehr als schulischer Begleitung.",
+      "theory": "Positive Beteiligungsformen und Kommunikationsqualität sind breitere Konzepte als Leistungsnachfragen. Das Kind ist auch in seinen Interessen und Beziehungen eine eigenständige Person.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind möchte diesmal nur vom Fußball erzählen. Was sagst du?",
+        "model_answer": "Gerne, was war heute beim Fußball los?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind das Schulthema beenden möchte",
+        "action": "Es beenden und ein gemeinsames Alltagsthema anbieten.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche drei nicht schulischen Themen interessieren mich ehrlich?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 70,
+      "base_version": 2,
+      "title": "Eine Fünf – Challenge",
+      "world": 7,
+      "skill_tags": [
+        "learning_support"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Verantwortung lässt sich ohne Beschämung besprechen.",
+      "theory": "Eine unzureichende Vorbereitung kann eine reale Lernanforderung sein. Erst den Bericht aufnehmen, anschließend gemeinsam einen kleinen konkreten nächsten Schritt vereinbaren, ohne Drohung oder Etikett.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat für einen Test zu spät angefangen. Wie planst du weiter?",
+        "model_answer": "Was möchtest du beim nächsten Test anders machen? Soll ich dir beim Planen helfen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine schlechte Note und wenig Vorbereitung genannt werden",
+        "action": "Nach dem eigenen Lernziel fragen und eine machbare Unterstützung anbieten.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie unterscheide ich Verantwortung von Rechtfertigungsdruck?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}

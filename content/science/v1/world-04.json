@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "world": 4,
+  "lessons": [
+    {
+      "lesson_id": 31,
+      "base_version": 2,
+      "title": "Der richtige Zeitpunkt",
+      "world": 4,
+      "skill_tags": [
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Eine passende Zeit kann wichtiger sein als ein langer Anruf.",
+      "theory": "Geteilte Zeit hat unterschiedliche Anforderungen. Wer vorher fragt, signalisiert Rücksicht auf die aktuelle Tätigkeit; die konkrete Kontaktplanung muss zur Familie passen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind ist gerade unterwegs. Was schreibst du?",
+        "model_answer": "Passt es später kurz? Kein Stress, falls nicht.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich spontan anrufen möchte",
+        "action": "Zuerst fragen, ob es gerade passt, ohne Antwortfrist.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Plane ich Kontakt als gemeinsames Angebot oder als allein festgelegten Termin?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 32,
+      "base_version": 2,
+      "title": "Die ersten 30 Sekunden",
+      "world": 4,
+      "skill_tags": [
+        "contact",
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Der erste Satz kann ein Angebot statt eine Prüfung sein.",
+      "theory": "Ein warmer natürlicher Einstieg braucht keine sofortige Schulbilanz. Eine Begrüßung und eine Bereitschaftsfrage lassen dem Gespräch eine Richtung offen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein Kind nimmt den Anruf hastig an. Wie beginnst du?",
+        "model_answer": "Hey, schön dich zu hören. Passt es gerade?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn der Anruf angenommen wird",
+        "action": "Freundlich begrüßen und nach der aktuellen Bereitschaft fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welches erste Thema wähle ich aus Gewohnheit?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 33,
+      "base_version": 2,
+      "title": "Fünf gute Minuten",
+      "world": 4,
+      "skill_tags": [
+        "contact",
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Die Dauer ist kein Maß für die Güte der Verbindung.",
+      "theory": "Metaanalytische Befunde zur Beteiligung getrennt lebender Väter rechtfertigen keine Mindestminuten. Ein freiwilliger kurzer Kontakt kann passend sein, ebenso ein längerer, wenn beide möchten.",
+      "perspective": {
+        "unhelpful_option_id": "extend",
+        "helpful_option_id": "close"
+      },
+      "practice_variant": {
+        "prompt": "Nach zwei Minuten steht das Abendessen an. Wie verabschiedest du dich?",
+        "model_answer": "Schön, dass wir kurz gesprochen haben. Guten Appetit!",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind aufhören möchte",
+        "action": "Den gemeinsamen Moment freundlich beenden.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Warum möchte ich manchmal einen Anruf verlängern?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 34,
+      "base_version": 2,
+      "title": "Kamera an oder aus",
+      "world": 4,
+      "skill_tags": [
+        "contact",
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Kamera einschalten ist eine eigene Entscheidung, kein Vertrauensbeweis.",
+      "theory": "Video kann Nähe ermöglichen, aber auch Aufwand oder Unbehagen verursachen. Audio oder Text dürfen Alternativen sein. In notwendigen Sicherheitsfragen gelten gesonderte Schutzregeln.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind schaltet das Bild aus. Was sagst du?",
+        "model_answer": "Alles gut, wir können auch nur reden.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind kein Video möchte",
+        "action": "Audio anbieten, ohne die Ablehnung zu diskutieren.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Bedeutung gebe ich dem Kamerabild, die vielleicht nicht geteilt wird?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 35,
+      "base_version": 2,
+      "title": "Wenn nebenbei etwas passiert",
+      "world": 4,
+      "skill_tags": [
+        "contact",
+        "listening"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Eine angekündigte Unterbrechung kann Missverständnissen vorbeugen.",
+      "theory": "Alltagsunterbrechungen sind normal. Ein klarer Hinweis, ob man wartet oder später wiederkommt, ist nachvollziehbarer als Verärgerung oder stilles Verschwinden.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind muss an die Tür. Wie reagierst du?",
+        "model_answer": "Mach ruhig. Soll ich kurz warten oder später wieder anrufen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn eine kurze Unterbrechung nötig ist",
+        "action": "Sagen, was ich vorhabe, und fragen, ob Warten passt.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie gehe ich damit um, wenn der Gesprächsfluss unterbrochen wird?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 36,
+      "base_version": 2,
+      "title": "Gemeinsam statt gegenüber",
+      "world": 4,
+      "skill_tags": [
+        "contact",
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E01",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Gemeinsam etwas erleben kann auch über Distanz Kontakt ermöglichen.",
+      "theory": "Ein kleines Spiel oder eine geteilte Tätigkeit kann eine Alternative zu Fragen sein. Die Forschung zu Beteiligungsqualität stützt die allgemeine Idee, nicht ein bestimmtes digitales Spiel.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein Rätsel ist gerade fertig. Wie lädst du ein?",
+        "model_answer": "Magst du das Rätsel zusammen lösen? Sonst machen wir ein anderes Mal etwas.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn uns Gesprächsthemen fehlen",
+        "action": "Ein kurzes gemeinsames Hobbyangebot machen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Tätigkeit macht uns beiden unabhängig von Schule Spaß?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 37,
+      "base_version": 2,
+      "title": "Kleine digitale Momente",
+      "world": 4,
+      "skill_tags": [
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Kontaktangebot braucht keine Antwortpflicht.",
+      "theory": "Ein kurzer Gruß kann Verbundenheit ausdrücken, solange keine versteckte Kontrolle oder Verpflichtung dahintersteht. Nicht jede Nachricht muss eine weitere Interaktion erzeugen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Du siehst etwas Lustiges im Alltag. Was schreibst du?",
+        "model_answer": "Das hat mich an unser Rätsel erinnert. Wollte es dir einfach zeigen.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Anruf nicht passt",
+        "action": "Optional eine kurze Nachricht ohne Frage oder Erwartung senden.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie reagiere ich auf eine unbeantwortete Nachricht?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 38,
+      "base_version": 2,
+      "title": "Ein Ritual entwickeln",
+      "world": 4,
+      "skill_tags": [
+        "contact",
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E12",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Verlässlichkeit muss mit Flexibilität zusammengehen.",
+      "theory": "Rituale können Orientierung schaffen, wenn sie praktikabel und veränderbar bleiben. Ein konkretes Intervall ist nicht wissenschaftlich als optimal ausgewiesen und ersetzt keine vereinbarten Absprachen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein täglicher Anruf stört das Training. Wie passt du den Plan an?",
+        "model_answer": "Wollen wir eine passende Zeit suchen und schauen, ob sie für uns funktioniert?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Kontaktplan zu viel wird",
+        "action": "Gemeinsam einen machbaren Rahmen vorschlagen und später überprüfen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Rituale dienen uns beiden statt nur meiner Beruhigung?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 39,
+      "base_version": 2,
+      "title": "Das schöne Gesprächsende",
+      "world": 4,
+      "skill_tags": [
+        "contact"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E04",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein Gespräch darf freundlich enden, bevor es mühsam wird.",
+      "theory": "Ein respektierter Abschied kann zeigen, dass Kontakt nicht verdient oder ausgehandelt werden muss. Die App bewertet weder die Länge noch einen vereinbarten nächsten Termin als Beziehungsqualität.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind sagt, ich muss los. Was antwortest du?",
+        "model_answer": "Alles klar, mach's gut. Schön, dich gehört zu haben.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind auflegen will",
+        "action": "Kurz wertschätzen und Abschied nehmen ohne neue Frage.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Kann ich einen Abschied ohne letzte Kontrollfrage stehen lassen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 40,
+      "base_version": 2,
+      "title": "Telefontraining – Challenge",
+      "world": 4,
+      "skill_tags": [
+        "contact",
+        "development_autonomy",
+        "conversation"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E05",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Gleichzeitig müde und verbunden sein ist möglich.",
+      "theory": "Kontaktwünsche und aktuelle Kapazität können nebeneinander bestehen. Eine Alternative funktioniert nur als Angebot, nicht als Bedingung für die akzeptierte Absage.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind will heute weder Anruf noch Spiel. Formuliere den Abschluss.",
+        "model_answer": "Verstanden. Ruh dich aus, wir hören uns, wenn es passt.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn Bild und Gespräch abgelehnt werden",
+        "action": "Das Nein respektieren und die spätere Option nicht festschreiben.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wann wird mein Vorschlag ungewollt zu einer Erwartung?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}

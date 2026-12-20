@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "world": 6,
+  "lessons": [
+    {
+      "lesson_id": 51,
+      "base_version": 2,
+      "title": "Der Fehler-Suchmodus",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Was zuerst auffällt, muss nicht das Erste sein, was man sagt.",
+      "theory": "Konkrete Anerkennung beschreibt einen realen Beitrag. Eine Korrektur kann später sinnvoll sein, wenn sie gebraucht oder erbeten wird; ein unperfektes Ergebnis nimmt dem Beitrag nicht seinen Wert.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein gemaltes Bild hat verwischte Stellen. Was kannst du zuerst sagen?",
+        "model_answer": "Die Farben im Hintergrund hast du schön abgestimmt.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein selbstgemachtes Projekt gezeigt wird",
+        "action": "Einen echten gelungenen Aspekt benennen, ohne sofort Fehler zu suchen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Fehler springen mir schneller ins Auge als Fortschritte?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 52,
+      "base_version": 2,
+      "title": "Die Stärken-Brille",
+      "world": 6,
+      "skill_tags": [
+        "strengths",
+        "development_autonomy"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E10",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Stärken zeigen sich in Handlungen und Strategien.",
+      "theory": "Die Anerkennung einer beobachteten Idee oder eines Lösungswegs ist etwas anderes als eine pauschale Eigenschaftszuschreibung. Sie kann dem Kind helfen, den eigenen Beitrag zu erkennen.",
+      "perspective": {
+        "unhelpful_option_id": "deficit",
+        "helpful_option_id": "specific"
+      },
+      "practice_variant": {
+        "prompt": "Die Papierbrücke hält nach mehreren Versuchen. Wie reagierst du?",
+        "model_answer": "Du hast die Stützen verändert, und jetzt hält sie. Wie bist du darauf gekommen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Versuch gelingt",
+        "action": "Die konkrete Veränderung erfragen und anerkennen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Fähigkeiten sehe ich, wenn ich nicht nur das Ergebnis betrachte?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 53,
+      "base_version": 2,
+      "title": "Lob oder Bewertung",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Anerkennung muss kein Urteil von oben sein.",
+      "theory": "Eine sachliche Beschreibung oder ein echter Dank kann Wertschätzung ausdrücken. Nicht jede Handlung braucht Lob; die eigene Einschätzung des Kindes darf wichtig bleiben.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat jemandem den Ball zurückgebracht. Welche Anerkennung passt?",
+        "model_answer": "Das war aufmerksam, du hast ihm den Ball gebracht.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich Hilfsbereitschaft beobachte",
+        "action": "Das konkrete Verhalten oder seine Auswirkung beschreiben.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ich wertschätzen, ohne mich zum Bewerter aller Handlungen zu machen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 54,
+      "base_version": 2,
+      "title": "Beobachten statt etikettieren",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E10",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Eine beobachtete Handlung ist präziser als ein Etikett.",
+      "theory": "Ein globales Urteil wie Genie verknüpft sehr verschiedene Situationen mit einer Personeneigenschaft. Eine Beschreibung bleibt an tatsächlichen Handlungen und lässt Entwicklung offen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat einen kaputten Reißverschluss repariert. Was sagst du?",
+        "model_answer": "Du hast herausgefunden, wie der Schieber wieder funktioniert.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn etwas selbstständig gelingt",
+        "action": "Den konkreten Schritt benennen statt die Person festzulegen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Welche Etiketten verwende ich positiv, die dennoch Druck machen könnten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 55,
+      "base_version": 2,
+      "title": "Intelligenz und Lernstrategien",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E10",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Strategien sind veränderbar, ein Intelligenzetikett hilft dabei wenig.",
+      "theory": "Aufgabenbezogene Studien zeigen Unterschiede zwischen Fähigkeits- und Prozesslob. Entscheidend ist, tatsächlich genutzte Strategien zu erkennen, nicht automatisch jede Anstrengung zu loben.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein Kind löst ein Rätsel durch Ausschließen. Wie gibst du Feedback?",
+        "model_answer": "Das Ausschließen der Möglichkeiten hat dir geholfen, den Weg zu finden.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind einen Lösungsweg beschreibt",
+        "action": "Die hilfreiche Strategie konkret aufgreifen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Höre ich beim Erfolg auch auf das Wie?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 56,
+      "base_version": 2,
+      "title": "Die Stärke hinter dem Fehler",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E13",
+          "relation": "learning_or_behavior_method"
+        }
+      ],
+      "aha": "Ein Fehler kann Informationen liefern, ohne schön geredet zu werden.",
+      "theory": "Feedback zu einem konkreten Problem ermöglicht eine nächste Entscheidung. Enttäuschung darf bleiben; erst danach kann ein Lernhinweis hilfreich werden.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Ein Turm ist eingestürzt. Das Kind kennt jetzt den Grund. Was sagst du?",
+        "model_answer": "Schade um den Turm. Was hast du über das Fundament herausgefunden?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Projekt scheitert",
+        "action": "Erst das Erleben anerkennen und dann nach einer selbst gewonnenen Erkenntnis fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Kann ich einen Fehler besprechen, ohne den Menschen zu bewerten?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 57,
+      "base_version": 2,
+      "title": "Das zerstörerische Aber",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E21",
+          "relation": "practice_guidance"
+        }
+      ],
+      "aha": "Anerkennung darf für sich stehen.",
+      "theory": "Eine sofort angehängte Kritik kann die Anerkennung in eine Einleitung zur Korrektur verwandeln. Ein notwendiges Anliegen kann separat, konkret und ohne falsches Lob angesprochen werden.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Der Tisch ist gedeckt, eine Gabel fehlt. Wie reagierst du?",
+        "model_answer": "Danke fürs Decken. Die letzte Gabel hole ich noch.",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ich etwas anerkenne und noch Kritik im Kopf habe",
+        "action": "Die Anerkennung beenden und das andere Anliegen bei Bedarf getrennt besprechen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wofür verwende ich Anerkennung manchmal als Gesprächseinstieg zur Kritik?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 58,
+      "base_version": 2,
+      "title": "Feedback ohne Vergleich",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E02",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Ein fremdes Ergebnis sagt nicht automatisch etwas über den eigenen Lernweg.",
+      "theory": "Vergleiche können informativ sein, aber als Rangurteil den Blick auf eigene Fortschritte verdecken. Eine individuelle Ausgangslage und ein konkreter nächster Schritt sind hilfreicher für Lernfeedback.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Andere sind beim Lesen schneller. Was sagst du?",
+        "model_answer": "Wie kommst du mit dem Text zurecht? Möchtest du etwas anders ausprobieren?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn das Kind sich mit jemandem vergleicht",
+        "action": "Nach dem eigenen Maßstab und gewünschter Hilfe fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "An welchen Vergleichen messe ich selbst Erfolg?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 59,
+      "base_version": 2,
+      "title": "Zuneigung ohne Leistung",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E03",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E07",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Zuwendung ist keine Belohnung für Leistung.",
+      "theory": "Wärme und Autonomieunterstützung hängen mit günstigen Entwicklungsmerkmalen zusammen. Daraus folgt als Haltung, dass alltäglicher Kontakt nicht von Erfolgsnachweisen abhängig gemacht werden sollte.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Das Kind hat einen ruhigen Sonntag verbracht. Was sagst du?",
+        "model_answer": "Schön, dass wir uns hören. Hattest du einen entspannten Tag?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn es nichts Besonderes zu berichten gibt",
+        "action": "Einen Kontaktmoment ohne Leistungsfrage anbieten.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Zeige ich Zuneigung auch, wenn es nichts zu feiern gibt?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    },
+    {
+      "lesson_id": 60,
+      "base_version": 2,
+      "title": "Stärken-Labor – Challenge",
+      "world": 6,
+      "skill_tags": [
+        "strengths"
+      ],
+      "review_status": "needs_expert_review",
+      "evidence": [
+        {
+          "source_id": "E09",
+          "relation": "thematic_background"
+        },
+        {
+          "source_id": "E10",
+          "relation": "thematic_background"
+        }
+      ],
+      "aha": "Prozessfeedback verbindet Anerkennung und brauchbare nächste Schritte.",
+      "theory": "Selbstständig ausprobierte Varianten sind konkrete Informationen. Ein ungelöstes Problem muss nicht als Erfolg verkauft werden; Unterstützung kann angeboten werden, ohne die Lösungsführung abzunehmen.",
+      "perspective": {
+        "unhelpful_option_id": "unhelpful",
+        "helpful_option_id": "helpful"
+      },
+      "practice_variant": {
+        "prompt": "Drei Papierflieger sind abgestürzt. Wie begleitest du den vierten Versuch?",
+        "model_answer": "Du hast drei Varianten getestet. Willst du die Unterschiede selbst untersuchen oder zusammen schauen?",
+        "assessment": "self_compare_optional"
+      },
+      "mission": {
+        "cue": "Wenn ein Experiment noch nicht klappt",
+        "action": "Die beobachtete Strategie anerkennen und nach Bedarf fragen.",
+        "optional": true,
+        "mode": "ordinary_or_simulation"
+      },
+      "reflection": {
+        "prompt": "Wie kann ich Geduld mit einem noch ungelösten Problem zeigen?",
+        "optional": true,
+        "persist": false
+      },
+      "safety": "standard"
+    }
+  ]
+}
