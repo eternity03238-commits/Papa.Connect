@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Dann gib ihn mal her, ich zeige dir, wie man das richtig macht und fertig wird.",
       "quality": "unhelpful",
-      "feedback": "Du übernimmst das Projekt und entwertest bisherige Versuche.",
+      "feedback": "Du übernimmst das Projekt und erklärst damit die bisherigen Versuche indirekt für unzureichend. Frage zunächst, welche Ursachen bereits geprüft wurden, und lasse die nächste Handlung beim Kind.",
       "intent": "Ich möchte das Problem schnell lösen.",
       "may_land_as": "Papa traut mir die Lösung nicht zu."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Super, dass du so fleißig bist. Dann probier weiter, irgendwann klappt das.",
       "quality": "partial",
-      "feedback": "Du würdigst Fleiß, gehst aber nicht auf konkrete Tests ein.",
+      "feedback": "Du würdigst das Dranbleiben, bleibst jedoch beim allgemeinen Fleiß und versprichst einen ungewissen Erfolg. Benenne stattdessen die tatsächlich getesteten Ursachen und erkundige dich nach gewünschter Hilfe.",
       "intent": "Ich möchte zum Dranbleiben ermutigen.",
       "may_land_as": "Ich soll einfach mehr versuchen."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Ärgerlich, dass er noch nicht fährt. Was hast du schon getestet?",
       "quality": "helpful",
-      "feedback": "Du erkennst Frust an und interessierst dich für die tatsächlichen Strategien.",
+      "feedback": "Du erkennst an, dass der Roboter noch nicht fährt, und interessierst dich für die tatsächlichen Tests. Greife anschließend Akku, Kabel oder Räder konkret auf und biete Unterstützung nur freiwillig an.",
       "intent": "Ich möchte deine Versuche verstehen.",
       "may_land_as": "Papa sieht meine Arbeit auch ohne fertiges Ergebnis."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Würdigt konkrete Tests und wahrt Eigenständigkeit.",
+        "criterion": "Verbindet Anerkennung konkreter technischer Tests mit Respekt für den Frust und die eigenständige Weiterarbeit.",
         "levels": {
-          "0": "Wertet Versuche ab oder übernimmt.",
-          "1": "Lobt pauschal oder gibt ungefragt eine Lösung.",
-          "2": "Benennt Tests und bietet freiwillig Unterstützung an."
+          "0": "Wertet bisherige Versuche ab, übernimmt das Projekt oder fordert ein bestimmtes Ergebnis.",
+          "1": "Lobt Aufwand allgemein oder bietet eine Lösung an, ohne die genannten Tests und den Wunsch nach Eigenständigkeit zu berücksichtigen.",
+          "2": "Benennt Akku, Kabel oder Räder als tatsächlich geprüfte Ursachen und lässt die Entscheidung über einen weiteren Versuch oder Hilfe beim Kind."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

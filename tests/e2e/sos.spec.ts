@@ -34,7 +34,7 @@ test("Manifest und Icons werden ausgeliefert", async ({ request }) => {
   const res = await request.get("/manifest.webmanifest");
   expect(res.ok()).toBe(true);
   const manifest = await res.json();
-  expect(manifest.start_url).toBe("/today");
+  expect(manifest.start_url).toMatch(/\/today\/?$/);
   for (const icon of manifest.icons) {
     const r = await request.get(icon.src);
     expect(r.headers()["content-type"]).toContain("image/png");

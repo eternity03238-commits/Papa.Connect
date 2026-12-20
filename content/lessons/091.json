@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Mir ist wichtig, dir zuzuhören, fair zu bleiben und dich zu unterstützen.",
       "quality": "helpful",
-      "feedback": "Du beschreibst Werte anhand eigener beeinflussbarer Verhaltensweisen.",
+      "feedback": "Du beschreibst Werte anhand eigener beeinflussbarer Verhaltensweisen. Zeige diesen Grundsatz an einer konkreten Handlung, etwa indem du bei einem eigenen Fehler Verantwortung übernimmst.",
       "intent": "Ich möchte meine eigene Haltung beschreiben.",
       "may_land_as": "Papa übernimmt Verantwortung für seinen Umgang."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Mir ist wichtig, dass du erfolgreich bist und später auf mich hören kannst.",
       "quality": "unhelpful",
-      "feedback": "Du beschreibst gewünschte Leistungen und Gehorsam des Kindes statt eigener Verantwortung.",
+      "feedback": "Du beschreibst gewünschte Leistungen und Gehorsam des Kindes statt eigener Verantwortung. Formuliere statt Gehorsam oder guten Noten ein Ziel, dessen Umsetzung du selbst beeinflussen kannst.",
       "intent": "Ich möchte meinem Kind eine Richtung geben.",
       "may_land_as": "Ich muss erfolgreich sein und gehorchen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Mir ist wichtig, dass wir uns gut verstehen und du mir möglichst viel erzählst.",
       "quality": "partial",
-      "feedback": "Du benennst Verbindung, knüpfst sie aber an die Offenheit des Kindes.",
+      "feedback": "Du benennst Verbindung, knüpfst sie aber an die Offenheit des Kindes. Lass die erwartete Offenheit des Kindes weg und beschreibe, wie du selbst aufmerksam zuhören möchtest.",
       "intent": "Ich wünsche mir eine enge Beziehung.",
       "may_land_as": "Ich muss viel erzählen, damit es gut zwischen uns ist."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Beschreibt Werte als eigene beobachtbare Handlungen.",
+        "criterion": "Formuliert einen eigenen Grundsatz, der an beobachtbarem Verhalten statt an Reaktionen des Kindes erkennbar ist.",
         "levels": {
-          "0": "Macht Leistung oder Gehorsam des Kindes zum Leitbild.",
-          "1": "Benennt Beziehung, verlangt aber eine Reaktion des Kindes.",
-          "2": "Formuliert eigenes respektvolles und verlässliches Verhalten."
+          "0": "Macht Leistung, Gehorsam oder Offenheit des Kindes zum Maßstab für das eigene Leitbild.",
+          "1": "Benennt einen Beziehungswert, fordert aber eine bestimmte Reaktion des Kindes als Erfolgsbeleg.",
+          "2": "Beschreibt beispielsweise eine konkrete Entschuldigung oder eine ablenkungsfreie Gesprächsweise als eigenen Grundsatz."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

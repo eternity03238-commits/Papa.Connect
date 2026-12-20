@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Jetzt übertreibst du aber wirklich, ich höre dir sehr wohl zu und weiß, was du gesagt hast.",
       "quality": "unhelpful",
-      "feedback": "Du verteidigst dich und bestreitest die konkrete Rückmeldung.",
+      "feedback": "Du verteidigst dich und bestreitest die konkrete Rückmeldung. Gestehe die Ablenkung und unsichere Erinnerung ein, statt die Korrektur des Kindes zurückzuweisen.",
       "intent": "Ich möchte zeigen, dass ich aufmerksam bin.",
       "may_land_as": "Ich muss wieder beweisen, was ich gesagt habe."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Ich war abgelenkt und habe mich wohl geirrt. Tut mir leid. Du musst es nicht wiederholen.",
       "quality": "helpful",
-      "feedback": "Du erkennst Ablenkung und Irrtum an, ohne eine erneute Erklärung zu verlangen.",
+      "feedback": "Du erkennst Ablenkung und Irrtum an, ohne eine erneute Erklärung zu verlangen. Akzeptiere den Wunsch aufzulegen und ändere beim nächsten freiwilligen Kontakt den Gesprächsrahmen.",
       "intent": "Ich möchte meinen Beitrag zum Konflikt korrigieren.",
       "may_land_as": "Papa kann seinen Fehler anerkennen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Okay, tut mir leid, aber du musst mich auch nicht gleich so laut anfahren.",
       "quality": "partial",
-      "feedback": "Du entschuldigst dich, verschiebst aber sofort Verantwortung auf die Reaktion des Kindes.",
+      "feedback": "Du entschuldigst dich, verschiebst aber sofort Verantwortung auf die Reaktion des Kindes. Lass die Rechtfertigung über den Ton des Kindes weg und benenne deinen eigenen Beitrag konkret.",
       "intent": "Ich möchte die Situation beruhigen.",
       "may_land_as": "Meine Reaktion ist jetzt das Problem."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Übernimmt Verantwortung und respektiert die Gesprächsgrenze.",
+        "criterion": "Übernimmt Verantwortung für Ablenkung und Irrtum, benennt eine Änderung und respektiert das Gesprächsende.",
         "levels": {
-          "0": "Verteidigt sich, beschämt oder drängt weiter.",
-          "1": "Entschuldigt sich, fordert aber Bestätigung oder weiteres Gespräch.",
-          "2": "Benennt den Fehler, kündigt konkrete Änderung an und lässt das Ende zu."
+          "0": "Verteidigt die eigene Erinnerung, beschämt oder verlangt ein weiteres Gespräch.",
+          "1": "Entschuldigt sich, relativiert den Fehler jedoch oder fordert sofortige Bestätigung.",
+          "2": "Benennt die Ablenkung, entschuldigt sich, kündigt einen ablenkungsfreien Rahmen an und lässt das Ende zu."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W8: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

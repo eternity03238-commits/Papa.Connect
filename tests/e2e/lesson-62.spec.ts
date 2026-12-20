@@ -117,7 +117,7 @@ test.describe("Vertical slice: Lektion 62", () => {
     await open(page, "/lesson/62");
     await page.getByRole("button", { name: "Lektion verlassen" }).click();
     await page.getByRole("dialog").getByRole("button", { name: "Überspringen" }).click();
-    await expect(page).toHaveURL(/\/today$/);
+    await expect(page).toHaveURL(/\/today\/?$/);
     await open(page, "/learn");
     await page.getByRole("searchbox", { name: "Lektionen durchsuchen" }).fill("Drei");
     await expect(

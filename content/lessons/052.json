@@ -22,7 +22,7 @@
   "options": [
     {
       "id": "label",
-      "text": "Super, du bist halt ein Genie!",
+      "text": "Super, du bist halt ein Genie, wenn es ums Bauen geht!",
       "quality": "partial",
       "feedback": "Du drückst Freude aus, was wertvoll sein kann. Das globale Etikett sagt aber wenig darüber, was konkret gelungen ist, und kann zusätzliche Erwartungen an die Person knüpfen.",
       "intent": "Ich möchte Begeisterung und Stolz ausdrücken.",
@@ -30,7 +30,7 @@
     },
     {
       "id": "specific",
-      "text": "Du hast immer wieder etwas verändert, bis die Bahn funktioniert hat. Das finde ich richtig gut.",
+      "text": "Du hast die Bahn verändert, bis sie endlich funktioniert hat.",
       "quality": "helpful",
       "feedback": "Du würdigst die sichtbare Strategie und das Dranbleiben, ohne eine feste Eigenschaft zuzuschreiben. Das macht nachvollziehbar, was du wahrgenommen hast.",
       "intent": "Ich möchte zeigen, dass ich deine Lösungsversuche gesehen habe.",
@@ -38,7 +38,7 @@
     },
     {
       "id": "deficit",
-      "text": "Na endlich, das hätte aber schneller gehen können.",
+      "text": "Na endlich, das hätte aber auch viel schneller gehen können.",
       "quality": "unhelpful",
       "feedback": "Du richtest den Blick auf die Zeit und blendest die eigenständigen Lösungsversuche aus. Damit bleibt die tatsächlich beobachtbare Leistung unerwähnt.",
       "intent": "Ich möchte zeigen, dass Effizienz wichtig ist.",
@@ -115,6 +115,11 @@
       "version": 2,
       "date": "2026-12-14",
       "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review PR #22: Sicherheitsbezug, Formulierung oder Längenbalance redaktionell korrigiert; Fachprüfung offen."
     }
   ]
 }

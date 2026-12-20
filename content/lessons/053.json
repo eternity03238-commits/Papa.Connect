@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Du bist eben viel intelligenter als die anderen Kinder in deiner Klasse.",
       "quality": "unhelpful",
-      "feedback": "Du machst Überlegenheit zum Maßstab statt die Hilfe zu würdigen.",
+      "feedback": "Du machst den Vergleich mit Mitschülern zum Maßstab für Anerkennung. Beschreibe stattdessen, was das Kind konkret für den Freund getan hat, etwa sich Zeit zum Erklären genommen.",
       "intent": "Ich möchte Stolz zeigen.",
       "may_land_as": "Ich muss besser als andere sein."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Du hast dir Zeit zum Erklären genommen. Das finde ich aufmerksam.",
       "quality": "helpful",
-      "feedback": "Du erkennst die konkrete Handlung an, ohne einen Menschen zu bewerten.",
+      "feedback": "Du würdigst die Zeit, die das Kind für die Erklärung aufgewendet hat, statt seinen Wert zu beurteilen. Frage bei Interesse nach dem verwendeten Erklärweg, ohne weitere Hilfsbereitschaft einzufordern.",
       "intent": "Ich möchte deine Handlung wahrnehmen.",
       "may_land_as": "Papa sieht, was ich getan habe."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Toll, du bist ein richtig guter Mensch, wenn du anderen immer hilfst.",
       "quality": "partial",
-      "feedback": "Du verknüpfst ein positives Etikett mit ständiger Hilfsbereitschaft.",
+      "feedback": "Du drückst Wertschätzung aus, knüpfst das Etikett „guter Mensch“ jedoch an ständige Hilfe. Würdige die konkrete Handlung, ohne daraus eine dauerhafte Verpflichtung zu machen.",
       "intent": "Ich möchte Hilfsbereitschaft fördern.",
       "may_land_as": "Ich muss immer helfen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Benennt eine beobachtete hilfreiche Handlung.",
+        "criterion": "Beschreibt eine tatsächlich geleistete Hilfe oder Erklärstrategie ohne Rangvergleich und ohne Erwartung weiterer Hilfe.",
         "levels": {
-          "0": "Vergleicht oder etikettiert.",
-          "1": "Lobt pauschal.",
-          "2": "Würdigt die tatsächliche Handlung ohne Bedingung."
+          "0": "Vergleicht die Intelligenz mit anderen oder knüpft den Wert des Kindes an ständige Hilfsbereitschaft.",
+          "1": "Äußert freundliches, aber allgemeines Lob, ohne die konkrete Erklärung oder Handlung zu benennen.",
+          "2": "Benennt beispielsweise die Zeit oder das eingesetzte Bild beim Erklären und lässt die Anerkennung ohne weitere Bedingung stehen."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

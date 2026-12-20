@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
+import { asset } from "@/lib/asset";
 import type { ReactNode } from "react";
 import { ToastProvider } from "@/components/ui";
 import { AccountProvider } from "@/lib/auth/AccountProvider";
+import { CodeSyncProvider } from "@/lib/codesync/CodeSyncProvider";
 import { LearningProvider } from "@/lib/progress/LearningProvider";
 import { themeBootScript } from "@/lib/theme/theme";
 import "./globals.css";
@@ -12,8 +14,8 @@ export const metadata: Metadata = {
     "Kurze Übungen für erwachsene Bezugspersonen von 10- bis 13-Jährigen. Verbindung statt Kontrolle.",
   robots: { index: false, follow: false },
   icons: {
-    icon: [{ url: "/icons/favicon.svg", type: "image/svg+xml" }],
-    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+    icon: [{ url: asset("/icons/favicon.svg"), type: "image/svg+xml" }],
+    apple: [{ url: asset("/icons/apple-touch-icon.png"), sizes: "180x180" }],
   },
 };
 
@@ -36,7 +38,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <LearningProvider>
           <AccountProvider>
-            <ToastProvider>{children}</ToastProvider>
+            <CodeSyncProvider>
+              <ToastProvider>{children}</ToastProvider>
+            </CodeSyncProvider>
           </AccountProvider>
         </LearningProvider>
       </body>

@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Gib her, ich löse das schnell, dann kannst du es einfach abschreiben.",
       "quality": "unhelpful",
-      "feedback": "Du nimmst die Lernhandlung ab und ermöglichst bloßes Abschreiben.",
+      "feedback": "Du nimmst die Lernhandlung ab und ermöglichst bloßes Abschreiben. Bitte das Kind, die Stelle zu zeigen, an der es nicht weiterkommt.",
       "intent": "Ich möchte schnell entlasten.",
       "may_land_as": "Ich muss die Aufgabe nicht verstehen."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Nein, das musst du ganz allein hinbekommen, sonst bringt es dir gar nichts.",
       "quality": "partial",
-      "feedback": "Du lässt Eigenständigkeit zu, verweigerst aber Unterstützung trotz Bitte.",
+      "feedback": "Du lässt Eigenständigkeit zu, verweigerst aber Unterstützung trotz Bitte. Kläre, welcher Teil der Aufgabe unverständlich ist, und hilf gezielt an dieser Stelle.",
       "intent": "Ich möchte Selbstständigkeit fördern.",
       "may_land_as": "Ich darf keine Hilfe brauchen."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Zeig mir, wo du hängenbleibst. Ich helfe dir beim nächsten Schritt.",
       "quality": "helpful",
-      "feedback": "Du begrenzt die Hilfe auf die tatsächliche Hürde und lässt das Lösen beim Kind.",
+      "feedback": "Du begrenzt die Hilfe auf die tatsächliche Hürde und lässt das Lösen beim Kind. Gib anschließend nur den Hinweis, der zum Verständnis des nächsten Schritts nötig ist.",
       "intent": "Ich möchte gezielt unterstützen.",
       "may_land_as": "Ich kann Hilfe nutzen und selbst weiterarbeiten."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Unterstützt einen nächsten eigenen Handlungsschritt.",
+        "criterion": "Klären der konkreten Hürde und anbieten eines begrenzten Hinweises zur eigenständigen Lösung.",
         "levels": {
-          "0": "Löst die Aufgabe vollständig oder verweigert Hilfe.",
-          "1": "Gibt einen zu großen Lösungshinweis.",
-          "2": "Klärt die Hürde und bietet gezielte Hilfe zur eigenen Lösung."
+          "0": "Löst die Aufgabe vollständig zum Abschreiben oder verweigert trotz Bitte jede Unterstützung.",
+          "1": "Gibt einen umfangreichen Hinweis ohne Klärung der tatsächlichen Hürde.",
+          "2": "Fragt nach unklaren Begriffen oder dem gesuchten Ergebnis und lässt die Lösung beim Kind."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Das klingt schön. Was hat dir an dem Ausflug besonders gefallen?",
       "quality": "helpful",
-      "feedback": "Du lässt die Freude stehen und zeigst Interesse ohne Konkurrenz.",
+      "feedback": "Du lässt die Freude stehen und zeigst Interesse ohne Konkurrenz. Knüpfe an das erzählte Ausflugserlebnis an und lass die Freude ohne Vergleich stehen.",
       "intent": "Ich möchte deine Freude teilen.",
       "may_land_as": "Ich darf mich an beiden Orten freuen."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Na toll, bei mir ist dir ja offenbar nicht so viel Spaß vergönnt.",
       "quality": "unhelpful",
-      "feedback": "Du machst Freude im anderen Haushalt zu einem Vergleich mit deiner Beziehung.",
+      "feedback": "Du machst Freude im anderen Haushalt zu einem Vergleich mit deiner Beziehung. Verzichte auf den Vergleich mit deiner eigenen Besuchszeit und frage nach einem schönen Detail.",
       "intent": "Ich möchte ebenfalls wichtig sein.",
       "may_land_as": "Ich darf Papa nicht erzählen, wenn es woanders schön war."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Schön, aber nächstes Mal machen wir dann etwas noch viel Cooleres.",
       "quality": "partial",
-      "feedback": "Du reagierst positiv, erzeugst aber einen Wettbewerb um Erlebnisse.",
+      "feedback": "Du reagierst positiv, erzeugst aber einen Wettbewerb um Erlebnisse. Lass den angekündigten besseren Ausflug weg und interessiere dich für das gerade berichtete Erlebnis.",
       "intent": "Ich möchte gemeinsame Erlebnisse schaffen.",
       "may_land_as": "Bei uns muss es noch besser werden."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Lässt Freude an anderen Beziehungen ohne Konkurrenz zu.",
+        "criterion": "Würdigt Freude im anderen Haushalt ohne Konkurrenz, Loyalitätsforderung oder Gegenvergleich.",
         "levels": {
-          "0": "Wertet andere ab oder macht Schuldgefühle.",
-          "1": "Reagiert freundlich, kündigt aber einen Gegenvergleich an.",
-          "2": "Würdigt das Erlebnis ohne Wettbewerb oder Loyalitätsforderung."
+          "0": "Wertet das Erlebnis ab oder macht das Kind für eigene Eifersucht verantwortlich.",
+          "1": "Reagiert freundlich, kündigt aber ein noch besseres eigenes Erlebnis an.",
+          "2": "Greift ein konkretes Highlight des Ausflugs auf und lässt die Freude ohne Wettbewerb gelten."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

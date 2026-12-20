@@ -1,0 +1,53 @@
+.panel {
+  display: grid;
+  gap: var(--s-12);
+}
+.code {
+  font-size: var(--fs-20);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  padding: var(--s-12) var(--s-16);
+  border-radius: var(--r-12);
+  background: var(--surface);
+  border: 1.5px dashed var(--border);
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8);
+}
+.label {
+  font-weight: 650;
+}
+.input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 var(--s-16);
+  border-radius: var(--r-12);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  font-size: var(--fs-16);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.input:focus-visible {
+  border-color: var(--primary);
+}
+.input[aria-invalid] {
+  border-color: var(--danger);
+}
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+  background: var(--success, #2e8b57);
+}
+.dot[data-state="error"],
+.dot[data-state="offline"] {
+  background: var(--danger);
+}

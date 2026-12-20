@@ -22,7 +22,7 @@
       "id": "helpful",
       "text": "Okay. Wie zufrieden bist du selbst mit der Arbeit?",
       "quality": "helpful",
-      "feedback": "Du erkundest die eigene Sicht, ohne Persönlichkeit oder Fähigkeit aus der Note abzuleiten.",
+      "feedback": "Du fragst nach der eigenen Einschätzung, ohne aus der Vier eine Aussage über die gesamte Person abzuleiten. Höre zuerst, wie die Arbeit erlebt wurde, bevor du über notwendige Lernhilfe sprichst.",
       "intent": "Ich möchte das Ergebnis verstehen.",
       "may_land_as": "Ich darf selbst einschätzen, wie es lief."
     },
@@ -30,7 +30,7 @@
       "id": "unhelpful",
       "text": "Eine Vier? Du bist doch eigentlich viel besser als diese Leistung zeigt.",
       "quality": "unhelpful",
-      "feedback": "Du machst aus dem Ergebnis eine Erwartung an die Person.",
+      "feedback": "Du machst die Note zum Beleg dafür, dass das Kind seinen Fähigkeiten nicht gerecht wird. Trenne das einzelne Ergebnis von der Person und frage nach der konkreten Aufgabe.",
       "intent": "Ich möchte höhere Leistungen erreichen.",
       "may_land_as": "Ich genüge Papas Erwartungen nicht."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na ja, Deutsch liegt dir wohl nicht so, dafür kannst du andere Sachen.",
       "quality": "partial",
-      "feedback": "Du beruhigst, leitest aber eine feste Schwäche aus einer Note ab.",
+      "feedback": "Du möchtest beruhigen, leitest aber aus einer einzelnen Vier eine dauerhafte Schwäche in Deutsch ab. Bleibe bei dieser Arbeit und frage, welcher Teil des Aufsatzes schwierig war.",
       "intent": "Ich möchte Zuversicht vermitteln.",
       "may_land_as": "Ich bin wohl schlecht in Deutsch."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Trennt das Ergebnis einer Arbeit von der Person.",
+        "criterion": "Trennt die begrenzte Leistung in einer konkreten Arbeit von der Persönlichkeit und erkundet die berichtete Schwierigkeit.",
         "levels": {
-          "0": "Bewertet die Person oder unterstellt mangelnde Fähigkeit.",
-          "1": "Beruhigt mit einer pauschalen Zuschreibung.",
-          "2": "Erfragt die Sicht und bleibt beim konkreten Ergebnis."
+          "0": "Bewertet die Person anhand der Note oder behauptet eine dauerhafte Schwäche ohne ausreichende Grundlage.",
+          "1": "Beruhigt pauschal, ohne die konkrete Arbeit aufzugreifen, oder ersetzt die Note durch ein allgemeines Fähigkeitsurteil.",
+          "2": "Greift die Schwierigkeit des Aufsatzes auf oder fragt neutral nach dem Erlebnis, ohne Intelligenz, Wert oder dauerhafte Fähigkeit abzuleiten."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

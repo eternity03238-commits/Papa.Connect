@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Dann hast du wohl nicht richtig gelernt, sonst wäre die Note besser.",
       "quality": "unhelpful",
-      "feedback": "Du schließt aus dem Ergebnis unbelegt auf eine falsche Vorbereitung.",
+      "feedback": "Du schließt aus dem Ergebnis unbelegt auf eine falsche Vorbereitung. Erkundige dich zuerst, wie das Kind gelernt hat und wo es Schwierigkeiten gab.",
       "intent": "Ich möchte wirksames Lernen fördern.",
       "may_land_as": "Papa glaubt mir nicht, dass ich gelernt habe."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Das ist frustrierend. Was hat dir beim Lernen geholfen?",
       "quality": "helpful",
-      "feedback": "Du erkennst Enttäuschung an und erkundest die Strategie.",
+      "feedback": "Du erkennst Enttäuschung an und erkundest die Strategie. Erkenne die investierte Zeit an und frage, welche Übung beim Verstehen geholfen hat.",
       "intent": "Ich möchte Aufwand und Strategie verstehen.",
       "may_land_as": "Meine Anstrengung wird ernst genommen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Immerhin hast du dich bemüht, beim nächsten Mal wird es bestimmt besser.",
       "quality": "partial",
-      "feedback": "Du würdigst Aufwand, versprichst aber einen ungewissen Erfolg.",
+      "feedback": "Du würdigst Aufwand, versprichst aber einen ungewissen Erfolg. Würdige den Aufwand ohne Erfolgsgarantie und biete einen anderen Übungsweg freiwillig an.",
       "intent": "Ich möchte Hoffnung geben.",
       "may_land_as": "Ich soll beim nächsten Mal besser sein."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "learning_support",
-        "criterion": "Unterscheidet Aufwand, Strategie und Ergebnis.",
+        "criterion": "Unterscheidet Aufwand, Strategie und Ergebnis anhand der berichteten Schwierigkeit.",
         "levels": {
-          "0": "Unterstellt fehlenden Fleiß oder verspricht Erfolg.",
-          "1": "Lobt Aufwand ohne Bezug zur Strategie.",
-          "2": "Erkennt Aufwand an und bietet passend zur Schwierigkeit Hilfe an."
+          "0": "Unterstellt fehlenden Fleiß oder verlangt lediglich mehr Übung.",
+          "1": "Würdigt Aufwand, ohne die konkrete Strategie zu berücksichtigen.",
+          "2": "Erkennt die investierte Zeit an und bietet einen kleinen Versuch zum eigenständigen Lösen an."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W7: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

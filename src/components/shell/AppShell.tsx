@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, type ReactNode } from "react";
 import { BrandLogo } from "@/components/brand/Brand";
 import { ImportDialog } from "./ImportDialog";
+import { CodeInviteDialog } from "@/components/codesync/CodeSyncPanel";
 import { useToast } from "@/components/ui";
 import { useLearning } from "@/lib/progress/LearningProvider";
 import s from "./shell.module.css";
@@ -97,6 +98,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       </a>
       <RouteFocus />
       <ImportDialog />
+      <CodeInviteDialog />
       <header className={s.header}>
         <Link href="/today" className={s.brand} aria-label="Papa Connect, zur Startseite Heute">
           <BrandLogo width={136} title="Papa Connect" />

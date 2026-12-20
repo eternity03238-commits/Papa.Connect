@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Hättest du besser aufgepasst, wäre dein Modell vielleicht nicht kaputtgegangen.",
       "quality": "unhelpful",
-      "feedback": "Du unterstellst eine vermeidbare Ursache ohne Grundlage.",
+      "feedback": "Du unterstellst, dass bessere Aufmerksamkeit das Kaputtgehen verhindert hätte, obwohl die Ursache noch unbekannt ist. Frage stattdessen, welche Verbindung oder welches Material das Kind untersucht hat.",
       "intent": "Ich möchte Fehler verhindern.",
       "may_land_as": "Papa macht mir Vorwürfe."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Schade um den Versuch. Was hast du über die Ursache herausgefunden?",
       "quality": "helpful",
-      "feedback": "Du erkennst Verlust und Erkenntnis getrennt an.",
+      "feedback": "Du lässt den Verlust des Modells gelten und interessierst dich zugleich für die gewonnene Erkenntnis. Höre dir die entdeckte Ursache an, ohne den misslungenen Versuch nachträglich als Erfolg darstellen zu müssen.",
       "intent": "Ich möchte verstehen, was du gelernt hast.",
       "may_land_as": "Mein Verlust und meine Erkenntnis zählen."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Ach, das ist doch egal, Hauptsache du hast es probiert und Spaß gehabt.",
       "quality": "partial",
-      "feedback": "Du würdigst den Versuch, machst aber den Verlust klein.",
+      "feedback": "Du würdigst den Versuch, behandelst den kaputten Gegenstand aber als unwichtig. Erkenne den Verlust an und lass das Kind selbst erzählen, was es daraus erfahren hat.",
       "intent": "Ich möchte vor Entmutigung schützen.",
       "may_land_as": "Mein kaputtes Modell ist unwichtig."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "strengths",
-        "criterion": "Würdigt Erkenntnis trotz misslungenem Ergebnis.",
+        "criterion": "Erkennt den konkreten Verlust an und würdigt eine tatsächlich gewonnene Erkenntnis, ohne einen Fehler schönzureden.",
         "levels": {
-          "0": "Macht Vorwürfe oder leugnet den Verlust.",
-          "1": "Beruhigt allgemein.",
-          "2": "Erkennt Verlust und tatsächlich gewonnene Information an."
+          "0": "Unterstellt Schuld, wertet den Versuch ab oder erklärt den Verlust gegen die Sicht des Kindes für belanglos.",
+          "1": "Beruhigt oder lobt allgemein, ohne Verlust und Erkenntnis auseinanderzuhalten.",
+          "2": "Benennt den ärgerlichen Verlust und die konkrete Untersuchung, beispielsweise die nicht haltende Klebeverbindung, ohne weitere Leistung einzufordern."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W6: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
     }
   ]
 }

@@ -1,4 +1,5 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { safety } from "./safety";
 import path from "node:path";
 import { ContentFileV1, LessonV2, WorldsFile } from "./schema";
 import { normalizeV1, normalizeV2, type Lesson } from "./normalize";
@@ -29,6 +30,8 @@ export function contentRoot(): string {
   return path.join(process.cwd(), "content");
 }
 
+const SOS_CATEGORY_IDS = new Set(safety.sos.categories.map((c) => c.id));
+
 export function loadContent(root = contentRoot()): ContentBundle {
   if (cache && root === contentRoot()) return cache;
 
@@ -46,6 +49,10 @@ export function loadContent(root = contentRoot()): ContentBundle {
       }
       if (Number(file.slice(0, 3)) !== parsed.data.id) {
         throw new Error(`content/lessons/${file}: file name does not match id ${parsed.data.id}`);
+      }
+      const ref = parsed.data.safety_ref;
+      if (ref && !SOS_CATEGORY_IDS.has(ref)) {
+        throw new Error(`content/lessons/${file}: safety_ref "${ref}" is not a C04 SOS category`);
       }
       byId.set(parsed.data.id, normalizeV2(parsed.data));
     }

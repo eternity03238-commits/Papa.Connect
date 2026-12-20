@@ -493,3 +493,19 @@
   font-size: var(--fs-14);
   color: var(--muted);
 }
+.sosMoment {
+  display: grid;
+  gap: var(--s-8);
+  padding: var(--s-16) var(--s-24);
+  border-radius: var(--r-20);
+  background: var(--surface);
+  border-left: 4px solid var(--danger);
+}
+.sosTitle {
+  font-size: var(--fs-16);
+}
+.sosSay {
+  font-weight: 650;
+  font-size: var(--fs-20);
+  line-height: 1.35;
+}

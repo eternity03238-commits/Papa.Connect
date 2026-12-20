@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Damit du mal wieder daran denkst, wie schön du es bei mir hast.",
       "quality": "unhelpful",
-      "feedback": "Du nutzt die Erinnerung als Argument für die Qualität des Besuchs.",
+      "feedback": "Du nutzt die Erinnerung als Argument für die Qualität des Besuchs. Drücke deine Freude an der Erinnerung aus, ohne sie als Beweis für einen gelungenen Besuch zu verwenden.",
       "intent": "Ich möchte an gemeinsame Erlebnisse erinnern.",
       "may_land_as": "Ich soll zeigen, dass ich es bei Papa schön finde."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Ich dachte, du schickst mir dann vielleicht auch mal ein Foto von dir.",
       "quality": "partial",
-      "feedback": "Du machst aus dem Gruß eine verdeckte Bitte um Gegenleistung.",
+      "feedback": "Du machst aus dem Gruß eine verdeckte Bitte um Gegenleistung. Streiche die versteckte Bitte um ein Foto oder eine Antwort und formuliere einen Gruß, der für sich stehen kann.",
       "intent": "Ich wünsche mir ebenfalls Nachrichten.",
       "may_land_as": "Ich schulde Papa jetzt ein Foto."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Ich musste an unseren Ausflug denken. Wollte dir einfach einen Gruß schicken.",
       "quality": "helpful",
-      "feedback": "Du erklärst die Freude an der Erinnerung ohne Antworterwartung.",
+      "feedback": "Du erklärst die Freude an der Erinnerung ohne Antworterwartung. Lass die Nachricht auch ohne Antwort stehen und sende nicht aus Ungeduld eine weitere Auskunftsforderung.",
       "intent": "Ich möchte einen freundlichen Moment teilen.",
       "may_land_as": "Der Gruß ist einfach ein Gruß."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "contact",
-        "criterion": "Lässt Wertschätzung ohne Gegenleistung stehen.",
+        "criterion": "Drückt Wertschätzung ohne Gegenleistung aus und akzeptiert ausbleibende Antworten.",
         "levels": {
-          "0": "Fordert Antwort, Foto oder Kontakt.",
-          "1": "Sendet freundlichen Gruß mit versteckter Erwartung.",
-          "2": "Teilt Zuneigung ohne Antwortpflicht und akzeptiert Schweigen."
+          "0": "Fordert eine Antwort, ein Foto oder einen weiteren Kontakt als Gegenleistung für den Gruß.",
+          "1": "Sendet einen freundlichen Gruß, verbindet ihn aber mit einer indirekten Reaktionserwartung.",
+          "2": "Teilt eine konkrete schöne Erinnerung und lässt eine ausbleibende Antwort ohne Nachforderung gelten."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

@@ -22,7 +22,11 @@ test("Ohne Konfiguration: Login erklärt den lokalen Vorschaumodus", async ({ pa
   test.skip(await accountsEnabled(page), "Build mit Supabase-Konfiguration");
   await expect(page.getByText("In dieser Vorschau sind Konten noch nicht aktiviert")).toBeVisible();
   await open(page, "/settings");
-  await expect(page.getByText(/Diese Vorschau hat noch keine Konten/)).toBeVisible();
+  if (process.env.E2E_CODE_SYNC === "1")
+    await expect(
+      page.getByRole("heading", { name: "Lernstand auf mehreren Geräten" }),
+    ).toBeVisible();
+  else await expect(page.getByText(/Diese Vorschau hat noch keine Konten/)).toBeVisible();
   await expect(
     page.getByRole("button", { name: "Lernstand auf diesem Gerät löschen" }),
   ).toBeVisible();

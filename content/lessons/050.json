@@ -5,7 +5,7 @@
   "title": "Vertrauensgespräch – Challenge",
   "status": "in_review",
   "review_status": "needs_expert_review",
-  "critical": false,
+  "critical": true,
   "challenge": true,
   "skill_tags": [
     "emotional_safety",
@@ -106,6 +106,12 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W5: individuelle v2-Ausarbeitung, externe Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review PR #22: Sicherheitsbezug, Formulierung oder Längenbalance redaktionell korrigiert; Fachprüfung offen."
     }
-  ]
+  ],
+  "safety_ref": "safety"
 }

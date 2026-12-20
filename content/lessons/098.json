@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Ach komm, für mich bleibst du immer mein Kleiner, gewöhn dich daran.",
       "quality": "unhelpful",
-      "feedback": "Du stellst deine Gewohnheit über die ausdrücklich geäußerte Grenze.",
+      "feedback": "Du stellst deine Gewohnheit über die ausdrücklich geäußerte Grenze. Akzeptiere die ausdrücklich genannte Grenze, statt deine Gewohnheit oder gute Absicht dagegen anzuführen.",
       "intent": "Ich möchte Zuneigung ausdrücken.",
       "may_land_as": "Meine Grenze zählt nicht."
     },
@@ -30,7 +30,7 @@
       "id": "helpful",
       "text": "Okay, danke fürs Sagen. Dann nenne ich dich nicht mehr so.",
       "quality": "helpful",
-      "feedback": "Du nimmst das Feedback ohne Diskussion an und benennst die Änderung.",
+      "feedback": "Du nimmst das Feedback ohne Diskussion an und benennst die Änderung. Nutze künftig die gewünschte Anrede und korrigiere einen versehentlichen Rückfall knapp und ohne Aufhebens.",
       "intent": "Ich möchte deine Anrede respektieren.",
       "may_land_as": "Ich darf entscheiden, wie ich angesprochen werden möchte."
     },
@@ -38,7 +38,7 @@
       "id": "partial",
       "text": "Na gut, dann sage ich das vor deinen Freunden künftig einfach nicht mehr.",
       "quality": "partial",
-      "feedback": "Du akzeptierst die Grenze nur vor anderen Menschen, nicht grundsätzlich.",
+      "feedback": "Du akzeptierst die Grenze nur vor anderen Menschen, nicht grundsätzlich. Respektiere die gewünschte Anrede auch unter vier Augen, nicht nur vor anderen Menschen.",
       "intent": "Ich möchte Peinlichkeit vor anderen vermeiden.",
       "may_land_as": "Ich darf es nur vor Freunden nicht mögen."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Akzeptiert konkretes Feedback und ändert beobachtbares Verhalten.",
+        "criterion": "Nimmt eine konkrete Rückmeldung zur Anrede an und verändert das beobachtbare Verhalten in allen Situationen.",
         "levels": {
-          "0": "Diskutiert die Grenze weg oder verspottet sie.",
-          "1": "Akzeptiert die Grenze nur teilweise.",
-          "2": "Nimmt Rückmeldung an und korrigiert die konkrete Anrede."
+          "0": "Diskutiert die Grenze weg, verspottet sie oder besteht auf der bisherigen Anrede.",
+          "1": "Akzeptiert die Grenze nur vor anderen oder verspricht Änderung ohne konkrete Korrektur.",
+          "2": "Verwendet die gewünschte Anrede und korrigiert einen eigenen Versprecher kurz ohne Rechtfertigung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

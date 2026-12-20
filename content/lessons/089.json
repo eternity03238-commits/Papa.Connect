@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Sag ihr, dass sie sich endlich selbst um diese Sportsachen kümmern soll.",
       "quality": "unhelpful",
-      "feedback": "Du gibst einen Konflikt und einen Vorwurf über das Kind weiter.",
+      "feedback": "Du gibst einen Konflikt und einen Vorwurf über das Kind weiter. Formuliere deine organisatorische Bitte direkt und ohne Vorwurf an die andere Bezugsperson.",
       "intent": "Ich möchte Zuständigkeiten klären.",
       "may_land_as": "Ich soll die Erwachsenen gegeneinander ausrichten."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Dann musst du bitte daran denken, mir alles rechtzeitig mitzubringen.",
       "quality": "partial",
-      "feedback": "Du bleibst sachlich, machst das Kind aber für die Koordination verantwortlich.",
+      "feedback": "Du bleibst sachlich, machst das Kind aber für die Koordination verantwortlich. Übernimm die Koordination der Sportsachen, statt das Kind für deren rechtzeitige Übergabe verantwortlich zu machen.",
       "intent": "Ich möchte die Ausrüstung sicherstellen.",
       "may_land_as": "Ich muss die ganze Koordination im Kopf behalten."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Danke für die Info. Ich kläre die Sportsachen direkt mit Mama.",
       "quality": "helpful",
-      "feedback": "Du nimmst die Information an und übernimmst die nötige Erwachsenenabsprache.",
+      "feedback": "Du nimmst die Information an und übernimmst die nötige Erwachsenenabsprache. Besprich die Ausrüstung und mögliche Kosten direkt mit der anderen zuständigen erwachsenen Person.",
       "intent": "Ich möchte Organisation ohne Loyalitätsdruck.",
       "may_land_as": "Die Erwachsenen kümmern sich um die Absprache."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "conflict_patchwork",
-        "criterion": "Klärt organisatorische und finanzielle Fragen zwischen Erwachsenen.",
+        "criterion": "Klärt organisatorische und finanzielle Fragen direkt zwischen Erwachsenen und entlastet das Kind.",
         "levels": {
-          "0": "Wertet ab oder macht das Kind verantwortlich.",
-          "1": "Überträgt Koordination ohne direkten Konflikt.",
-          "2": "Übernimmt die sachliche Absprache und entlastet das Kind."
+          "0": "Übermittelt Vorwürfe über das Kind oder macht es für Kosten und Konfliktlösung verantwortlich.",
+          "1": "Bleibt sachlich, überträgt aber die Koordination der benötigten Ausrüstung auf das Kind.",
+          "2": "Nimmt die Information an und übernimmt die weitere Absprache, ohne das Kind mit Kosten oder Vermittlung zu belasten."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W9: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }

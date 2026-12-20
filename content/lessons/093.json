@@ -22,7 +22,7 @@
       "id": "unhelpful",
       "text": "Natürlich, ich rufe auf jeden Fall an, egal was morgen bei mir passiert.",
       "quality": "unhelpful",
-      "feedback": "Du gibst ein absolutes Versprechen trotz unklarer Verfügbarkeit.",
+      "feedback": "Du gibst ein absolutes Versprechen trotz unklarer Verfügbarkeit. Prüfe deine tatsächliche Verfügbarkeit, bevor du einen konkreten Kontakttermin zusagst.",
       "intent": "Ich möchte Sicherheit geben.",
       "may_land_as": "Papa verspricht vielleicht wieder zu viel."
     },
@@ -30,7 +30,7 @@
       "id": "partial",
       "text": "Ich versuche es irgendwie, du weißt ja, dass ich gerade viel zu tun habe.",
       "quality": "partial",
-      "feedback": "Du bist ehrlich, lässt aber den Zeitpunkt der Rückmeldung offen.",
+      "feedback": "Du bist ehrlich, lässt aber den Zeitpunkt der Rückmeldung offen. Nenne einen Zeitpunkt, zu dem du auch dann Bescheid gibst, wenn deine Verfügbarkeit weiterhin unklar ist.",
       "intent": "Ich möchte nichts Falsches versprechen.",
       "may_land_as": "Ich weiß nicht, wann ich etwas erfahre."
     },
@@ -38,7 +38,7 @@
       "id": "helpful",
       "text": "Ich kann es noch nicht zusagen. Bis fünf sage ich dir, ob es klappt.",
       "quality": "helpful",
-      "feedback": "Du unterscheidest Wunsch und sichere Zusage und bietest Orientierung.",
+      "feedback": "Du unterscheidest Wunsch und sichere Zusage und bietest Orientierung. Informiere das Kind frühzeitig, falls der Anruf nicht möglich ist, und verlange dafür keinen Ersatzanruf.",
       "intent": "Ich möchte eine realistische Rückmeldung zusagen.",
       "may_land_as": "Ich weiß, wann Papa mir Bescheid sagt."
     }
@@ -62,11 +62,11 @@
     "rubric": [
       {
         "dimension": "contact",
-        "criterion": "Macht realistische Zusagen und informiert verlässlich über Änderungen.",
+        "criterion": "Macht nur realistische Zusagen und informiert frühzeitig über Änderungen, ohne eine Ersatzpflicht zu erzeugen.",
         "levels": {
-          "0": "Verspricht Ungewisses oder lässt das Kind warten.",
-          "1": "Benennt Unsicherheit ohne Rückmeldezeitpunkt.",
-          "2": "Nennt realistische Zusage oder klare frühzeitige Rückmeldung."
+          "0": "Verspricht einen ungeklärten Anruf oder lässt das Kind ohne Information auf einen zugesagten Kontakt warten.",
+          "1": "Benennt die Unsicherheit, lässt aber die nächste Rückmeldung oder Änderung offen.",
+          "2": "Sagt einen nicht möglichen Anruf frühzeitig ab oder nennt eine realistische Rückmeldung ohne Gegenforderung."
         }
       }
     ]
@@ -104,6 +104,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W10: individuelle v2-Ausarbeitung; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-15",
+      "note": "Review #22: Feedback und Rubrik vertieft."
     }
   ]
 }
