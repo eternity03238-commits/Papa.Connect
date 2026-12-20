@@ -38,7 +38,7 @@
     },
     {
       "id": "focus",
-      "text": "Du hast recht, ich war gerade abgelenkt. Ich lege das weg. Was hat zum ersten Mal funktioniert?",
+      "text": "Stimmt, ich war abgelenkt. Ich leg das weg. Was hat da geklappt?",
       "quality": "helpful",
       "feedback": "Du übernimmst Verantwortung, stellst die Ablenkung ab und fragst konkret nach dem verpassten Teil. Wenn gerade keine Ruhe möglich ist, biete stattdessen ehrlich einen passenden Zeitpunkt an.",
       "intent": "Ich möchte wieder aufmerksam sein.",
@@ -109,12 +109,22 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "UNICEF: 11 tips for communicating with your teen",
+      "url": "https://www.unicef.org/eca/11-tips-communicating-your-teen"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
       "date": "2026-12-14",
       "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; hilfreiche Option sprachlich gestrafft; fachliche Freigabe offen."
     }
   ]
 }

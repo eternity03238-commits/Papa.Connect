@@ -98,7 +98,16 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "CDC: Tips for Praising Your Teen",
+      "url": "https://www.cdc.gov/parenting-teens/tips-praising-teens/index.html"
+    },
+    {
+      "title": "UNICEF: 11 tips for communicating with your teen",
+      "url": "https://www.unicef.org/eca/11-tips-communicating-your-teen"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
@@ -109,6 +118,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "Review #22: Feedback mit konkretem nächsten Schritt und beobachtbare Rubrik vertieft."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; fachliche Freigabe offen."
     }
   ]
 }

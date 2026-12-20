@@ -113,6 +113,7 @@ export function TodayView({
 
       {!next && ready && (
         <EmptyState
+          art="today-done"
           title={ui.empty.today_done.title}
           action={
             <ButtonLink href="/learn" variant="secondary">

@@ -109,7 +109,12 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "CDC: Tips for Praising Your Teen",
+      "url": "https://www.cdc.gov/parenting-teens/tips-praising-teens/index.html"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
@@ -120,6 +125,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "Review PR #22: Sicherheitsbezug, Formulierung oder Längenbalance redaktionell korrigiert; Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; fachliche Freigabe offen."
     }
   ]
 }

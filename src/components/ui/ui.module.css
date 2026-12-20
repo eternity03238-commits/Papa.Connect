@@ -220,3 +220,16 @@
 .empty svg {
   color: var(--primary);
 }
+.emptyArt {
+  width: min(200px, 60%);
+  color: var(--muted);
+}
+.emptyArt svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  color: var(--muted);
+}
+.emptyTitle {
+  font-size: var(--fs-20);
+}

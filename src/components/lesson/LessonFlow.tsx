@@ -327,6 +327,25 @@ export function LessonFlow({ lesson, worldTitle }: { lesson: Lesson; worldTitle:
             <p className="small">{sosMoment.next}</p>
           </aside>
         )}
+        {lesson.sources.length > 0 && (
+          <details className={s.sources}>
+            <summary>Worauf diese Lektion aufbaut</summary>
+            <p className="small muted">
+              Allgemeine Empfehlungen, an denen sich die Übung orientiert. Die Szene selbst ist
+              erfunden und redaktionell abgeleitet.
+            </p>
+            <ul>
+              {lesson.sources.map((src) => (
+                <li key={src.url}>
+                  <a href={src.url} rel="noopener noreferrer" target="_blank" className="small">
+                    {src.title}
+                    <span className="visually-hidden"> (öffnet in neuem Tab)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
         {lesson.critical && (
           <p className={s.helpNote}>
             Beschäftigt dich gerade eine reale Situation? <Link href="/sos">Hilfe und Notruf</Link>

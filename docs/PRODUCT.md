@@ -148,7 +148,8 @@ Alle 100 IDs eindeutig, Aufgaben validiert, richtige Antwortpositionen variieren
 Erfolgsmessung: freiwillige Lernaktivität, verzögerte Abrufleistung, eigene berichtete Verhaltensänderung, wahrgenommene Nützlichkeit; keine Messung des Kindes oder Ranglisten. Kleine Pilotstichprobe liefert qualitative Hinweise, keinen Wirksamkeitsnachweis. Aufwand/Kosten erst nach Entscheidung Hosting, KI-Anbieter, Umfang Audio, Review und Team belastbar. Kein Versprechen über Beziehungserfolg.
 
 ## 8. Quellen und Referenzen
-- CDC, Essentials for Parenting Teens: https://www.cdc.gov/child-development/positive-parenting-tips/young-teens-12-14-years.html
+Die Quellen je Lektion sind thematisch zugeordnet: UNICEF und CDC geben Orientierung für Kommunikation, Gefühlsbegleitung, Selbstständigkeit und konkretes Lob. Die beiden lernwissenschaftlichen Arbeiten begründen ausschließlich Lernmethoden (Abruf und verteiltes Üben), keine Aussagen über Erziehung oder die Wirksamkeit von Papa Connect. Die Szenen, Antworten, Zeitpläne und Transferbeispiele sind redaktionelle Ableitungen, keine validierten Interventionen. Insbesondere Trennungs-/Familienorganisation und Schutzsituationen werden durch die allgemeinen Kommunikationsquellen nicht spezifisch belegt; dort gilt zusätzlich C04 und die ausstehende fachliche Prüfung. Eine Quellenzuordnung ist keine fachliche Freigabe.
+
 - CDC, Emotions: https://www.cdc.gov/parenting-teens/tips-coaching-emotions/
 - CDC, Independence: https://www.cdc.gov/parenting-teens/tips-encouraging-independence/
 - CDC, Praise: https://www.cdc.gov/parenting-teens/tips-praising-teens/index.html
