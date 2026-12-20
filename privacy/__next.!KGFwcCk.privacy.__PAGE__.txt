@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"/Papa.Connect/_next/static/chunks/0glihyyyj_b-v.js"
+3:"/Papa.Connect/_next/static/chunks/3_m25dchy6t2w.js"
+4:"/Papa.Connect/_next/static/chunks/3ds85t6n0q0i8.js"
+5:"LearningProvider"
+6:I[13771,["$2","$3","$4"],"$5"]
+7:I[93496,["$2","$3","$4"],"AccountProvider"]
+8:"CodeSyncProvider"
+9:I[51058,["$2","$3","$4"],"$8"]
+a:"/Papa.Connect/_next/static/chunks/1g7v-elxf43xj.js"
+b:I[17658,["$2","$3","$4","$a"],"ToastProvider"]
+c:I[39756,["$2","$3","$4"],"default"]
+d:I[37457,["$2","$3","$4"],"default"]
+11:I[23429,["$2","$3","$4","$a"],"AppShell"]
+17:I[17658,["$2","$3","$4","$a"],"Chip"]
+21:"ViewportBoundary"
+22:I[97367,["$2","$3","$4"],"$21"]
+23:"MetadataBoundary"
+24:I[97367,["$2","$3","$4"],"$23"]
+25:"$Sreact.suspense"
+26:I[27201,["$2","$3","$4"],"IconMark"]
+:HL["/Papa.Connect/_next/static/chunks/2tq3i-yo55elk.css","style"]
+:HL["/Papa.Connect/_next/static/chunks/0kv9zd2pr6q1j.css","style"]
+f:X
+15:X
+15:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"style":{"display":"grid","gap":16,"maxWidth":"62ch"},"children":[["$","h1",null,{"children":"Datenschutzhinweis"}],["$","$L17",null,{"tone":"draft","children":"Entwurf, rechtlich noch nicht geprüft"}],["$","h2",null,{"style":{"fontSize":"var(--fs-20)"},"children":"Was gespeichert wird"}],["$","ul",null,{"children":[["$","li",null,{"children":"Deine E-Mail-Adresse, damit du dich anmelden kannst."}],["$","li",null,{"children":"Lernereignisse wie „Lektion geübt“, welche der drei vorgegebenen Reaktionen du gewählt hast, „Wiederholung erledigt“ und deine freiwillige Selbsteinschätzung."}],["$","li",null,{"children":"Punkte und Wiederholungstermine, die daraus berechnet werden."}],["$","li",null,{"children":"Darstellungseinstellungen und deine Zustimmung zu diesem Hinweis mit Datum."}]]}],["$","h2",null,{"style":{"fontSize":"var(--fs-20)"},"children":"Was die aktuelle LernApp nicht speichert"}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e"]}],null,"$L1f"]}],"p":"$@20","v":null,"s":"$f"}}]]
+13:[["children",{"s":"privacy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@14","v":"$15","s":"$f"},"c":"$Q16"}]]
+10:[["children",{"s":"(app)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/Papa.Connect/_next/static/chunks/1g7v-elxf43xj.js","async":true}]],["$","$L11",null,{"children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]}]]}],"p":"$@12","v":null,"s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Papa.Connect/_next/static/chunks/2tq3i-yo55elk.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/Papa.Connect/_next/static/chunks/0kv9zd2pr6q1j.css","precedence":"next"}],["$","script","script-0",{"src":"/Papa.Connect/_next/static/chunks/0glihyyyj_b-v.js","async":true}],["$","script","script-1",{"src":"/Papa.Connect/_next/static/chunks/3_m25dchy6t2w.js","async":true}],["$","script","script-2",{"src":"/Papa.Connect/_next/static/chunks/3ds85t6n0q0i8.js","async":true}]],["$","html",null,{"lang":"de","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=localStorage.getItem(\"papa-connect:theme\")||\"system\";var d=p===\"dark\"||(p===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches);document.documentElement.dataset.theme=d?\"dark\":\"light\";}catch(e){document.documentElement.dataset.theme=\"light\";}})();"}}]}],["$","body",null,{"children":["$","$L6",null,{"children":["$","$L7",null,{"children":["$","$L9",null,{"children":["$","$Lb",null,{"children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]}]]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f5f7f4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#102830","media":"(prefers-color-scheme: dark)"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Datenschutzhinweis · Papa Connect"}],["$","meta","1",{"name":"description","content":"Kurze Übungen für erwachsene Bezugspersonen von 10- bis 13-Jährigen. Verbindung statt Kontrolle."}],["$","link","2",{"rel":"manifest","href":"/Papa.Connect/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"icon","href":"/Papa.Connect/icons/favicon.svg","type":"image/svg+xml"}],["$","link","5",{"rel":"apple-touch-icon","href":"/Papa.Connect/icons/apple-touch-icon.png","sizes":"180x180"}],["$","$L26","6",{}]]}]}],null]}],null]}],"p":"$@27","v":null,"s":"$f"}},"u":"$@28","b":"x8XwMhleZkaoJTEWboVJ4"}
+29:I[97367,["$2","$3","$4"],"OutletBoundary"]
+18:["$","ul",null,{"children":[["$","li",null,{"children":"Deine selbst formulierten Übungsantworten und Reflexionen werden in diesem Lernmodus nicht dauerhaft gespeichert oder an den Server übertragen. Sie bleiben während der Bearbeitung im jeweiligen Schritt."}],["$","li",null,{"children":"Es gibt kein Kinderprofil und keine vorgesehenen Felder für persönliche Angaben über dein Kind. Bitte gib solche Angaben auch nicht in freie Übungstexte ein."}]]}]
+19:["$","h2",null,{"style":{"fontSize":"var(--fs-20)"},"children":"Wo und für wen"}]
+1a:["$","p",null,{"children":"Die Lerndaten werden in der für die App konfigurierten Supabase-Region Frankfurt am Main gespeichert. Dein Lernstand ist für andere Nutzerkonten nicht sichtbar, auch nicht für andere Elternteile. Informationen zur technischen Verarbeitung durch Dienstleister und berechtigte Administration werden in der rechtlich geprüften Datenschutzerklärung ergänzt."}]
+1b:["$","h2",null,{"style":{"fontSize":"var(--fs-20)"},"children":"Ohne Konto"}]
+1c:["$","p",null,{"children":"Ohne Konto bleibt dein Lernstand nur in diesem Browser und wird nicht übertragen. Beim Abmelden wird der Lernstand auf dem Gerät gelöscht. Ist dann noch etwas nicht abgeglichen, warnt die App vorher."}]
+1d:["$","h2",null,{"style":{"fontSize":"var(--fs-20)"},"children":"Deine Kontrolle"}]
+1e:["$","p",null,{"children":"Unter „Ich“ kannst du dich abmelden und die Löschung deines Kontos und der zugehörigen Lerndaten auslösen. Zum Löschen musst du dich vorher neu anmelden, damit niemand anderes das an einem offenen Gerät tun kann."}]
+1f:["$","$L29",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+f:300
+2a:null
+28:true
+f:C
+14:"$undefined"
+12:"$undefined"
+e:"$undefined"
+27:"$undefined"
+20:"$undefined"
