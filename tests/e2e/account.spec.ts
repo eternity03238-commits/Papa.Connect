@@ -23,7 +23,9 @@ test("Ohne Konfiguration: Login erklärt den lokalen Vorschaumodus", async ({ pa
   await expect(page.getByText("In dieser Vorschau sind Konten noch nicht aktiviert")).toBeVisible();
   await open(page, "/settings");
   if (process.env.E2E_CODE_SYNC === "1")
-    await expect(page.getByRole("heading", { name: "Lernstand auf mehreren Geräten" })).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Lernstand auf mehreren Geräten" }),
+    ).toBeVisible();
   else await expect(page.getByText(/Diese Vorschau hat noch keine Konten/)).toBeVisible();
   await expect(
     page.getByRole("button", { name: "Lernstand auf diesem Gerät löschen" }),

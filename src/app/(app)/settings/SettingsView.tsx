@@ -197,6 +197,9 @@ export function SettingsView({ lessons }: { lessons: LessonSummary[] }) {
           Fachperson geprüft. Papa Connect ersetzt keine Beratung. Bei akuter Gefahr wähle 112 oder
           110.
         </p>
+        <p>
+          <Link href="/#wissen">Ziel, Anleitung und woher das Wissen kommt</Link>
+        </p>
       </section>
 
       <Dialog
