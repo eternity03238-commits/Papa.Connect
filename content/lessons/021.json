@@ -37,7 +37,7 @@
     },
     {
       "id": "specific",
-      "text": "Okay. Gab's heute irgendwas, das dich überrascht hat – oder eher einen ganz normalen Tag?",
+      "text": "Okay. Heute etwas Überraschendes erlebt oder eher ein normaler Tag?",
       "quality": "helpful",
       "feedback": "Du gibst einen konkreteren Anknüpfungspunkt und erlaubst zugleich eine unspektakuläre Antwort. Bleibt das Kind knapp, akzeptiere das und erzähle bei Bedarf selbst etwas.",
       "intent": "Ich möchte ein kleines gemeinsames Thema finden.",
@@ -99,12 +99,22 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "UNICEF: 11 tips for communicating with your teen",
+      "url": "https://www.unicef.org/eca/11-tips-communicating-your-teen"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
       "date": "2026-12-14",
       "note": "C02: individuelle Szenarien, Wirkungsfeedback, freie Musterantworten, Rubrik, Transfer und eigenständige Abrufkarten; fachliche Freigabe offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; hilfreiche Option sprachlich gestrafft; fachliche Freigabe offen."
     }
   ]
 }

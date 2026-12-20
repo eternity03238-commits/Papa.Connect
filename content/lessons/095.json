@@ -98,7 +98,12 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "CDC: Tips for Encouraging Independence",
+      "url": "https://www.cdc.gov/parenting-teens/tips-encouraging-independence/"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
@@ -109,6 +114,11 @@
       "version": 2,
       "date": "2026-12-15",
       "note": "Review #22: Feedback und Rubrik vertieft."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; fachliche Freigabe offen."
     }
   ]
 }

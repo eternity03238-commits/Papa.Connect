@@ -99,12 +99,22 @@
     }
   ],
   "source_category": "editorial",
-  "sources": [],
+  "sources": [
+    {
+      "title": "CDC: Tips for Encouraging Independence",
+      "url": "https://www.cdc.gov/parenting-teens/tips-encouraging-independence/"
+    }
+  ],
   "changelog": [
     {
       "version": 2,
       "date": "2026-12-15",
       "note": "C03 W1: individuelle v2-Ausarbeitung mit Längenbalance und variierten Positionen; externe Fachprüfung offen."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-20",
+      "note": "C03.2: Quellenbezug für den Lernschwerpunkt ergänzt; fachliche Freigabe offen."
     }
   ]
 }
